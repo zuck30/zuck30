@@ -84,6 +84,8 @@ layout: default
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" class="tech-logo" title="SQLite">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" class="tech-logo" title="Supabase">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" class="tech-logo" title="Vercel">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" class="tech-logo" title="Google Cloud">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gnubash/gnubash-original.svg" alt="gcloud CLI" class="tech-logo" title="gcloud CLI">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" alt="Netlify" class="tech-logo" title="Netlify">
         </div>
         <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" align="absmiddle"></a>
@@ -287,8 +289,11 @@ layout: default
       
       <div class="project-gallery-item">
         <h3 class="project-caption">Toppa AI</h3>
-        <p class="project-desc">Toppa AI is the AI career workspace for Tanzanian professionals. It pairs a guided CV builder and 30 professional templates with AI writing help, cover letter generation, skill-gap analysis, FitCheck job recommendations and a bilingual career assistant, Kenja, built mobile first for low-bandwidth users.</p>
+        <p class="project-desc">Toppa AI is the AI career workspace for Tanzanian professionals. It pairs a guided CV builder and 250+ professional LaTeX templates with AI writing help, cover letter generation, skill-gap analysis, FitCheck job recommendations and a bilingual career assistant, Kenja, built mobile first for low-bandwidth users.</p>
+        <p class="project-desc">Live at <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener">www.toppai.co.tz</a>. Every CV and cover letter is compiled into a real PDF by a Ruby + XeLaTeX service on Google Cloud Run (slim TeX Live 2025 image), with Next.js on Vercel, Supabase for data and auth, Google OAuth, email OTP and Brevo for transactional email.</p>
+        <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener">
         <img src="{{ '/assets/toppaiwindow.webp' | relative_url }}" alt="Toppa AI" width="800" loading="lazy">
+        </a>
       </div>
       
       <div class="project-gallery-item">

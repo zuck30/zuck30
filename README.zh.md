@@ -32,7 +32,12 @@
 <img src="https://skillicons.dev/icons?i=anaconda,pytorch,tensorflow,sklearn,opencv&perline=3"/>
 </p>
 <p>
-<img src="https://skillicons.dev/icons?i=apple,postgres,mysql,sqlite,git,github,gitlab,supabase,docker,githubactions,linux,arduino,vscode,npm,notion,vercel,netlify&perline=8"/>
+<img src="https://skillicons.dev/icons?i=apple,postgres,mysql,sqlite,git,github,gitlab,supabase,docker,githubactions,linux,arduino,vscode,npm,notion,vercel,netlify,gcp&perline=9"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/gcloud_CLI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="gcloud CLI" />
+<img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
 </p>
 
 # <img src="/assets/icons/emoji/bulb.webp" alt="" width="30" height="30" align="absmiddle"> 我目前正在专注的路线图。
@@ -314,13 +319,17 @@
 
 
 <p align="center">
-    <a href="https://toppai.vercel.app/">
+    <a href="https://www.toppai.co.tz/">
         <img src="/assets/toppaiwindow.webp" alt="Toppa AI" width="800">
     </a>
 </p>
 
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它把引导式简历构建器和 30 套专业模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。
+
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 每份简历和求职信都由运行在 **Google Cloud Run** 上的 Ruby + XeLaTeX 服务编译为真实 PDF（精简版 TeX Live 2025 镜像），而不是用浏览器重写 PDF，排版与 LaTeX 源文件完全一致。
+
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 技术栈：**Vercel** 上的 Next.js、React 与 TypeScript，**Supabase**（Postgres、Auth、行级安全）存储数据，**Google OAuth** 与邮箱验证码登录，**Brevo** 发送事务邮件，Kenja 由 DeepSeek 驱动。使用 **gcloud CLI** 与 Supabase CLI 部署，运行于 www.toppai.co.tz。
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它的双语职业助手 kenja 会跨会话记住上下文。基于 Next.js、React、TypeScript、Supabase 和 DeepSeek 构建，移动优先，适配低带宽。
 

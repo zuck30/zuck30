@@ -32,7 +32,12 @@
 <img src="https://skillicons.dev/icons?i=anaconda,pytorch,tensorflow,sklearn,opencv&perline=3"/>
 </p>
 <p>
-<img src="https://skillicons.dev/icons?i=apple,postgres,mysql,sqlite,git,github,gitlab,supabase,docker,githubactions,linux,arduino,vscode,npm,notion,vercel,netlify&perline=8"/>
+<img src="https://skillicons.dev/icons?i=apple,postgres,mysql,sqlite,git,github,gitlab,supabase,docker,githubactions,linux,arduino,vscode,npm,notion,vercel,netlify,gcp&perline=9"/>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/gcloud_CLI-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="gcloud CLI" />
+<img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
 </p>
 
 # <img src="/assets/icons/emoji/bulb.webp" alt="" width="30" height="30" align="absmiddle"> roadmap i'm focusing right now.
@@ -352,13 +357,17 @@
 
 
 <p align="center">
-    <a href="https://toppai.vercel.app/">
+    <a href="https://www.toppai.co.tz/">
         <img src="/assets/toppaiwindow.webp" alt="Toppa AI" width="800">
     </a>
 </p>
 
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 30 professional templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations.
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations.
+
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> every cv and cover letter is compiled into a real pdf by a ruby + xelatex service on **google cloud run** (slim tex live 2025 image), not by a browser pdf rewrite, so the typography matches the latex source exactly.
+
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> the stack: next.js, react and typescript on **vercel**, **supabase** (postgres, auth, row level security) for data, **google oauth** and email otp for sign-in, **brevo** for transactional email, and deepseek behind kenja. deployed with the **gcloud cli** and the supabase cli, live at www.toppai.co.tz.
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> kenja, its bilingual career assistant, keeps the context across sessions. next.js, react, typescript, supabase and deepseek, mobile first and low bandwidth.
 
