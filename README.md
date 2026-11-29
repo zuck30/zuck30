@@ -358,7 +358,7 @@
 
 <p align="center">
     <a href="https://www.toppai.co.tz/">
-        <img src="/assets/toppaiwindow.webp" alt="Toppa AI" width="800">
+        <img src="/assets/toppaiwindow.webp?v=2" alt="Toppa AI" width="800">
     </a>
 </p>
 

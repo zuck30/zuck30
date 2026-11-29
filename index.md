@@ -292,7 +292,7 @@ layout: default
         <p class="project-desc">Toppa AI is the AI career workspace for Tanzanian professionals. It pairs a guided CV builder and 250+ professional LaTeX templates with AI writing help, cover letter generation, skill-gap analysis, FitCheck job recommendations and a bilingual career assistant, Kenja, built mobile first for low-bandwidth users.</p>
         <p class="project-desc">Live at <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener">www.toppai.co.tz</a>. Every CV and cover letter is compiled into a real PDF by a Ruby + XeLaTeX service on Google Cloud Run (slim TeX Live 2025 image), with Next.js on Vercel, Supabase for data and auth, Google OAuth, email OTP and Brevo for transactional email.</p>
         <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener">
-        <img src="{{ '/assets/toppaiwindow.webp' | relative_url }}" alt="Toppa AI" width="800" loading="lazy">
+        <img src="{{ '/assets/toppaiwindow.webp?v=2' | relative_url }}" alt="Toppa AI" width="800" loading="lazy">
         </a>
         <br>
         <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener">
