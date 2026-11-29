@@ -362,6 +362,10 @@
     </a>
 </p>
 
+<p align="center">
+    <img src="/assets/mockup.webp" alt="Toppa AI mockup" width="800">
+</p>
+
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations.
 

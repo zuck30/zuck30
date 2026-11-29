@@ -324,6 +324,10 @@
     </a>
 </p>
 
+<p align="center">
+    <img src="/assets/mockup.webp" alt="Toppa AI mockup" width="800">
+</p>
+
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。
 
