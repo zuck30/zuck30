@@ -352,6 +352,14 @@ layout: default
       </div>
       
       <div class="project-gallery-item">
+        <h3 class="project-caption">Nawwi Wellness</h3>
+        <p class="project-desc">A scent studio in Dar es Salaam. Hand-poured coconut-soy candles, reed diffusers, room and linen sprays, guided scent-making workshops and a mobile candle bar. Live at <a href="https://nawwiwellness.com/" target="_blank" rel="noopener">nawwiwellness.com</a>.</p>
+        <a href="https://nawwiwellness.com/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/nawwi.webp' | relative_url }}" alt="Nawwi Wellness" width="800" loading="lazy">
+        </a>
+      </div>
+      
+      <div class="project-gallery-item">
         <h3 class="project-caption">Desk Setup</h3>
         <img src="{{ '/assets/setup.webp' | relative_url }}" alt="Desk Setup" width="800" loading="lazy">
         <img src="{{ '/assets/mac-1.webp' | relative_url }}" alt="MacBook desk setup" width="800" loading="lazy">
