@@ -1,3 +1,5 @@
+Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjumbe.vercel.app/](https://mjumbe.vercel.app/).
+
 <div align="center">
 
 # <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> this is shadrackovsky timothy john mwalyanga (sheldon).
