@@ -377,10 +377,6 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> kenja, its bilingual career assistant, keeps the context across sessions. next.js, react, typescript, supabase and deepseek, mobile first and low bandwidth.
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> mjumbe. the ai teammate for customer relationships. it remembers every customer, writes in your voice, and finishes the follow-up, across whatsapp, sms, email, instagram, telegram, facebook and web chat. one customer, one instruction, one complete trail.
-
-# live at [mjumbe.vercel.app](https://mjumbe.vercel.app) · code at [github.com/zuck30/mjumbe](https://github.com/zuck30/mjumbe).
-
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
 
 <p align="center">
