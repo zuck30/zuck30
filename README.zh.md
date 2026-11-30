@@ -331,11 +331,11 @@
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 每份简历和求职信都由运行在 **Google Cloud Run** 上的 Ruby + XeLaTeX 服务编译为真实 PDF（精简版 TeX Live 2025 镜像），而不是用浏览器重写 PDF，排版与 LaTeX 源文件完全一致。
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一。
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 技术栈：**Vercel** 上的 Next.js、React 与 TypeScript，**Supabase**（Postgres、Auth、行级安全）存储数据，**Google OAuth** 与邮箱验证码登录，**Brevo** 发送事务邮件，Kenja 由 DeepSeek 驱动。使用 **gcloud CLI** 与 Supabase CLI 部署，运行于 www.toppai.co.tz。
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)。
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它的双语职业助手 kenja 会跨会话记住上下文。基于 Next.js、React、TypeScript、Supabase 和 DeepSeek 构建，移动优先，适配低带宽。
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它的双语职业助手 kenja 会跨会话记住上下文。移动优先，适配低带宽。
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio。它是一支客户服务坐席团队，在集中地点或远程管理呼入与呼出电话。
 
