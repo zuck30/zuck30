@@ -210,18 +210,6 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
     </a>
 </p>
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> cive-gpt. your udom lifeline. a student web app for cive(informatics) students at the university of dodoma: campus map, one-tap sos alerts, an academic planner, a mental health hub, student chat and a career corner, plus an ai assistant for courses, exams and campus life.
-
-<p align="center">
-    <a href="https://civegpt.netlify.app">
-        <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="live demo">
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://github.com/zuck30/cive-gpt">
-        <img src="https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="github repository">
-    </a>
-</p>
-
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
 
 
