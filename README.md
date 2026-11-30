@@ -210,7 +210,7 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
     </a>
 </p>
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> cive-gpt. your udom lifeline. a student web app for cive/informatics students at the university of dodoma: campus map, one-tap sos alerts, an academic planner, a mental health hub, student chat and a career corner, plus an ai assistant for courses, exams and campus life.
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> cive-gpt. your udom lifeline. a student web app for cive(informatics) students at the university of dodoma: campus map, one-tap sos alerts, an academic planner, a mental health hub, student chat and a career corner, plus an ai assistant for courses, exams and campus life.
 
 <p align="center">
     <a href="https://civegpt.netlify.app">

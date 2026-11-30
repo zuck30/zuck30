@@ -170,7 +170,7 @@
     </a>
 </p>
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> cive-gpt。你的 UDOM 生命线。一款面向多多马大学 CIVE/信息学院学生的 Web 应用：校园地图、一键 SOS 求助、学业规划、心理健康中心、学生交流与职业角，并配有解答课程、考试与校园生活问题的 AI 助手。
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> cive-gpt。你的 UDOM 生命线。一款面向多多马大学 CIVE（信息学院）学生的 Web 应用：校园地图、一键 SOS 求助、学业规划、心理健康中心、学生交流与职业角，并配有解答课程、考试与校园生活问题的 AI 助手。
 
 <p align="center">
     <a href="https://civegpt.netlify.app">
