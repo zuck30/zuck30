@@ -495,7 +495,7 @@
 </p>
 
 
-# <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> nawwi wellness is a scent studio in dar es salaam: hand-poured candles, reed diffusers, room and linen sprays, scent-making workshops and a mobile candle bar. built and running at nawwiwellness.com.
+# <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> nawwi wellness is a scent studio in dar es salaam: hand-poured candles, reed diffusers, room and linen sprays, scent-making workshops and a mobile candle bar. built and running at <a href="https://nawwiwellness.com/" target="_blank" rel="noopener">nawwiwellness.com</a>.
 
 <p align="center">
     <a href="https://nawwiwellness.com/">
