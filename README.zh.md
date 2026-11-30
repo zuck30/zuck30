@@ -170,6 +170,18 @@
     </a>
 </p>
 
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> cive-gpt。你的 UDOM 生命线。一款面向多多马大学 CIVE/信息学院学生的 Web 应用：校园地图、一键 SOS 求助、学业规划、心理健康中心、学生交流与职业角，并配有解答课程、考试与校园生活问题的 AI 助手。
+
+<p align="center">
+    <a href="https://civegpt.netlify.app">
+        <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="live demo">
+    </a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/zuck30/cive-gpt">
+        <img src="https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="github repository">
+    </a>
+</p>
+
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky 也是 smarbo digital 的联合创造者。smarbo digital 是一款 Web 应用，帮助你在一个简单的仪表盘中跟踪活动的邀请、礼金与出席情况。
 
 
