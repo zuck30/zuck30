@@ -1,4 +1,4 @@
-Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjumbe.vercel.app/](https://mjumbe.vercel.app/).
+Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjumbe.vercel.app](https://mjumbe.vercel.app).
 
 <div align="center">
 

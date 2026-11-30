@@ -117,7 +117,7 @@ layout: default
             <tr>
               <td><strong>Mjumbe</strong></td>
               <td>The AI teammate for customer relationships.</td>
-              <td><a href="https://mjumbe.vercel.app/" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
+              <td><a href="https://mjumbe.vercel.app" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
             </tr>
           </tbody>
         </table>
