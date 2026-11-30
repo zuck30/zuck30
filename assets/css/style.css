@@ -779,6 +779,16 @@ a:focus-visible {
   background: var(--bg-elevated);
 }
 
+.roadmap-table a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.roadmap-table a:hover {
+  color: var(--text-primary);
+}
+
 .personality-content {
   max-width: 800px;
   margin: 0 auto;

@@ -94,6 +94,37 @@ layout: default
   </div>
 </section>
 
+  <section class="section" id="ongoing" aria-labelledby="ongoing-title">
+    <div class="wrapper">
+      <header class="section-header">
+        <h2 id="ongoing-title" class="section-title">Ongoing Projects</h2>
+      </header>
+      <div class="roadmap-table-wrapper">
+        <table class="roadmap-table">
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>What It Is</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Toppa AI</strong></td>
+              <td>An AI career workspace for Tanzanian professionals: ATS-ready CVs, job tailoring, fit checks, and clean PDF exports.</td>
+              <td><a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai.co.tz</a></td>
+            </tr>
+            <tr>
+              <td><strong>Mjumbe</strong></td>
+              <td>The AI teammate for customer relationships.</td>
+              <td><a href="https://mjumbe.vercel.app/" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="roadmap" aria-labelledby="roadmap-title">
     <div class="wrapper">
       <header class="section-header">
