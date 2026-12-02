@@ -78,6 +78,7 @@
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li><a href="#film">Film</a></li>
             <li><a href="{{ '/profile/profile-1/shadrack-profile.pdf' | relative_url }}" download>CV</a></li>
           </ul>
         </div>
@@ -184,6 +185,7 @@
           { label: 'Personality', href: '#personality', kind: 'Section' },
           { label: 'Projects', href: '#projects', kind: 'Section' },
           { label: 'Contact', href: '#contact', kind: 'Section' },
+          { label: 'Film', href: '#film', kind: 'Section' },
           { label: 'Download CV', href: '{{ "/profile/profile-1/shadrack-profile.pdf" | relative_url }}', kind: 'Document', external: true }
         ];
 
@@ -439,6 +441,38 @@
         window.addEventListener('scroll', sync, { passive: true });
         window.addEventListener('resize', sync);
         sync();
+      })();
+    </script>
+
+    <script>
+      (function() {
+        const video = document.querySelector('.film-video');
+        if (!video) return;
+        video.muted = true;
+
+        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce) {
+          video.removeAttribute('autoplay');
+          video.pause();
+          return;
+        }
+
+        let userPaused = false;
+        video.addEventListener('pause', function(e) { if (e.isTrusted) userPaused = true; });
+        video.addEventListener('play', function(e) { if (e.isTrusted) userPaused = false; });
+
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+              if (entry.isIntersecting) {
+                if (!userPaused) video.play().catch(function() {});
+              } else {
+                video.pause();
+              }
+            });
+          }, { threshold: 0.25 });
+          observer.observe(video);
+        }
       })();
     </script>
   </body>

@@ -504,3 +504,17 @@ layout: default
     </div>
   </div>
 </section>
+
+<section class="section film-section" id="film" aria-labelledby="film-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 id="film-title" class="section-title">Film</h2>
+    </header>
+    <div class="film-frame">
+      <video class="film-video" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/shadrackovsky-film-poster.jpg' | relative_url }}" aria-label="Shadrackovsky film">
+        <source src="{{ '/assets/shadrackovsky-film.mp4' | relative_url }}" type="video/mp4">
+        Your browser does not support video. <a href="{{ '/assets/shadrackovsky-film.mp4' | relative_url }}">Download the film</a>.
+      </video>
+    </div>
+  </div>
+</section>
