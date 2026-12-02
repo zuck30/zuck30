@@ -1,0 +1,170 @@
+\documentclass[12pt,a4paper]{article}
+
+% =====================================================================
+%  profile-6 - "Venture" timeline layout
+%  Base font: Helvetica. The five sibling files swap only this block.
+% =====================================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{gelasio}
+
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{calc}
+\usepackage{ragged2e}
+\usepackage[normalem]{ulem}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{accent}{HTML}{14181F}
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{muted}{HTML}{5C6470}
+\definecolor{rule}{HTML}{D8DCE2}
+\definecolor{linkblue}{HTML}{00D8FF}
+
+\ExplSyntaxOn
+\cs_new_protected:Npn \shadrack_hlink:nn #1#2
+  {
+    \tl_set:Nn \l_tmpa_tl {#2}
+    \tl_replace_all:Nnn \l_tmpa_tl {.} {.\allowbreak}
+    \tl_replace_all:Nnn \l_tmpa_tl {/} {/\allowbreak}
+    \tl_replace_all:Nnn \l_tmpa_tl {-} {-\allowbreak}
+    \regex_replace_all:nnN { ([^\s]+) } { \c{uline}\cB\{\1\cE\} } \l_tmpa_tl
+    \href {#1} { \textcolor{linkblue} { \l_tmpa_tl } }
+  }
+\NewDocumentCommand{\hlink}{mm}{\shadrack_hlink:nn {#1} {#2}}
+\ExplSyntaxOff
+\hypersetup{colorlinks=false}
+\setlength{\emergencystretch}{3em}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\RaggedRight
+\clubpenalty=10000
+\widowpenalty=10000
+\brokenpenalty=10000
+\hyphenpenalty=2500
+\exhyphenpenalty=10000
+
+\newlength{\dottedwidth}
+\newcommand{\sectionheading}[1]{%
+  \par\needspace{3\baselineskip}\vspace{9pt}%
+  \noindent
+  \settowidth{\dottedwidth}{{\fontsize{10.5}{13}\selectfont\bfseries\MakeUppercase{#1}}}%
+  \begin{tabular}{@{}l@{}}
+    {\color{accent}\fontsize{10.5}{13}\selectfont\bfseries\MakeUppercase{#1}}\\[-0.35em]
+    {\color{accent}\makebox[\dottedwidth][l]{\dotfill}}
+  \end{tabular}\par\vspace{4pt}%
+}
+\newenvironment{cvbullets}{%
+  \small
+  \begin{itemize}[leftmargin=1.2em,label={\color{accent}\small\textbullet},%
+    itemsep=1.5pt,topsep=2pt,parsep=0pt,partopsep=0pt]%
+}{\end{itemize}}
+\newcommand{\timelineentry}[5]{%
+  \par\needspace{4\baselineskip}%
+  \noindent\begin{minipage}[t]{0.20\linewidth}%
+    {\small\color{accent}\bfseries\RaggedRight #4}%
+  \end{minipage}%
+  \begin{minipage}[t]{0.77\linewidth}%
+    {\bfseries\color{ink}#1}\par
+    {\small\color{accent}#2\if\relax\detokenize{#3}\relax\else{\color{muted}, #3}\fi}\par
+    \vspace{1pt}{\small\color{ink}#5}\par
+  \end{minipage}\par\vspace{5pt}%
+}
+\newcommand{\projectentry}[4]{%
+  \par\needspace{4\baselineskip}%
+  \noindent\begin{minipage}[t]{0.20\linewidth}%
+    {\small\color{accent}\bfseries\RaggedRight #2}%
+  \end{minipage}%
+  \begin{minipage}[t]{0.77\linewidth}%
+    {\bfseries\color{ink}#1}\par
+    {\small\color{ink}#4}\par
+  \end{minipage}\par\vspace{4pt}%
+}
+\newcommand{\refentry}[3]{%
+  \par\needspace{3\baselineskip}%
+  \noindent{\bfseries\color{ink}#1}\par
+  {\small\color{muted}#2\if\relax\detokenize{#3}\relax\else, #3\fi}\par\vspace{3pt}%
+}
+\newcommand{\skillline}[2]{{\small\color{ink}\textbf{#1:} #2\par}\vspace{2.5pt}}
+
+\begin{document}
+
+{\fontsize{24}{27}\selectfont\bfseries\color{accent}\MakeUppercase{Shadrack Timothy John}}\par
+{\fontsize{10.5}{13}\selectfont\color{muted}AI/ML \& Software Engineer}\par\vspace{2pt}
+{\small\color{muted}%
+Dar es Salaam, Tanzania\enspace{\color{rule}|}\enspace +255 625 534 921, +255 774 174 921\par
+\href{mailto:mwalyangashadrack@gmail.com}{mwalyangashadrack@gmail.com}\enspace{\color{rule}|}\enspace
+\hlink{https://github.com/zuck30}{github.com/zuck30}\par
+\hlink{https://antera.co.tz}{antera.co.tz}\enspace{\color{rule}|}\enspace
+\hlink{https://zuck30.github.io/zuck30}{zuck30.github.io/zuck30}\par}
+\vspace{5pt}{\color{accent}\makebox[\linewidth][l]{\dotfill}}\vspace{2pt}
+
+\sectionheading{Professional Summary}
+{\small\color{ink}%
+Shadrack Timothy John is a full-stack developer and AI/ML engineer with over 3.5 years of experience building production software and AI-driven tools for clients across Tanzania. He works as an indie developer under \hlink{https://antera.co.tz}{ANTERA} (Advanced Neural Technologies and Engineering Research Agency), a practice delivering modern web systems, applied generative AI, and data infrastructure. His work bridges applied software engineering and independent AI research, with a focus on how low-resource languages such as Kiswahili are represented in modern language models. He is a fast learner, disciplined, and committed to professional growth, and he is looking for a role where that mix of engineering and research can be put to work.\par}
+
+\sectionheading{Professional Profile}
+\begin{cvbullets}
+  \item \textbf{Academic Background:} He is a Computer Engineering Graduate as of 2026 from the \hlink{https://www.udom.ac.tz}{University of Dodoma}, following a prior Diploma in Computer Science from the University of Dar es Salaam.
+  \item \textbf{Areas of Expertise:} His work spans \textbf{Full-Stack Web Development}, \textbf{Generative AI and LLMs}, \textbf{Data Engineering}, and \textbf{IoT and Edge Computing}.
+  \item \textbf{Key Practice:} He delivers production software for clients across Tanzania as an indie developer under \hlink{https://antera.co.tz}{ANTERA}, serving SMEs, organizations, and independent research projects.
+  \item \textbf{Digital Presence:} He publishes technical write-ups and project work at \hlink{https://antera.co.tz/blog}{antera.co.tz/blog} and \hlink{https://zuck30.github.io/zuck30}{zuck30.github.io/zuck30}.
+\end{cvbullets}
+
+\sectionheading{Professional Experience}
+\timelineentry{Indie Developer}{\hlink{https://antera.co.tz}{ANTERA}}{}{2023 to Present}{%
+His practice has delivered production web and AI systems for clients across Tanzania, including \hlink{https://swahiba.vercel.app}{Swahiba}, a Kiswahili-English chat frontend, taking each project from requirements through deployment and maintenance, alongside AI features backed by Hugging Face models, ChromaDB vector retrieval, and fine-tuned open-weight LLMs.}
+
+\timelineentry{Frontend and Product Engineering}{\hlink{https://ictpack.com}{ICTPack Solutions Ltd}}{}{}{%
+He ships ICTPack's client-facing platforms end to end, from auth and payment flows to pixel-level UI polish, across farm tracking, cybersecurity, and cross-border cargo products, usually as the sole or lead contributor on each repository. His work spans integration (JWT, OTP, and PIN auth flows, REST APIs, Google Maps, Selcom and CIPS wallets and payments, and Supabase edge functions behind the DeepSeek-powered ``Miss.\ ICTPack'' AI assistant), Swahili localization and Kiswahili defaults for the Tanzanian market, and delivery tooling (GitLab CI pipelines, README guides, and Docker configuration).}
+
+\timelineentry{NOC Technical Intern}{\hlink{https://azampay.com/}{Azampay Tanzania}}{}{Jul 2023 to Sep 2023}{%
+He took part in agile development cycles and code review, and worked to reduce response time for recurring technical faults. Alongside fellow developer Andrew Malisa, he developed an internal CLI tool that collects logs, statuses, and incidents of cron jobs.}
+
+\sectionheading{Education}
+\timelineentry{University of Dodoma}{BSc in Computer Engineering}{}{2022 to 2026}{}
+\timelineentry{College of ICT, University of Dar es Salaam}{Diploma in Computer Science}{}{2020 to 2022}{}
+
+\sectionheading{Key Skills}
+\skillline{Languages}{TypeScript, JavaScript, Python, Ruby, SQL}
+\skillline{Full-Stack}{React.js, Next.js, Tailwind CSS, TypeScript, Django, FastAPI}
+\skillline{Deployment}{Vercel, Render, Netlify, Supabase, Cloudflare, Netpoa, Google Cloud (Cloud Run)}
+\skillline{Applied AI}{Python, fine-tuning (LoRA, QLoRA), RAG, Hugging Face, ChromaDB}
+\skillline{Data}{PostgreSQL, MySQL, SQLite, pipelines, cleaning, API integration}
+\vspace{4pt}
+{\small\color{ink}%
+Shadrack's background bridges \textbf{applied software engineering} and \textbf{independent AI research}, with a specific focus on how low-resource languages are represented in modern language models. His tooling and reading lean toward the Chinese open-source ecosystem: DeepSeek, Qwen, Zhipu and MiniMax, and the organisations that publish open weights with their architecture reports. He treats it as proof that open models can stand at the frontier, and it shapes how he builds: retrieval over recall, the smallest model that does the job, and no dependence on one vendor.\par}
+
+\sectionheading{Projects}
+\projectentry{Toppa AI}{Career platform}{\hlink{https://www.toppai.co.tz}{toppai.co.tz}}{%
+A career workspace for Tanzanian professionals: guided CV builder and 250+ LaTeX templates, AI writing, cover letters, skill-gap analysis, job-fit recommendations and Kenja, a bilingual assistant. Next.js on Vercel, Supabase, Google OAuth and OTP, Brevo, DeepSeek, and LaTeX PDFs compiled on Google Cloud Run via the gcloud CLI.}
+
+\projectentry{Mjumbe}{AI product}{\hlink{https://mjumbe.vercel.app}{mjumbe.vercel.app}}{%
+An AI teammate for customer relationships that remembers every customer, writes in the user's voice and finishes the follow-up across WhatsApp, SMS, email and web chat. Built with Next.js, React, TypeScript and Tailwind CSS.}
+
+\projectentry{Swahili LM Research}{Research}{70M-parameter Transformer from scratch}{%
+He built a \textbf{70M-parameter Transformer} language model from scratch for Kiswahili-English mixed-language communication, training a custom SentencePiece tokenizer (1,400 vocab) on 200K synthetic samples ($\sim$30M tokens) and reducing training loss from 10.0 to 2.5 over 8 epochs on consumer hardware. Code: \hlink{https://github.com/zuck30/swahili-llm-scratch}{swahili-llm-scratch}.}
+
+\projectentry{Malaika}{Research}{AI companion}{%
+He fine-tuned Mistral-7B and Qwen2.5-VL-7B-Instruct via Hugging Face, integrated ChromaDB for long-term memory retrieval, and added Moondream2 for real-time visual awareness.}
+
+\sectionheading{Hobbies and Interests}
+\begin{cvbullets}
+  \item \textbf{Open To:} Full-time, remote, or contract roles in software engineering, AI/ML, or data engineering, and open-source collaboration on projects for East African languages, contexts, and problems.
+  \item \textbf{Active Interests:} His recent focus areas include \textbf{Low-Resource Language Modeling}, \textbf{Applied Generative AI}, \textbf{Computational Finance}, \textbf{Open-Source Intelligence (OSINT)}, and \textbf{AI Systems for East African Markets}.
+\end{cvbullets}
+
+\sectionheading{References}
+\refentry{Mengi Bora Mtandama}{Linguist and Chinese Translator, Mbeya, Tanzania}{Phone: 0743439773}
+\refentry{Andrew Malisa}{Developer, Azampay Tanzania, Dar es Salaam}{Phone: +255767561957}
+\refentry{Eva John Mwalyanga}{TRA, Tanzania}{Phone: +255654678467}
+
+\sectionheading{Declaration}
+{\small\color{ink}I declare that the information above is true to the best of my knowledge.\par}
+
+\end{document}

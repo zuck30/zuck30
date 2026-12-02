@@ -27,6 +27,10 @@ exclude:
   - francode/
   - profile/profile-1/*.tex
   - profile/profile-2/*.tex
+  - profile/profile-3/*.tex
+  - profile/profile-4/*.tex
+  - profile/profile-5/*.tex
+  - profile/profile-6/*.tex
   - jobs/landoffer/landoffer.tex
   - jobs/itrust/*.tex
 

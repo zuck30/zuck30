@@ -56,13 +56,37 @@ a single pass leaves the footer reading `Page 1 of ??` and the table of contents
   <tr><td><code>profile/profile-2/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-2/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-2/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-3/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (stars solid layout)</td></tr>
+  <tr><td><code>profile/profile-3/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-3/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-3/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-3/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-3/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-4/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (curriculum vitae layout)</td></tr>
+  <tr><td><code>profile/profile-4/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-4/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-4/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-4/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-4/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-5/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (structured cv layout)</td></tr>
+  <tr><td><code>profile/profile-5/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-5/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-5/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-5/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-5/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-6/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (venture timeline layout)</td></tr>
+  <tr><td><code>profile/profile-6/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-6/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-6/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-6/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-6/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
 </table>
 
 the tender documents in `tenders/wajibika-website/` are built the same way, but the whole `tenders/` directory is git ignored.
 
 # 4. font variants
 
-two designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar. regenerate a variant by copying the base file and swapping these two lines:
+six designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, and `profile-6` is the "Venture" timeline layout. regenerate a variant by copying the base file and swapping these two lines:
 
 ```latex
 \usepackage{helvet}
