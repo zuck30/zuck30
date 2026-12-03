@@ -93,10 +93,14 @@
   {\small\color{accent}#2}\par
   \vspace{1pt}{\small\color{ink}#3}\par\vspace{5pt}%
 }
-\newcommand{\refentry}[3]{%
-  \par\needspace{3\baselineskip}%
+\newcommand{\refentry}[5]{%
+  \par\needspace{4\baselineskip}%
   \noindent{\bfseries\color{ink}#1}\par
-  {\small\color{muted}#2\if\relax\detokenize{#3}\relax\else, #3\fi}\par\vspace{3pt}%
+  \if\relax\detokenize{#2}\relax\else{\small\color{muted}#2\par}\fi
+  \if\relax\detokenize{#3}\relax\else{\small\color{muted}#3\par}\fi
+  \if\relax\detokenize{#4}\relax\else{\small\color{muted}#4\par}\fi
+  \if\relax\detokenize{#5}\relax\else{\small\color{muted}Phone: #5\par}\fi
+  \vspace{4pt}%
 }
 \newcommand{\skillline}[2]{{\small\color{ink}\textbf{#1:} #2\par}\vspace{2.5pt}}
 
@@ -200,9 +204,9 @@ He communicates with integrity, respect, and empathy, organizes people around a 
 \end{cvbullets}
 
 \sectionmain{Referees}
-\refentry{Mengi Bora Mtandama}{Linguist and Chinese Translator, Mbeya, Tanzania}{Phone: 0743439773}
-\refentry{Andrew Malisa}{Developer, Azampay Tanzania, Dar es Salaam}{Phone: +255767561957}
-\refentry{Eva John Mwalyanga}{TRA, Tanzania}{Phone: +255654678467}
+\refentry{Mengi Bora Mtandama}{Linguist and Chinese Translator}{}{Mbeya, Tanzania}{0743439773}
+\refentry{Andrew Malisa}{Developer}{Azampay Tanzania}{Dar es Salaam}{+255767561957}
+\refentry{Eva John Mwalyanga}{TRA, Tanzania}{}{}{+255654678467}
 
 \sectionmain{Declaration}
 {\small\color{ink}I declare that the information above is true to the best of my knowledge.\par}
