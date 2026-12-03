@@ -18,6 +18,9 @@ jobs/
 # private memos (never commit)
 memo/
 
+# poetry source PDFs (workspace only, never commit)
+poetry/*.pdf
+
 # local agent skills (never commit)
 .opencode/skills/
 .mimocode/skills/

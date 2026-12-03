@@ -1,0 +1,119 @@
+---
+layout: default
+title: Poetry
+description: A collection of poems by shadrackovsky — verses on love, longing, memory, and the people who shape us.
+permalink: /poetry/
+---
+
+{% assign first_poem = site.data.poems | first %}
+<div class="poetry-page">
+  <header class="poetry-hero">
+    <div class="poetry-mark" aria-hidden="true">
+      <span class="poetry-glyph poetry-glyph--hero"></span>
+    </div>
+    <p class="poetry-eyebrow">Selected verses · 2025—2026</p>
+    <h1 class="poetry-title">Poetry</h1>
+    <p class="poetry-intro">Small rooms built out of longing, wonder, and the ordinary. These are the poems I keep returning to — read them slowly, and stay a while.</p>
+    <div class="poetry-hero-actions">
+      <a class="btn btn-primary" href="#{{ first_poem.slug }}">Start reading<span class="btn-arrow" aria-hidden="true"></span></a>
+      <a class="btn btn-outline" href="{{ '/' | relative_url }}">Back home<span class="btn-arrow" aria-hidden="true"></span></a>
+    </div>
+    <dl class="poetry-stats" aria-label="Collection details">
+      <div>
+        <dt>Poems</dt>
+        <dd>{{ site.data.poems | size }}</dd>
+      </div>
+      <div>
+        <dt>Collection</dt>
+        <dd>Selected</dd>
+      </div>
+      <div>
+        <dt>Years</dt>
+        <dd>2025—2026</dd>
+      </div>
+    </dl>
+  </header>
+
+  <div class="poetry-layout">
+    <aside class="poetry-toc" id="poetry-contents" aria-label="Poem contents">
+      <p class="poetry-toc-label">Contents</p>
+      <nav class="poetry-toc-nav">
+        {% for poem in site.data.poems %}
+          <a href="#{{ poem.slug }}" class="poetry-toc-link">
+            <span class="poetry-toc-num">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+            <span>{{ poem.title }}</span>
+          </a>
+        {% endfor %}
+      </nav>
+      <p class="poetry-toc-note">More verses will find their way here.</p>
+    </aside>
+
+    <div class="poetry-canvas">
+      {% for poem in site.data.poems %}
+        <article class="poem-sheet" id="{{ poem.slug }}">
+          <header class="poem-head">
+            <p class="poem-kicker">Poem {{ forloop.index | prepend: '0' | slice: -2, 2 }}{% if poem.kicker %} · {{ poem.kicker }}{% endif %}</p>
+            <h2 class="poem-title">{{ poem.title }}</h2>
+            {% if poem.note %}
+              <p class="poem-note">{{ poem.note }}</p>
+            {% endif %}
+          </header>
+
+          <div class="poem-body">
+            {% assign stanzas = poem.body | strip | newline_to_br | strip_newlines | split: "<br /><br />" %}
+            {% for stanza in stanzas %}
+              {% if stanza != '' %}
+                <p class="poem-stanza">{{ stanza }}</p>
+              {% endif %}
+            {% endfor %}
+          </div>
+
+          {% if poem.signature %}
+            <footer class="poem-foot">
+              <span aria-hidden="true"></span>
+              <p>{{ poem.signature }}</p>
+              <span aria-hidden="true"></span>
+            </footer>
+          {% endif %}
+
+          <a class="poem-back" href="#poetry-contents">Back to contents <span aria-hidden="true">↑</span></a>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const links = Array.from(document.querySelectorAll('.poetry-toc-link'));
+    const sheets = links
+      .map(function(link) { return document.querySelector(link.getAttribute('href')); })
+      .filter(Boolean);
+    if (!links.length || !sheets.length) return;
+
+    function setActive(id) {
+      links.forEach(function(link) {
+        const active = link.getAttribute('href') === '#' + id;
+        link.classList.toggle('is-active', active);
+        if (active) {
+          link.setAttribute('aria-current', 'true');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    function sync() {
+      const line = window.scrollY + 160;
+      let current = sheets[0];
+      sheets.forEach(function(sheet) {
+        if (sheet.getBoundingClientRect().top + window.scrollY <= line) current = sheet;
+      });
+      setActive(current.id);
+    }
+
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    sync();
+  })();
+</script>

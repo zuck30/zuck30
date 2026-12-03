@@ -33,6 +33,7 @@ exclude:
   - profile/profile-6/*.tex
   - jobs/landoffer/landoffer.tex
   - jobs/itrust/*.tex
+  - poetry/*.pdf
 
 collections:
   posts:
