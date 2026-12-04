@@ -340,6 +340,7 @@ a:focus-visible {
   display: flex;
   align-items: center;
   gap: var(--spacing-xs);
+  height: 40px;
   padding: var(--spacing-xs) var(--spacing-md);
   font-family: var(--font-mono);
   font-size: 0.75rem;
