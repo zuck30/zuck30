@@ -1577,10 +1577,10 @@ a:focus-visible {
 
 .poetry-layout {
   display: grid;
-  grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
+  grid-template-columns: minmax(190px, 220px) minmax(0, 1fr);
   gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: start;
-  max-width: 1240px;
+  width: min(1500px, calc(100% - 3rem));
   margin: 0 auto;
 }
 
