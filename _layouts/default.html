@@ -28,10 +28,6 @@
           <span>SHADRACKOVSKY</span>
         </a>
         
-        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
-          <span class="hamburger"></span>
-        </button>
-        
         <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
           <a href="{{ home_prefix }}#about" class="nav-item">
             <img src="https://cdn-icons-png.flaticon.com/128/4890/4890237.png" alt="" class="flaticon" aria-hidden="true">
@@ -61,7 +57,7 @@
         
         <div class="header-actions">
           <button class="search-btn" type="button" aria-label="Search (Cmd+K)" aria-keyshortcuts="Meta+K Control+K">
-            <kbd>⌘</kbd>K
+            <span class="search-label"><kbd>⌘</kbd>K</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
           </button>
           <button class="theme-toggle" type="button" aria-label="Toggle theme">
@@ -71,6 +67,9 @@
           <a href="https://github.com/zuck30" class="github-link" target="_blank" rel="noopener" aria-label="GitHub">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
           </a>
+          <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+            <span class="hamburger"></span>
+          </button>
         </div>
       </div>
     </header>
@@ -199,6 +198,8 @@
         function setOpen(open) {
           nav.classList.toggle('open', open);
           toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+          document.body.classList.toggle('nav-open', open);
+          document.body.style.overflow = open ? 'hidden' : '';
         }
 
         toggle.addEventListener('click', function() {
@@ -216,6 +217,10 @@
 
         document.addEventListener('keydown', function(event) {
           if (event.key === 'Escape') setOpen(false);
+        });
+
+        window.addEventListener('resize', function() {
+          if (window.innerWidth > 768 && nav.classList.contains('open')) setOpen(false);
         });
       })();
     </script>
