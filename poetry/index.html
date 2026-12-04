@@ -48,7 +48,9 @@ permalink: /poetry/
       {% for poem in site.data.poems %}
         <article class="poem-sheet" id="{{ poem.slug }}">
           <header class="poem-head">
-            <p class="poem-kicker">Poem {{ forloop.index | prepend: '0' | slice: -2, 2 }}{% if poem.kicker %} · {{ poem.kicker }}{% endif %}</p>
+            {% if poem.kicker %}
+              <p class="poem-kicker">{{ poem.kicker }}</p>
+            {% endif %}
             <h2 class="poem-title">{{ poem.title }}</h2>
             {% if poem.note %}
               <p class="poem-note">{{ poem.note }}</p>
