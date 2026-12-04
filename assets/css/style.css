@@ -1798,6 +1798,8 @@ a:focus-visible {
   position: relative;
   z-index: 1;
   display: flex;
+  align-items: center;
+  gap: 0.35rem;
   width: max-content;
   margin: 1.5rem auto 0;
   font-family: var(--font-mono);
@@ -1806,6 +1808,15 @@ a:focus-visible {
   text-transform: uppercase;
   color: var(--text-muted);
   text-decoration: none;
+}
+
+.poem-back-icon {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  background-color: currentColor;
+  -webkit-mask: url('../icons/back-to-contents.png') center / contain no-repeat;
+  mask: url('../icons/back-to-contents.png') center / contain no-repeat;
 }
 
 .poem-back:hover {
