@@ -1580,7 +1580,7 @@ a:focus-visible {
   grid-template-columns: minmax(200px, 240px) minmax(0, 1fr);
   gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: start;
-  max-width: 1180px;
+  max-width: 1240px;
   margin: 0 auto;
 }
 
@@ -1671,7 +1671,7 @@ a:focus-visible {
   padding: clamp(2rem, 5vw, 4rem) clamp(1.25rem, 4.5vw, 4rem);
   overflow: hidden;
   border: 1px solid var(--border);
-  border-radius: 20px;
+  border-radius: 14px;
   background: linear-gradient(180deg, var(--bg-card), var(--bg-elevated));
   background: linear-gradient(
     180deg,
@@ -1699,7 +1699,7 @@ a:focus-visible {
   position: absolute;
   inset: 10px;
   border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 8px;
   opacity: 0.35;
   pointer-events: none;
 }
@@ -1845,12 +1845,12 @@ a:focus-visible {
 
   .poem-sheet {
     padding: 1.75rem 1.25rem 2rem;
-    border-radius: 16px;
+    border-radius: 12px;
   }
 
   .poem-sheet::before {
     inset: 7px;
-    border-radius: 10px;
+    border-radius: 7px;
   }
 
   .poem-body {
