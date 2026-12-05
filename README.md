@@ -5,12 +5,6 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 # <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> this is shadrackovsky timothy john mwalyanga (sheldon).
 </div>
 
-<p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="/src/header-1.webp" alt="header banner" width="800">
-    </a>
-</p>
-
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
 [![](https://img.shields.io/badge/business-ags-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz)
 [![](https://img.shields.io/badge/instagram-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=instagram&logoColor=58a6ff)](https://instagram.com/sheddysilicon)
@@ -577,3 +571,9 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 </div>
 
 # reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
+
+<p align="center">
+    <a href="https://github.com/zuck30">
+        <img src="/src/header-1.webp" alt="header banner" width="800">
+    </a>
+</p>
