@@ -726,6 +726,80 @@ moat.</li>
 <li>the telco partnership is the difference between a hobby and a
 business.</li>
 </ul>
+<h1 id="7-kotlin-react-native-or-pwa">7. kotlin, react native, or
+pwa</h1>
+<blockquote>
+<p>i was thinking a kotlin or react native app what do you think?</p>
+</blockquote>
+<p><strong>reply.</strong></p>
+<p>for a short-drama app in tanzania, the app is mostly a vertical video
+feed, episode list, paywall, mobile-money checkout, phone login,
+downloads and push. video playback is native in all three options. the
+real differences are app size, performance on low-end android, payments,
+and how fast you can ship.</p>
+<table>
+<thead>
+<tr>
+<th>option</th>
+<th>pros</th>
+<th>cons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>kotlin (native android)</td>
+<td>best performance and smallest app; media3/exoplayer, offline
+downloads, background playback, workmanager; native intents for
+ussd/deep links, sms otp and mobile money; play store distribution; good
+on low-end devices</td>
+<td>android only; ios needs a separate app later; slower if you are not
+already an android dev; more ui code</td>
+</tr>
+<tr>
+<td>react native</td>
+<td>one codebase for android and ios; you already know
+react/next/typescript; fast ui iteration; large ecosystem; video still
+runs on native exoplayer</td>
+<td>larger app size; native modules for payments, sms, background
+playback and downloads; can be slower on low-end android; expo go is not
+enough, use bare workflow or dev builds</td>
+</tr>
+<tr>
+<td>pwa (next.js)</td>
+<td>fastest to ship; one codebase for web and mobile web; no app-store
+fees; easy to share by link or whatsapp; you already know next.js; easy
+to change the paywall and content</td>
+<td>weaker offline and downloads; push notifications are limited on ios;
+no play store presence; video caching and drm are harder; users may not
+trust a browser paywall; data usage</td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-i-would-do">what i would do</h2>
+<p>start with the pwa. it fits the market: android-first,
+data-sensitive, mobile-money-first, and it avoids the 30% app-store cut
+while you are still testing content and pricing. use next.js, hls at
+240p/360p/480p, phone-number login with sms otp, and a mobile-money
+checkout through clickspesa, selcom, azampay or pesapal.</p>
+<p>if the content and paywall hold, wrap the pwa in a trusted web
+activity for the play store, or build a kotlin app for the retention
+features: offline downloads, push, background playback and native
+payment deep links. kotlin is the better long-term fit for a video-first
+android product in this market.</p>
+<p>choose react native only if ios is a near-term requirement and you
+want one codebase. use the bare workflow, react-native-video, native
+modules for mobile money and sms, and test on a 2gb android go device
+before you commit.</p>
+<p>the order:</p>
+<ol type="1">
+<li>pwa plus mobile money. prove the hook and the paywall.</li>
+<li>kotlin app for android retention and the play store.</li>
+<li>react native or a separate swift app only if ios becomes worth
+it.</li>
+</ol>
+<p>do not start with a heavy native app before the content works.
+reelshort spends about 55% of revenue on acquisition; the app is the
+storefront, not the moat.</p>
 <h1 id="sources">sources</h1>
 <ul>
 <li>the mermaid's tear on reelshort: <a
