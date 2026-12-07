@@ -26,11 +26,7 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 
 # how i work.
 
-i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is.
-
-# principles.
-
-i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
+i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
 
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
