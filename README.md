@@ -26,10 +26,10 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 
 <p align="center">
     <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs" alt="zuck30's GitHub stats" />
+        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30's GitHub stats" />
     </a>
     <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical" alt="top languages used by zuck30" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="top languages used by zuck30" />
     </a>
 </p>
 
