@@ -94,6 +94,22 @@ layout: default
   </div>
 </section>
 
+<section class="section" id="github" aria-labelledby="github-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 id="github-title" class="section-title">GitHub Stats</h2>
+    </header>
+    <div class="github-stats">
+      <a href="https://github.com/zuck30" target="_blank" rel="noopener">
+        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&amp;show_icons=true&amp;theme=radical&amp;hide=stars,contribs&amp;card_width=500&amp;line_height=30" alt="zuck30's GitHub stats" loading="lazy">
+      </a>
+      <a href="https://github.com/zuck30" target="_blank" rel="noopener">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&amp;layout=compact&amp;theme=radical&amp;card_width=500" alt="top languages used by zuck30" loading="lazy">
+      </a>
+    </div>
+  </div>
+</section>
+
   <section class="section" id="ongoing" aria-labelledby="ongoing-title">
     <div class="wrapper">
       <header class="section-header">

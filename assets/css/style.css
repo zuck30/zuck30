@@ -864,6 +864,34 @@ a:focus-visible {
   gap: var(--spacing-lg);
 }
 
+.github-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.github-stats a {
+  display: block;
+  line-height: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.github-stats a:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.github-stats img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -1299,6 +1327,10 @@ a:focus-visible {
   }
 
   .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .github-stats {
     grid-template-columns: 1fr;
   }
 }
