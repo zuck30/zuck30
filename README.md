@@ -24,6 +24,14 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="top languages used by zuck30" width="500" /></a>
 </p>
 
+# how i work.
+
+i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is.
+
+# principles.
+
+i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
+
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
 <p>

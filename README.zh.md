@@ -28,6 +28,14 @@
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="zuck30 最常使用的语言" width="500" /></a>
 </p>
 
+# 我的工作方式。
+
+我分四步工作：发现、架构、构建、打磨。最后一步有一个简单的检验标准：当再拿掉任何东西都会改变它的本质时，这个网站才算完成。
+
+# 原则。
+
+我坚持六条原则。第一条：界面由一个个决定构成，而最小的那些决定，往往决定了作品是经过深思熟虑，还是出于偶然。
+
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> 我每天使用的技术。
 
 <p>

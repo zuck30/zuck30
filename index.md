@@ -26,6 +26,19 @@ layout: default
   </div>
 </section>
 
+<section class="section" id="how-i-work" aria-labelledby="how-i-work-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 id="how-i-work-title" class="section-title">How I Work</h2>
+    </header>
+    <div class="how-i-work">
+      <p>I work in four steps: discover, architect, build and refine. The last one has a simple test: the site is finished when there is nothing left to take away without changing what it is.</p>
+      <h3>Principles</h3>
+      <p>I keep six principles. The first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.</p>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="skills" aria-labelledby="skills-title">
   <div class="wrapper">
     <header class="section-header">
