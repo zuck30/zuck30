@@ -2035,7 +2035,7 @@ a:focus-visible {
 
 .blog-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(258px, 1fr));
   gap: 0;
   max-width: 820px;
   margin: 0 auto;
