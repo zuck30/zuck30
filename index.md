@@ -28,11 +28,12 @@ layout: default
 
 <section class="section" id="how-i-work" aria-labelledby="how-i-work-title">
   <div class="wrapper">
-    <header class="section-header">
-      <h2 id="how-i-work-title" class="section-title">How I Work</h2>
-    </header>
-    <div class="how-i-work">
-      <p>i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.</p>
+    <div class="how-i-work" markdown="1">
+
+# how i work.
+
+i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
+
     </div>
   </div>
 </section>
