@@ -23,12 +23,7 @@
 # 我的 github 统计。
 
 <p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30 的 GitHub 统计" />
-    </a>
-    <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="zuck30 最常使用的语言" />
-    </a>
+    <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30 的 GitHub 统计" width="49%" /></a><a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="zuck30 最常使用的语言" width="49%" /></a>
 </p>
 
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> 我每天使用的技术。
