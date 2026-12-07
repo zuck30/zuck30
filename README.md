@@ -16,6 +16,17 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 
 # **hello** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **i'm shadrack t.j.m**, i am a ferocious **ai - ml** and **software engineer** from tanzania <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">, doing web applications development, desktop applications, machine learning, retrieval-augmented generation, models fine-tuning and building systems around frontier ai models. i didn't grow up with a computer in my room until my lovely grandmother in heaven bought me my first laptop (second-hand old elitebook) when i joined college. i've built this journey fueled by tiring, long nights, insatiable curiosity, and a genuine love for understanding how things work and connected since i was a young boy. i'm obsessed with karpathy, ilya, lecun, andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
 
+# my github stats.
+
+<p align="center">
+    <a href="https://github.com/zuck30">
+        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical" alt="zuck30's GitHub stats" />
+    </a>
+    <a href="https://github.com/zuck30">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical" alt="top languages used by zuck30" />
+    </a>
+</p>
+
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
 <p>
