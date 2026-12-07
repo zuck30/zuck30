@@ -340,9 +340,9 @@ layout: default
       </div>
       
       <div class="project-gallery-item">
-        <h3 class="project-caption">Antera : My Business</h3>
-        <img src="{{ '/assets/tech-showcase-photoroom.webp' | relative_url }}" alt="Antera Tech Showcase" width="400" loading="lazy">
-        <img src="{{ '/assets/antera.webp' | relative_url }}" alt="Antera Logo" width="400" loading="lazy">
+        <h3 class="project-caption">antera : My Business</h3>
+        <img src="{{ '/assets/tech-showcase-photoroom.webp' | relative_url }}" alt="antera Tech Showcase" width="400" loading="lazy">
+        <img src="{{ '/assets/antera.webp' | relative_url }}" alt="antera Logo" width="400" loading="lazy">
       </div>
       
       <div class="project-gallery-item">
