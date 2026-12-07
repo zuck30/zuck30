@@ -85,7 +85,7 @@ layout: default
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase" class="tech-logo" title="Supabase">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" class="tech-logo" title="Vercel">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="Google Cloud" class="tech-logo" title="Google Cloud">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gnubash/gnubash-original.svg" alt="gcloud CLI" class="tech-logo" title="gcloud CLI">
+          <img src="{{ '/assets/icons/google-cloud-run.svg' | relative_url }}" alt="Cloud Run" class="tech-logo" title="Cloud Run">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" alt="Netlify" class="tech-logo" title="Netlify">
         </div>
         <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" align="absmiddle"></a>
