@@ -24,10 +24,10 @@
 
 <p align="center">
     <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs" alt="zuck30 的 GitHub 统计" />
+        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30 的 GitHub 统计" />
     </a>
     <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical" alt="zuck30 最常使用的语言" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="zuck30 最常使用的语言" />
     </a>
 </p>
 
