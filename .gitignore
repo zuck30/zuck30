@@ -38,3 +38,7 @@ _site/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+
+# private conversation records (never commit)
+app.md
+app.html
