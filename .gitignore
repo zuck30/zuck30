@@ -39,6 +39,5 @@ _site/
 *.fdb_latexmk
 *.synctex.gz
 
-# private conversation records (never commit)
+# private conversation record (never commit)
 app.md
-app.html
