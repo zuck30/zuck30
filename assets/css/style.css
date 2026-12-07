@@ -2033,6 +2033,11 @@ a:focus-visible {
   }
 }
 
+.blog-grid {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
 .blog-meta {
   font-family: var(--font-mono);
   font-size: 0.72rem;
