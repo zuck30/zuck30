@@ -2110,26 +2110,20 @@ a:focus-visible {
   text-transform: uppercase;
 }
 
-.blog-card-index {
-  font-variant-numeric: tabular-nums;
-}
-
-.blog-card-cat {
-  margin-inline-start: 0.55rem;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
 .blog-card-arrow {
+  width: 24px;
+  height: 24px;
   margin-inline-start: auto;
-  line-height: 1;
-  transition: transform 0.2s ease, color 0.15s ease;
+  object-fit: contain;
+  transition: transform 0.2s ease;
 }
 
 .blog-card:hover .blog-card-arrow {
   transform: translateX(3px);
-  color: var(--accent);
+}
+
+[data-theme="dark"] .blog-card-arrow {
+  filter: invert(1);
 }
 
 .blog-card-body {

@@ -15,9 +15,7 @@ permalink: /blog/
       <a class="blog-card" href="{{ post.url | relative_url }}" style="--i: {{ forloop.index0 }}">
         <span class="blog-card-bg" aria-hidden="true"></span>
         <span class="blog-card-media" aria-hidden="true">
-          <span class="blog-card-index">{{ forloop.index | prepend: '000' | slice: -3, 3 }}</span>
-          <span class="blog-card-cat">{{ post.category | default: 'notes' }}</span>
-          <span class="blog-card-arrow">→</span>
+          <img class="blog-card-arrow" src="https://cdn-icons-png.flaticon.com/128/9903/9903638.png" alt="">
         </span>
         <div class="blog-card-body">
           <h3 class="blog-card-title">{{ post.title }}</h3>
