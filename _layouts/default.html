@@ -41,6 +41,10 @@
             <img src="https://cdn-icons-png.flaticon.com/128/12673/12673734.png" alt="" class="flaticon" aria-hidden="true">
             Projects
           </a>
+          <a href="{{ '/blog/' | relative_url }}" class="nav-item{% if page.url contains '/blog/' %} is-active{% endif %}">
+            <img src="https://cdn-icons-png.flaticon.com/128/2297/2297872.png" alt="" class="flaticon" aria-hidden="true">
+            Blog
+          </a>
           <a href="{{ '/poetry/' | relative_url }}" class="nav-item{% if page.url == '/poetry/' %} is-active{% endif %}">
             <span class="poetry-glyph" aria-hidden="true"></span>
             Poetry
@@ -82,6 +86,7 @@
             <li><a href="{{ home_prefix }}#about">About</a></li>
             <li><a href="{{ home_prefix }}#skills">Skills</a></li>
             <li><a href="{{ home_prefix }}#projects">Projects</a></li>
+            <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
             <li><a href="{{ '/poetry/' | relative_url }}">Poetry</a></li>
             <li><a href="{{ home_prefix }}#contact">Contact</a></li>
             <li><a href="{{ home_prefix }}#film">Film</a></li>
@@ -238,6 +243,7 @@
           { label: 'Roadmap', href: '{{ home_prefix }}#roadmap', kind: 'Section' },
           { label: 'Personality', href: '{{ home_prefix }}#personality', kind: 'Section' },
           { label: 'Projects', href: '{{ home_prefix }}#projects', kind: 'Section' },
+          { label: 'Blog', href: '{{ "/blog/" | relative_url }}', kind: 'Page', page: true },
           { label: 'Contact', href: '{{ home_prefix }}#contact', kind: 'Section' },
           { label: 'Film', href: '{{ home_prefix }}#film', kind: 'Section' },
           { label: 'Poetry', href: '{{ "/poetry/" | relative_url }}', kind: 'Page', page: true },

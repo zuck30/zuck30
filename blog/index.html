@@ -1,0 +1,24 @@
+---
+layout: default
+title: blog
+permalink: /blog/
+---
+
+<section class="section" id="blog">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 class="section-title">Blog</h2>
+      <p class="section-subtitle">notes on building software for this market.</p>
+    </header>
+    <div class="cards-grid">
+      {% for post in site.posts %}
+      <article class="card">
+        <p class="blog-meta">{{ post.date | date: "%B %-d, %Y" }}{% if post.read_time %} · {{ post.read_time }}{% endif %}</p>
+        <h3 class="card-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p class="card-desc">{{ post.excerpt | strip_html | truncate: 180 }}</p>
+        <a href="{{ post.url | relative_url }}" class="card-btn">{{ post.link_text | default: "read post" }} <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" align="absmiddle"></a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
