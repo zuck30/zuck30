@@ -30,7 +30,38 @@ neither is trying to win on taste. they optimize click-through, episode completi
 
 the thing worth studying is the funnel, not the UI: the ad is the first episode, the site is the install cta, and the paywall lands exactly where the tension peaks.
 
+# 3. are they ai?
+
+> those videos are ai generated right? they look like kind animations too but i know it's AI. the drama that hooked me was 'The Mermaids Tear' their ways of design you know, what are they? put app.md in this repo zuck30 please
+
+**reply.**
+
+yes, and for this one it's official. reelshort's own faq calls *the mermaid's tear* "an ai-generated animated reelshort original production": 55 episodes, the first 15 free, then paid. it topped the paid microdrama charts for two weeks (about 56.6 million views in one week), so it's not a side experiment.
+
+the look isn't hand-drawn animation. it's a generative pipeline — script → keyframes/storyboards → image-to-video → voice/dub → edit. that's why it reads as "kind of animation" but with the uncanny, slightly morphing motion. the ai does the fantasy heavy lifting (mermaid, sea goddess, magic) that would be expensive to shoot.
+
+reelshort mixes both: real cast-and-crew dramas, and ai-generated animated originals. its faq labels every title yes/no, and by late 2026 most new releases were the ai kind.
+
+the design grammar:
+- vertical 9:16, face-first framing, close-ups; the phone is the screen
+- 60–120 second episodes, three beats, cut on the cliffhanger
+- archetypes and tropes: hidden identity, betrayal, revenge, mermaid / werewolf / ceo / mafia
+- high-contrast, saturated fantasy palettes; costumes do the character work
+- dubbed voices and subtitles, localized titles, many languages
+- first ~15 episodes free, then coins / vip / ads
+
+the ads are their own ai layer: synthetic scenes, synthetic voiceovers, recut from the show or invented for the ad. the ad you saw can be more ai than the episode it is selling.
+
+note: app.md lives at the root of zuck30 (main). github pages serves it raw at /app.md and as a styled page at /app.html.
+
+# sources
+
+- the mermaid's tear on reelshort — https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58b
+- reelshort's ai faq and labelling, via shortdramadesk — https://shortdramadesk.com/blog/is-reelshort-ai-generated
+- the hollywood reporter vertical index, via threads — https://www.threads.com/@hollywoodreporter/post/Dfz5anllLjP
+
 # links
 
 - reelshort — https://www.reelshort.com/
 - flickreels — https://www.flickreels.net/
+- the mermaid's tear — https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58b
