@@ -82,8 +82,6 @@ a single pass leaves the footer reading `Page 1 of ??` and the table of contents
   <tr><td><code>profile/profile-6/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
 </table>
 
-the tender documents in `tenders/wajibika-website/` are built the same way, but the whole `tenders/` directory is git ignored.
-
 # 4. font variants
 
 six designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, and `profile-6` is the "Venture" timeline layout. regenerate a variant by copying the base file and swapping these two lines:
