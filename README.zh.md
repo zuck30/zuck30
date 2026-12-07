@@ -27,7 +27,7 @@
         <img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical" alt="zuck30 的 GitHub 统计" />
     </a>
     <a href="https://github.com/zuck30">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical" alt="zuck30 最常使用的语言" />
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&hide=Jupyter%20Notebook" alt="zuck30 最常使用的语言" />
     </a>
 </p>
 
