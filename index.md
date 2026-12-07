@@ -29,7 +29,7 @@ layout: default
 {% capture how_i_work %}
 # how i work.
 
-i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
+# i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
 {% endcapture %}
 
 <section class="section" id="how-i-work" aria-labelledby="how-i-work-title">
