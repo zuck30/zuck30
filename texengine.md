@@ -80,15 +80,27 @@ a single pass leaves the footer reading `Page 1 of ??` and the table of contents
   <tr><td><code>profile/profile-6/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-6/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-6/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-7/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>mathptmx (software engineer timeline layout)</td></tr>
+  <tr><td><code>profile/profile-7/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
+  <tr><td><code>profile/profile-7/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
+  <tr><td><code>profile/profile-7/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
+  <tr><td><code>profile/profile-7/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
+  <tr><td><code>profile/profile-7/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
 </table>
 
 # 4. font variants
 
-six designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, and `profile-6` is the "Venture" timeline layout. regenerate a variant by copying the base file and swapping these two lines:
+seven designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, `profile-6` is the "Venture" timeline layout, and `profile-7` is the "Software Engineer Timeline (Exact)" boxed table with the TikZ timeline. regenerate a variant by copying the base file and swapping the font block. for `profile-1` to `profile-6` that is these two lines:
 
 ```latex
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
+```
+
+for `profile-7` the base block is a single line, since its template is a serif design:
+
+```latex
+\usepackage{mathptmx} % Times New Roman style font
 ```
 
 for the variant block:
