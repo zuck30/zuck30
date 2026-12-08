@@ -854,6 +854,41 @@ downloads, push and app-store presence come from.</li>
 hits a real wall, or if react native turns out slower on a 2gb android
 go device than expected. the order is fixed: prove the hook and the
 paywall in the pwa first, then build the app for retention.</p>
+<h2 id="how-to-make-it-fast-on-low-end-devices">how to make it fast on
+low-end devices</h2>
+<p>the react native step will use expo, and the real test device is a
+2gb ram phone. if you are targeting markets where 2GB RAM phones are
+common, you can make a React Native app perform well by following a few
+strict practices:</p>
+<ul>
+<li><strong>Use the New Architecture &amp; Hermes:</strong> Ensure
+Hermes (the lightweight JS engine built for React Native) and the New
+Architecture (Fabric/TurboModules) are enabled. Hermes drastically
+reduces startup time and memory consumption. In Expo this is
+<code>newArchEnabled: true</code> in app.json, and Hermes is already the
+default engine.</li>
+<li><strong>Replace FlatList with FlashList:</strong> Standard lists
+struggle with memory recycling on low-end phones. Shopify's
+@shopify/flash-list recycles views much more efficiently, keeping
+scrolling at a steady 60fps. It runs in Expo with no config plugin.</li>
+<li><strong>Optimize Images Aggressively:</strong> Use a caching library
+like expo-image or react-native-fast-image, serve WebP formats, and
+ensure your backend resizes images before sending them to the phone.
+With Expo, expo-image is the default pick.</li>
+<li><strong>Keep Animations on the UI Thread:</strong> Use
+react-native-reanimated instead of the built-in Animated API so
+animations don't stutter when the JavaScript thread gets busy.
+Reanimated already ships with Expo.</li>
+<li><strong>Enable ProGuard / R8 and App Bundles:</strong> Shrink your
+Android build size and strip unused native code so the app takes up less
+memory on disk and in RAM. In EAS Build this is
+<code>enableProguardInReleaseBuilds: true</code>, and an AAB is what the
+Play Store takes anyway.</li>
+</ul>
+<p>expo go is not enough for this. the moment payments, sms otp or
+background playback pull in a native module, use a development build
+(<code>npx expo prebuild</code> or an eas build), and test it on a 2gb
+android go device before trusting any of the numbers.</p>
 <h1 id="sources">sources</h1>
 <ul>
 <li>the mermaid's tear on reelshort: <a
