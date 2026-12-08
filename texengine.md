@@ -152,7 +152,7 @@ these are never committed. if you forget, they appear as untracked files and mus
 
 `_config.yml` excludes every `.tex` source, so github pages publishes only the pdfs. push the rebuilt pdf alongside the `.tex`, or the download link keeps serving the old one:
 
-https://zuck30.github.io/zuck30/profile/profile-6/shadrack-profile-lato.pdf
+https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf
 
 # 8. troubleshooting
 
