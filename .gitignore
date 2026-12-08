@@ -45,3 +45,6 @@ app.md
 # local app deployment plan (never commit, served locally on port 5500)
 plan.md
 plan.html
+
+# papo brand assets live in the papo repo (workspace only)
+papo/
