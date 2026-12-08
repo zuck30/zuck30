@@ -835,6 +835,25 @@ swift app is the other option.</li>
 <p>do not start with a heavy native app before the content works.
 reelshort spends about 55% of revenue on acquisition; the app is the
 storefront, not the moat.</p>
+<h2 id="decision">decision</h2>
+<blockquote>
+<p>i will start with pwa, then react native.</p>
+</blockquote>
+<p>decided on 2026-12-08. this is the plan now, not a suggestion.</p>
+<ol type="1">
+<li>pwa first. next.js, phone-number login with sms otp, mobile-money
+checkout, hls at 240p/360p/480p. no app-store cut while the content and
+the paywall are still being tested. share it by link and whatsapp, and
+wrap it in a trusted web activity for the play store when it holds.</li>
+<li>react native second. one codebase for android and ios, staying in
+react/next/typescript, video on native exoplayer, and native modules for
+mobile money, sms and background playback. this is where offline
+downloads, push and app-store presence come from.</li>
+</ol>
+<p>kotlin and flutter stay on the shelf. they come back only if the pwa
+hits a real wall, or if react native turns out slower on a 2gb android
+go device than expected. the order is fixed: prove the hook and the
+paywall in the pwa first, then build the app for retention.</p>
 <h1 id="sources">sources</h1>
 <ul>
 <li>the mermaid's tear on reelshort: <a
