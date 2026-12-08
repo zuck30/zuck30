@@ -16,7 +16,7 @@ Ongoing projects: [https://toppai.co.tz](https://toppai.co.tz) and [https://mjum
 
 # **hello** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **i'm shadrack t.j.m**, i am a ferocious **ai - ml** and **software engineer** from tanzania <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">, doing web applications development, desktop applications, machine learning, retrieval-augmented generation, models fine-tuning and building systems around frontier ai models. i didn't grow up with a computer in my room until my lovely grandmother in heaven bought me my first laptop (second-hand old elitebook) when i joined college. i've built this journey fueled by tiring, long nights, insatiable curiosity, and a genuine love for understanding how things work and connected since i was a young boy. i'm obsessed with karpathy, ilya, lecun, andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
 
-# my github stats.
+# stats.
 
 <p align="center">
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30's GitHub stats" width="500" /></a>
