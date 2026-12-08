@@ -26,16 +26,13 @@ layout: default
   </div>
 </section>
 
-{% capture how_i_work %}
-# how i work.
-
-# i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
-{% endcapture %}
-
 <section class="section" id="how-i-work" aria-labelledby="how-i-work-title">
   <div class="wrapper">
+    <header class="section-header">
+      <h2 id="how-i-work-title" class="section-title">How I Work</h2>
+    </header>
     <div class="how-i-work">
-      {{ how_i_work | markdownify }}
+      <p>i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.</p>
     </div>
   </div>
 </section>
@@ -531,20 +528,6 @@ layout: default
           Email Me
         </a>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section film-section" id="film" aria-labelledby="film-title">
-  <div class="wrapper">
-    <header class="section-header">
-      <h2 id="film-title" class="section-title">Film</h2>
-    </header>
-    <div class="film-frame">
-      <video class="film-video" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/shadrackovsky-film-poster.jpg' | relative_url }}" aria-label="Shadrackovsky film">
-        <source src="{{ '/assets/shadrackovsky-film.mp4' | relative_url }}" type="video/mp4">
-        Your browser does not support video. <a href="{{ '/assets/shadrackovsky-film.mp4' | relative_url }}">Download the film</a>.
-      </video>
     </div>
   </div>
 </section>

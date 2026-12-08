@@ -911,7 +911,6 @@ href="https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58
             <li><a href="https://zuck30.github.io/zuck30/#projects">Projects</a></li>
             <li><a href="https://zuck30.github.io/zuck30/poetry/">Poetry</a></li>
             <li><a href="https://zuck30.github.io/zuck30/#contact">Contact</a></li>
-            <li><a href="https://zuck30.github.io/zuck30/#film">Film</a></li>
             <li><a href="https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf" download>CV</a></li>
           </ul>
         </div>
@@ -1066,7 +1065,6 @@ href="https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58
           { label: 'Personality', href: '/zuck30/#personality', kind: 'Section' },
           { label: 'Projects', href: '/zuck30/#projects', kind: 'Section' },
           { label: 'Contact', href: '/zuck30/#contact', kind: 'Section' },
-          { label: 'Film', href: '/zuck30/#film', kind: 'Section' },
           { label: 'Poetry', href: '/zuck30/poetry/', kind: 'Page', page: true },
           { label: 'Download CV', href: '/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf', kind: 'Document', external: true }
         ];
@@ -1331,38 +1329,6 @@ href="https://www.reelshort.com/movie/the-mermaid-s-tear-6ae05732c3f25f52170eb58
         window.addEventListener('scroll', sync, { passive: true });
         window.addEventListener('resize', sync);
         sync();
-      })();
-    </script>
-
-    <script>
-      (function() {
-        const video = document.querySelector('.film-video');
-        if (!video) return;
-        video.muted = true;
-
-        const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (reduce) {
-          video.removeAttribute('autoplay');
-          video.pause();
-          return;
-        }
-
-        let userPaused = false;
-        video.addEventListener('pause', function(e) { if (e.isTrusted) userPaused = true; });
-        video.addEventListener('play', function(e) { if (e.isTrusted) userPaused = false; });
-
-        if ('IntersectionObserver' in window) {
-          const observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-              if (entry.isIntersecting) {
-                if (!userPaused) video.play().catch(function() {});
-              } else {
-                video.pause();
-              }
-            });
-          }, { threshold: 0.25 });
-          observer.observe(video);
-        }
       })();
     </script>
   </body>
