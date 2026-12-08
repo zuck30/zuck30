@@ -726,15 +726,16 @@ moat.</li>
 <li>the telco partnership is the difference between a hobby and a
 business.</li>
 </ul>
-<h1 id="7-kotlin-react-native-or-pwa">7. kotlin, react native, or
-pwa</h1>
+<h1 id="7-kotlin-react-native-flutter-or-pwa">7. kotlin, react native,
+flutter, or pwa</h1>
 <blockquote>
-<p>i was thinking a kotlin or react native app what do you think?</p>
+<p>i was thinking a kotlin or react native app what do you think? and i
+was thinking of flutter too.</p>
 </blockquote>
 <p><strong>reply.</strong></p>
 <p>for a short-drama app in tanzania, the app is mostly a vertical video
 feed, episode list, paywall, mobile-money checkout, phone login,
-downloads and push. video playback is native in all three options. the
+downloads and push. video playback is native in all four options. the
 real differences are app size, performance on low-end android, payments,
 and how fast you can ship.</p>
 <table>
@@ -756,6 +757,17 @@ on low-end devices</td>
 already an android dev; more ui code</td>
 </tr>
 <tr>
+<td>flutter</td>
+<td>one codebase for android and ios; single ui layer, so it looks the
+same everywhere; good 60fps feel with impeller; small-ish apk once you
+tree-shake; video via video_player, better: media_kit or chewie wrapping
+exoplayer; dart is easy to pick up</td>
+<td>dart is one more language, and your web/next skills do not carry
+over; video, background playback and downloads still need platform
+channels; bigger apk than pure kotlin; plugins for payments, sms and
+downloads are thinner; ios still needs a mac to build</td>
+</tr>
+<tr>
 <td>react native</td>
 <td>one codebase for android and ios; you already know
 react/next/typescript; fast ui iteration; large ecosystem; video still
@@ -775,6 +787,28 @@ trust a browser paywall; data usage</td>
 </tr>
 </tbody>
 </table>
+<h2 id="where-flutter-sits">where flutter sits</h2>
+<p>flutter is the strongest "one app for both platforms" answer after
+react native, and in some ways better: one ui codebase instead of a
+bridge, predictable 60fps, and a single rendering path so android and
+ios look identical. for a video feed with a paywall, that consistency
+matters when you are shipping fast.</p>
+<p>the costs are real for this product though. dart is not web, so the
+next.js/react skills you already have do not transfer. video playback,
+background playback, offline downloads and push all end up in platform
+channels or third-party plugins, which is the same native work you were
+trying to avoid. and the apk is bigger than a lean kotlin build, which
+matters on 2g and low-end android.</p>
+<p>the honest ranking for your case:</p>
+<ul>
+<li>pwa: fastest, cheapest, best fit for testing content and
+paywall.</li>
+<li>kotlin: best android product once you know what you are
+selling.</li>
+<li>flutter: best if ios is coming soon and you want one team and one
+codebase.</li>
+<li>react native: fine if you want to stay in the javascript world.</li>
+</ul>
 <h2 id="what-i-would-do">what i would do</h2>
 <p>start with the pwa. it fits the market: android-first,
 data-sensitive, mobile-money-first, and it avoids the 30% app-store cut
@@ -786,16 +820,17 @@ activity for the play store, or build a kotlin app for the retention
 features: offline downloads, push, background playback and native
 payment deep links. kotlin is the better long-term fit for a video-first
 android product in this market.</p>
-<p>choose react native only if ios is a near-term requirement and you
-want one codebase. use the bare workflow, react-native-video, native
-modules for mobile money and sms, and test on a 2gb android go device
-before you commit.</p>
+<p>choose flutter if you want one app for android and ios from one
+codebase and you are fine writing dart. pick react native instead only
+if you want to stay in javascript and ios is a near-term requirement.
+for either, use native video playback, native modules for mobile money
+and sms, and test on a 2gb android go device before you commit.</p>
 <p>the order:</p>
 <ol type="1">
 <li>pwa plus mobile money. prove the hook and the paywall.</li>
 <li>kotlin app for android retention and the play store.</li>
-<li>react native or a separate swift app only if ios becomes worth
-it.</li>
+<li>flutter or react native only if ios becomes worth it. a separate
+swift app is the other option.</li>
 </ol>
 <p>do not start with a heavy native app before the content works.
 reelshort spends about 55% of revenue on acquisition; the app is the
