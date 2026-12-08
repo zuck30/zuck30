@@ -889,6 +889,114 @@ Play Store takes anyway.</li>
 background playback pull in a native module, use a development build
 (<code>npx expo prebuild</code> or an eas build), and test it on a 2gb
 android go device before trusting any of the numbers.</p>
+<h1 id="8-brand-and-logo">8. brand and logo</h1>
+<p>name: papo. chosen 2026-12-08. "papo hapo" means right here, right
+now, which is what the product sells. candidate tagline: "drama, papo
+hapo."</p>
+<h2 id="reelshorts-logo-sampled">reelshort's logo, sampled</h2>
+<p>the reference is reelshort's app icon, sampled from the 512px app
+store artwork on 2026-12-08. the mark is a bold white R with a play
+button cutout, on a diagonal gradient, with a small TV label in the
+corner.</p>
+<table>
+<thead>
+<tr>
+<th>position on the icon</th>
+<th>hex</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>top-left, pink</td>
+<td>#e83ba7</td>
+</tr>
+<tr>
+<td>upper-left</td>
+<td>#ee3590</td>
+</tr>
+<tr>
+<td>mid pink</td>
+<td>#fa2c5d</td>
+</tr>
+<tr>
+<td>center red, the most common color after white</td>
+<td>#ff2641</td>
+</tr>
+<tr>
+<td>bottom-right, orange</td>
+<td>#f97628</td>
+</tr>
+<tr>
+<td>lettermark</td>
+<td>#ffffff</td>
+</tr>
+</tbody>
+</table>
+<p>the structure is: a hot gradient running pink to red to orange, one
+white letter you can read at 40px, and a small corner label. that is the
+category language.</p>
+<h2 id="papo-logo-colors">papo logo colors</h2>
+<p>same structure, papo's palette, so it reads as the same category
+without being a copy.</p>
+<table>
+<thead>
+<tr>
+<th>element</th>
+<th>value</th>
+<th>use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gradient start, top-left</td>
+<td>#ff9500</td>
+<td>amber, the light end</td>
+</tr>
+<tr>
+<td>gradient mid</td>
+<td>#ff5a1f</td>
+<td>papo primary, the body of the icon</td>
+</tr>
+<tr>
+<td>gradient end, bottom-right</td>
+<td>#d93e00</td>
+<td>deep, the anchor</td>
+</tr>
+<tr>
+<td>mark, the word papo or a single p</td>
+<td>#ffffff</td>
+<td>white on orange, same as reelshort's R</td>
+</tr>
+<tr>
+<td>corner label, optional papo tag</td>
+<td>#0b0b0f on #f59e0b</td>
+<td>black on gold, gold is the paid and brand signal</td>
+</tr>
+<tr>
+<td>mark on dark backgrounds</td>
+<td>#f5f5f7</td>
+<td>app UI, player, share cards</td>
+</tr>
+</tbody>
+</table>
+<p>the gradient in one line:</p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode css"><code class="sourceCode css"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>background<span class="in">:</span> linear-gradient<span class="in">(</span>135deg<span class="op">,</span> <span class="pp">#ff9500</span> 0%<span class="op">,</span> <span class="pp">#ff5a1f</span> 45%<span class="op">,</span> <span class="pp">#d93e00</span> 100%<span class="in">)</span>;</span></code></pre></div>
+<p>the direction matches reelshort, top-left to bottom-right at 135deg,
+but where theirs ends in orange, papo's ends in deep red-orange and
+starts in gold, so at thumbnail size the two do not read as the same
+icon.</p>
+<p>these are not a separate palette. the logo gradient is the brand
+palette: #ff9500, #ff5a1f and #d93e00 are the same three values as the
+brand's gradient partner, primary and pressed colors in plan.md. one
+palette, used in two places.</p>
+<h2 id="the-icon-decision">the icon decision</h2>
+<p>the gradient icon is the choice for the store listing. it carries
+heat and looks like it belongs in the entertainment category. a black
+square with an orange mark reads more like a utility.</p>
+<p>the black square with an orange papo mark is kept as the fallback for
+small and monochrome contexts: favicon, notification icon, and the
+android adaptive icon background.</p>
 <h1 id="sources">sources</h1>
 <ul>
 <li>the mermaid's tear on reelshort: <a
