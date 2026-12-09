@@ -453,6 +453,12 @@ Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel
 
 # my creative workflow follows that spirit. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
 
+# my editors: neovim, dressed up with NvChad, and vscode right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. vscode i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
+
+<p align="center">
+    <img src="/assets/nvchad.webp" alt="my NvChad setup" width="800">
+</p>
+
 # <img src="/assets/icons/emoji/dragon.webp" alt="" width="30" height="30" align="absmiddle"> and yes, i am genuinely obsessed with chinese ai, chinese models, chinese tools and chinese open source. this is not a phase, it's a conviction:
 
 # **deepseek (深度求索)** my main api. open weights, brutal efficiency, honest research. my swahili-lm and malaika are bootstrapped on it. deepseek-v3 and r1 proved that open source can stand at the frontier.
