@@ -146,6 +146,11 @@ layout: default
               <td>The AI teammate for customer relationships.</td>
               <td><a href="https://mjumbe.vercel.app" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
             </tr>
+            <tr>
+              <td><strong>PapoApp</strong></td>
+              <td>Short Swahili drama episodes streamed daily — first 15 episodes free.</td>
+              <td><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp.netlify.app</a></td>
+            </tr>
           </tbody>
         </table>
       </div>
