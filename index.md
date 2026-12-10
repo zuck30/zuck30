@@ -3,6 +3,7 @@ layout: default
 ---
 
 <section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-photo" aria-hidden="true" style="background-image: url('{{ '/assets/fotoroom.png' | relative_url }}');"></div>
   <h1 id="hero-title" class="hero-title">shadrackovsky</h1>
   <h2 class="hero-headline">AI/ML & Software Engineer from <span class="highlight">Tanzania</span></h2>
   <p class="hero-subtitle">Building intelligent systems with LLMs, RAG, fine-tuning, and modern web and desktop technologies. Self-taught, late-night coder, obsessed with Chinese open-source AI.</p>
@@ -43,7 +44,7 @@ layout: default
       <h2 id="skills-title" class="section-title">Skills</h2>
     </header>
     <div class="cards-grid">
-      <article class="card">
+      <article class="card card-with-photo">
         <h3 class="card-title">Languages & Core</h3>
         <div class="skills-logos">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="tech-logo" title="Python">
@@ -58,7 +59,7 @@ layout: default
         </div>
         <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" align="absmiddle"></a>
       </article>
-      <article class="card">
+      <article class="card card-with-photo">
         <h3 class="card-title">Frameworks & Tools</h3>
         <div class="skills-logos">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="tech-logo" title="React">
@@ -70,7 +71,7 @@ layout: default
         </div>
         <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" align="absmiddle"></a>
       </article>
-      <article class="card">
+      <article class="card card-with-photo">
         <h3 class="card-title">AI & Data</h3>
         <div class="skills-logos">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" class="tech-logo" title="PyTorch">
@@ -82,7 +83,7 @@ layout: default
         </div>
         <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" align="absmiddle"></a>
       </article>
-      <article class="card">
+      <article class="card card-with-photo">
         <h3 class="card-title">Cloud & DevOps</h3>
         <div class="skills-logos">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" class="tech-logo" title="Docker">

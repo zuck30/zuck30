@@ -547,6 +547,20 @@ a:focus-visible {
   mask-image: radial-gradient(closest-side, #000 30%, transparent 78%);
 }
 
+/* Faint portrait behind the hero intro */
+.hero-photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: center 42%;
+  background-size: contain;
+  opacity: 0.12;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(closest-side, #000 42%, transparent 90%);
+  mask-image: radial-gradient(closest-side, #000 42%, transparent 90%);
+}
+
 @keyframes hero-mesh-drift {
   0% {
     transform: translate(-50%, -54%) scale(1);
@@ -1027,6 +1041,31 @@ a:focus-visible {
 
 .card:hover::before {
   opacity: 1;
+}
+
+/* Faint portrait watermark on the skills cards */
+.card-with-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image: url('../for-card.png');
+  background-repeat: no-repeat;
+  background-position: right -6% bottom -14%;
+  background-size: 52% auto;
+  opacity: 0.07;
+  filter: grayscale(100%);
+  pointer-events: none;
+  transition: opacity var(--transition);
+}
+
+.card-with-photo:hover::after {
+  opacity: 0.11;
+}
+
+.card-with-photo > * {
+  position: relative;
+  z-index: 1;
 }
 
 .card-icon {
