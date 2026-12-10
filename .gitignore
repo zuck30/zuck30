@@ -42,9 +42,8 @@ _site/
 # private conversation record (never commit)
 app.md
 
-# local app deployment plan (never commit, served locally on port 5500)
+# local app deployment plan (never commit the .md; the .html is published)
 plan.md
-plan.html
 
 # papo brand assets live in the papo repo (workspace only)
 papo/

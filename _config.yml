@@ -23,6 +23,8 @@ exclude:
   - Gemfile.lock
   - node_modules
   - vendor
+  - plan.md
+  - app.md
   - glitchcodedemo/
   - francode/
   - profile/profile-1/*.tex
