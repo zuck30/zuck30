@@ -424,6 +424,64 @@ a:focus-visible {
   stroke: var(--accent);
 }
 
+/* Liquid shimmer ring on the navbar action buttons */
+.search-btn,
+.theme-toggle,
+.github-link {
+  position: relative;
+  isolation: isolate;
+}
+
+.search-btn::after,
+.theme-toggle::after,
+.github-link::after {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  border-radius: inherit;
+  padding: 2px;
+  pointer-events: none;
+  opacity: 0.45;
+  background-size: 220% 220%;
+  background-image: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.6) 30%,
+    rgba(181, 166, 66, 0.45) 50%,
+    rgba(255, 255, 255, 0.08) 70%,
+    rgba(181, 166, 66, 0.55) 100%
+  );
+  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  -webkit-mask-clip: content-box, border-box;
+  -webkit-mask-composite: xor;
+  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  mask-clip: content-box, border-box;
+  mask-composite: exclude;
+  animation: liquid-edge-flow 9s ease-in-out infinite;
+  transition: opacity 0.2s ease;
+}
+
+.search-btn:hover::after,
+.theme-toggle:hover::after,
+.github-link:hover::after {
+  opacity: 0.9;
+}
+
+.search-btn:hover,
+.theme-toggle:hover,
+.github-link:hover {
+  box-shadow: 0 8px 22px rgba(181, 166, 66, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .search-btn::after,
+  .theme-toggle::after,
+  .github-link::after {
+    animation: none;
+  }
+}
+
 .main {
   flex: 1;
   padding: var(--spacing-3xl) 0;
