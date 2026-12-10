@@ -134,7 +134,7 @@ img.inline-emoji {
 }
 
 .tech-logo {
-  height: 24px;
+  height: 36px;
   width: auto;
   margin: 0 6px 6px 0;
   transition: opacity var(--transition);
@@ -147,7 +147,7 @@ img.inline-emoji {
 .skills-logos {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 16px;
   justify-content: center;
   align-items: center;
   margin-top: var(--spacing-md);
@@ -988,9 +988,14 @@ a:focus-visible {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: var(--spacing-xl);
+  min-height: 320px;
   transition: all var(--transition);
   position: relative;
   overflow: hidden;
+}
+
+.card-btn {
+  margin-top: auto;
 }
 
 /* Liquid glow ring, ported from papo's modal surfaces */
