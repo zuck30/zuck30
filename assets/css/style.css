@@ -98,6 +98,13 @@ img {
   outline: none !important;
 }
 
+/* Emoji and icons that should sit inside a sentence, not on their own line */
+img.inline-emoji {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0.15em;
+}
+
 .flaticon {
   width: var(--icon-size);
   height: var(--icon-size);
