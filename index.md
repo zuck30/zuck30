@@ -193,7 +193,11 @@ layout: default
       <div class="personality-content">
         <p>I'm shadrackovsky, calm, deliberate, and quietly obsessive. I think in systems, I work in silence, and I let the work speak. I resonate very deeply with Chinese culture in that: the discipline, the patience, the 书香 (shūxiāng) tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.</p>
         
-        <p>My creative workflow follows that spirit. I observe first, prototype fast, iterate relentlessly, and polish until it feels right. I keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. Deep work over noise. Finish over talk.</p>
+        <p>My creative workflow follows that spirit. I go wide to understand a system, then go deep to make it reliable. I observe first, prototype fast, iterate relentlessly, and polish until it feels right. I keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. Deep work over noise. Finish over talk.</p>
+
+        <p>My editors: Neovim, dressed up with NvChad, and VS Code right next to it. I use both. NvChad gives me Catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. VS Code I keep for debuggers, notebooks, Jupyter and the extension-heavy work. I live in both all day, so they have to be pretty and they have to be fast.</p>
+
+        <p><img src="{{ '/assets/nvchad.webp' | relative_url }}" alt="My NvChad setup editing papo" width="800" loading="lazy"></p>
         
         <p>And yes, I am genuinely obsessed with Chinese AI, Chinese models, Chinese tools and Chinese open source. This is not a phase, it's a conviction:</p>
         
