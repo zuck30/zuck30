@@ -1084,9 +1084,9 @@ a:focus-visible {
   justify-content: center;
   gap: 0.35rem;
   width: 100%;
-  padding: var(--spacing-md);
+  padding: 0.45rem 1rem;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   font-weight: 600;
   color: var(--text-secondary);
   background: var(--bg-elevated);
