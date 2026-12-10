@@ -509,6 +509,20 @@ a:focus-visible {
   margin: 0 auto var(--spacing-3xl);
 }
 
+/* Faint laptop-neon backdrop behind the hero intro */
+.hero-photo {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: center 40%;
+  background-size: contain;
+  opacity: 0.25;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+}
+
 /* Fine grain to break up gradient banding */
 .hero::after {
   content: "";

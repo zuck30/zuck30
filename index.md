@@ -3,6 +3,7 @@ layout: default
 ---
 
 <section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-photo" aria-hidden="true" style="background-image: url('{{ '/assets/laptop-neon-for-card-background-removed.webp' | relative_url }}');"></div>
   <h1 id="hero-title" class="hero-title">shadrackovsky</h1>
   <h2 class="hero-headline">AI/ML & Software Engineer from <span class="highlight">Tanzania</span></h2>
   <p class="hero-subtitle">Building intelligent systems with LLMs, RAG, fine-tuning, and modern web and desktop technologies. Self-taught, late-night coder, obsessed with Chinese open-source AI.</p>
