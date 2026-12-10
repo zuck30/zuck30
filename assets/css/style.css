@@ -521,20 +521,6 @@ a:focus-visible {
   mask-image: radial-gradient(closest-side, #000 30%, transparent 78%);
 }
 
-/* Faint portrait behind the hero intro */
-.hero-photo {
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background-repeat: no-repeat;
-  background-position: center 35%;
-  background-size: contain;
-  opacity: 0.22;
-  filter: brightness(1.1) contrast(1.02);
-  pointer-events: none;
-  -webkit-mask-image: radial-gradient(closest-side, #000 60%, transparent 100%);
-  mask-image: radial-gradient(closest-side, #000 60%, transparent 100%);
-}
 
 
 .hero-badge {
