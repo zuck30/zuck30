@@ -35,7 +35,7 @@
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> 我每天使用的技术。
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,cpp,bash,html,css&perline=9"/>
+<img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,bash,html,css&perline=9"/>
 </p>
 <p>
 <img src="https://skillicons.dev/icons?i=java,react,fastapi,tailwind,vite&perline=6"/>

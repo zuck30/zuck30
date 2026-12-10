@@ -29,7 +29,7 @@ Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel
 # <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,cpp,bash,html,css&perline=9"/>
+<img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,bash,html,css&perline=9"/>
 </p>
 <p>
 <img src="https://skillicons.dev/icons?i=java,react,fastapi,tailwind,vite&perline=6"/>
