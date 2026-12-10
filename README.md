@@ -399,14 +399,6 @@ Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel
 </p>
 
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> afyaos.
-
-<p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="/assets/afyaos.webp" alt="antera logo" width="800">
-    </a>
-</p>
-
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> dandadan.
 # this project is a cinematic, spa anime recommendation engine.
 

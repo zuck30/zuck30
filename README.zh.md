@@ -367,14 +367,6 @@
 </p>
 
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> afyaos。
-
-<p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="/assets/afyaos.webp" alt="antera logo" width="800">
-    </a>
-</p>
-
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> dandadan。
 # 这个项目是一个电影感十足的单页动漫推荐引擎。
 

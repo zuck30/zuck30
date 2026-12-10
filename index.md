@@ -382,11 +382,6 @@ layout: default
       </div>
       
       <div class="project-gallery-item">
-        <h3 class="project-caption">AfyaOS</h3>
-        <img src="{{ '/assets/afyaos.webp' | relative_url }}" alt="AfyaOS" width="800" loading="lazy">
-      </div>
-      
-      <div class="project-gallery-item">
         <h3 class="project-caption">DanDaDan : Anime Recommendation Engine</h3>
         <p class="project-desc">A cinematic, single-page anime recommendation engine. Type your mood, thoughts, or previous anime and the engine recommends an anime for you.</p>
         <a href="https://animedandadan.vercel.app" target="_blank" rel="noopener">
