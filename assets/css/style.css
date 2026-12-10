@@ -434,7 +434,8 @@ a:focus-visible {
 
 .search-btn::after,
 .theme-toggle::after,
-.github-link::after {
+.github-link::after,
+.card-btn::after {
   content: "";
   position: absolute;
   inset: -2px;
@@ -464,7 +465,8 @@ a:focus-visible {
 
 .search-btn:hover::after,
 .theme-toggle:hover::after,
-.github-link:hover::after {
+.github-link:hover::after,
+.card-btn:hover::after {
   opacity: 0.9;
 }
 
@@ -477,7 +479,8 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .search-btn::after,
   .theme-toggle::after,
-  .github-link::after {
+  .github-link::after,
+  .card-btn::after {
     animation: none;
   }
 }
@@ -1093,6 +1096,8 @@ a:focus-visible {
   transition: all var(--transition);
   text-align: center;
   text-decoration: none;
+  position: relative;
+  isolation: isolate;
 }
 
 .card-btn:hover {
@@ -1101,6 +1106,7 @@ a:focus-visible {
   background: var(--accent-dim);
   text-decoration: none;
   transform: translateY(-1px);
+  box-shadow: 0 8px 22px rgba(181, 166, 66, 0.18);
 }
 
 .footer {
