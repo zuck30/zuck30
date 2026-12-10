@@ -375,9 +375,7 @@ Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations.
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose.
-
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
 

@@ -343,9 +343,7 @@
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。
 
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一。
-
-# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio。它是一支客户服务坐席团队，在集中地点或远程管理呼入与呼出电话。
 
