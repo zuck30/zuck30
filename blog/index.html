@@ -20,7 +20,7 @@ permalink: /blog/
         <div class="blog-card-body">
           <h3 class="blog-card-title">{{ post.title }}</h3>
           <p class="blog-card-subtitle">{{ post.content | strip_html | truncate: 160 }}</p>
-          <span class="blog-card-meta">{{ post.date | date: "%B %-d, %Y" }}{% if post.read_time %} · {{ post.read_time }}{% endif %}</span>
+          <span class="blog-card-meta">{{ post.date | date: "%B %-d, %Y" }}{% if post.read_time %}, {{ post.read_time }}{% endif %}</span>
         </div>
       </a>
       {% endfor %}
