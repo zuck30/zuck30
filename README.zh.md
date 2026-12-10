@@ -461,15 +461,6 @@
 </p>
 
 
-# <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> nawwi wellness 是达累斯萨拉姆的香氛工作室：手工浇注蜡烛、藤条扩香、空间与织物喷雾，还有调香工作坊和移动蜡烛吧。已上线：nawwiwellness.com。
-
-<p align="center">
-    <a href="https://nawwiwellness.com/">
-        <img src="/assets/nawwi.webp" alt="Nawwi Wellness" width="800">
-    </a>
-</p>
-
-
 # <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> 今天就雇佣 shadrackovsky。
 
 <p align="center">
