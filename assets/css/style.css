@@ -1027,7 +1027,7 @@ a:focus-visible {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background-image: url('../for-card.png');
+  background-image: url('../laptop-neon-for-card.webp');
   background-repeat: no-repeat;
   background-position: right -6% bottom -14%;
   background-size: 52% auto;
@@ -2192,7 +2192,7 @@ a:focus-visible {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: url('../for-card.png') no-repeat right bottom / auto 100%;
+  background: url('../laptop-neon-for-card.webp') no-repeat right bottom / auto 100%;
   -webkit-mask-image: linear-gradient(to right, transparent 30%, #000 70%);
   mask-image: linear-gradient(to right, transparent 30%, #000 70%);
   pointer-events: none;
