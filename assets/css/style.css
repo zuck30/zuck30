@@ -527,12 +527,13 @@ a:focus-visible {
   z-index: -1;
   inset: 0;
   background-repeat: no-repeat;
-  background-position: center 18%;
-  background-size: cover;
-  opacity: 0.2;
+  background-position: center 35%;
+  background-size: contain;
+  opacity: 0.4;
+  filter: brightness(1.35) contrast(1.05);
   pointer-events: none;
-  -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
-  mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+  -webkit-mask-image: radial-gradient(closest-side, #000 60%, transparent 100%);
+  mask-image: radial-gradient(closest-side, #000 60%, transparent 100%);
 }
 
 
