@@ -450,15 +450,16 @@ a:focus-visible {
   border-radius: inherit;
   padding: 2px;
   pointer-events: none;
-  opacity: 0.45;
+  opacity: 0.75;
   background-size: 220% 220%;
   background-image: linear-gradient(
     120deg,
-    rgba(255, 255, 255, 0.06) 0%,
-    rgba(255, 255, 255, 0.6) 30%,
-    rgba(181, 166, 66, 0.45) 50%,
-    rgba(255, 255, 255, 0.08) 70%,
-    rgba(181, 166, 66, 0.55) 100%
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.9) 25%,
+    rgba(181, 166, 66, 0.95) 45%,
+    rgba(255, 255, 255, 0.2) 65%,
+    rgba(181, 166, 66, 0.95) 85%,
+    rgba(255, 255, 255, 0.45) 100%
   );
   -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
   -webkit-mask-clip: content-box, border-box;
@@ -474,13 +475,13 @@ a:focus-visible {
 .theme-toggle:hover::after,
 .github-link:hover::after,
 .card-btn:hover::after {
-  opacity: 0.9;
+  opacity: 1;
 }
 
 .search-btn:hover,
 .theme-toggle:hover,
 .github-link:hover {
-  box-shadow: 0 8px 22px rgba(181, 166, 66, 0.18);
+  box-shadow: 0 8px 26px rgba(181, 166, 66, 0.42);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -660,12 +661,12 @@ a:focus-visible {
 .btn-primary::after {
   background-image: linear-gradient(
     120deg,
-    rgba(181, 166, 66, 0.55) 0%,
-    rgba(255, 255, 255, 0.9) 28%,
-    rgba(201, 184, 74, 0.5) 48%,
-    rgba(255, 255, 255, 0.14) 66%,
-    rgba(181, 166, 66, 0.8) 84%,
-    rgba(255, 255, 255, 0.35) 100%
+    rgba(181, 166, 66, 0.75) 0%,
+    rgba(255, 255, 255, 1) 28%,
+    rgba(201, 184, 74, 0.7) 48%,
+    rgba(255, 255, 255, 0.25) 66%,
+    rgba(181, 166, 66, 0.95) 84%,
+    rgba(255, 255, 255, 0.55) 100%
   );
 }
 
@@ -674,7 +675,7 @@ a:focus-visible {
   color: #0f0f11;
   background: var(--accent-hover);
   border-color: var(--accent-hover);
-  box-shadow: 0 12px 28px rgba(181, 166, 66, 0.28);
+  box-shadow: 0 12px 32px rgba(181, 166, 66, 0.42);
 }
 
 .btn-outline {
@@ -684,16 +685,17 @@ a:focus-visible {
 }
 
 .btn-outline::after {
-  inset: -2px;
-  padding: 2px;
-  opacity: 0.55;
+  inset: -3px;
+  padding: 3px;
+  opacity: 0.75;
   background-image: linear-gradient(
     120deg,
-    rgba(255, 255, 255, 0.06) 0%,
-    rgba(255, 255, 255, 0.6) 30%,
-    rgba(181, 166, 66, 0.45) 50%,
-    rgba(255, 255, 255, 0.08) 70%,
-    rgba(181, 166, 66, 0.55) 100%
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.85) 25%,
+    rgba(181, 166, 66, 0.85) 45%,
+    rgba(255, 255, 255, 0.15) 65%,
+    rgba(181, 166, 66, 0.9) 85%,
+    rgba(255, 255, 255, 0.35) 100%
   );
 }
 
@@ -1005,18 +1007,18 @@ a:focus-visible {
   mask-clip: content-box, border-box;
   mask-composite: exclude;
   animation: liquid-edge-flow 12s ease-in-out infinite;
-  opacity: 0.25;
+  opacity: 0.45;
   transition: opacity var(--transition);
 }
 
 .card:hover {
   border-color: var(--border-hover);
   transform: translateY(-4px);
-  box-shadow: 0 24px 60px -24px rgba(181, 166, 66, 0.35), var(--shadow-lg);
+  box-shadow: 0 24px 60px -24px rgba(181, 166, 66, 0.45), var(--shadow-lg);
 }
 
 .card:hover::before {
-  opacity: 0.85;
+  opacity: 1;
 }
 
 /* Faint portrait watermark on the skills cards */
