@@ -1809,7 +1809,6 @@ a:focus-visible {
   margin-bottom: 1.25rem;
   font-family: var(--font-serif);
   font-size: clamp(3rem, 8vw, 5.2rem);
-  font-style: italic;
   font-weight: 500;
   line-height: 0.95;
   letter-spacing: -0.04em;
