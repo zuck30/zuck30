@@ -154,6 +154,10 @@ layout: default
           </tbody>
         </table>
       </div>
+      <figure class="ongoing-shot">
+        <figcaption class="ongoing-shot-caption">Tanlo</figcaption>
+        <img src="{{ '/assets/tanlo.webp' | relative_url }}" alt="Tanlo, an ongoing mobile app" width="800" loading="lazy">
+      </figure>
     </div>
   </section>
 

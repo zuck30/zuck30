@@ -838,6 +838,24 @@ a:focus-visible {
   margin-top: var(--spacing-lg);
 }
 
+.ongoing-shot {
+  max-width: 900px;
+  margin: var(--spacing-xl) auto 0;
+  text-align: center;
+}
+
+.ongoing-shot-caption {
+  margin-bottom: var(--spacing-sm);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ongoing-shot img {
+  margin: 0 auto;
+}
+
 .roadmap-table {
   width: 100%;
   max-width: 900px;
