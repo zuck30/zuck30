@@ -1,4 +1,4 @@
-Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app) and [PapoApp](https://papoapp.netlify.app).
+Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app) and [PapoApp](https://papoapp.netlify.app).
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo, an ongoing mobile app.
 
