@@ -148,7 +148,7 @@ layout: default
             </tr>
             <tr>
               <td><strong>PapoApp</strong></td>
-              <td>Short Swahili drama episodes streamed daily — first 15 episodes free.</td>
+              <td>Short Swahili drama episodes streamed daily, first 15 episodes free.</td>
               <td><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp.netlify.app</a></td>
             </tr>
           </tbody>
