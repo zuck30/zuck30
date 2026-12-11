@@ -1,8 +1,8 @@
-# texengine.md
+## texengine.md
 
 how the `.tex` files in this repo become the `.pdf` files that ship with it. there is **no ci step, no makefile, no `latexmk`**: every pdf is compiled locally and committed. github pages only serves the committed pdf, and the `.tex` sources are excluded from the build (see `_config.yml`).
 
-# 1. engine
+## 1. engine
 
 <table align="center">
   <tr><td><strong>engine</strong></td><td><code>pdflatex</code>, pdftex 3.141592653-2.6-1.40.27</td></tr>
@@ -13,7 +13,7 @@ how the `.tex` files in this repo become the `.pdf` files that ship with it. the
 
 check the local install with `pdflatex --version`. pdflatex is used rather than xelatex or lualatex because every document here needs only typefaces that ship with tex live. system fonts such as real cambria or georgia would need xelatex with `fontspec`.
 
-# 2. the build command
+## 2. the build command
 
 every document is built with the same loop, three times:
 
@@ -23,7 +23,7 @@ for i in 1 2 3; do
 done
 ```
 
-# the three passes
+## the three passes
 
 <table align="center">
   <tr><td><strong>pass 1</strong></td><td>writes <code>.aux</code>, <code>.toc</code> and <code>.out</code>, cross references are still <code>??</code></td></tr>
@@ -33,14 +33,14 @@ done
 
 a single pass leaves the footer reading `Page 1 of ??` and the table of contents empty. two passes are usually enough, three is the safe habit, and it is what fixes the `Page \thepage\ of \pageref{LastPage}` pattern used in the tender documents.
 
-# flags
+## flags
 
 <table align="center">
   <tr><td><strong>-interaction=nonstopmode</strong></td><td>never stop for keyboard input, run to the end so the log is complete</td></tr>
   <tr><td><strong>-halt-on-error</strong></td><td>abort on the first hard error instead of producing a broken pdf</td></tr>
 </table>
 
-# 3. documents in this repo
+## 3. documents in this repo
 
 <table align="center">
   <tr><td><strong>source</strong></td><td><strong>output</strong></td><td><strong>face</strong></td></tr>
@@ -88,7 +88,7 @@ a single pass leaves the footer reading `Page 1 of ??` and the table of contents
   <tr><td><code>profile/profile-7/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
 </table>
 
-# 4. font variants
+## 4. font variants
 
 seven designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, `profile-6` is the "Venture" timeline layout, and `profile-7` is the "Software Engineer Timeline (Exact)" boxed table with the TikZ timeline. regenerate a variant by copying the base file and swapping the font block. for `profile-1` to `profile-6` that is these two lines:
 
@@ -121,7 +121,7 @@ xelatex document.tex   # with \usepackage{fontspec} and \setmainfont{Cambria}
 
 keep the sans variants on `\sfdefault` and the serif variants, cambria, garamond and georgia, on the default roman family.
 
-# 5. verify without opening a viewer
+## 5. verify without opening a viewer
 
 ghostscript does the checking:
 
@@ -140,7 +140,7 @@ gs -q -dNOPAUSE -dBATCH -dFirstPage=1 -dLastPage=1 \
 
 a clean build means zero lines starting with `!` in the log, and ideally no `LaTeX Warning` or `Overfull \hbox` lines.
 
-# 6. clean up build artefacts
+## 6. clean up build artefacts
 
 ```bash
 rm -f *.aux *.log *.out *.toc
@@ -148,13 +148,13 @@ rm -f *.aux *.log *.out *.toc
 
 these are never committed. if you forget, they appear as untracked files and must not be staged.
 
-# 7. relationship to the site
+## 7. relationship to the site
 
 `_config.yml` excludes every `.tex` source, so github pages publishes only the pdfs. push the rebuilt pdf alongside the `.tex`, or the download link keeps serving the old one:
 
 https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf
 
-# 8. troubleshooting
+## 8. troubleshooting
 
 <table align="center">
   <tr><td><strong>symptom</strong></td><td><strong>cause and fix</strong></td></tr>
