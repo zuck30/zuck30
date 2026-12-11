@@ -573,6 +573,8 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 # reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
 
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> scan to visit.
+
 <div align="center">
 <table cellspacing="0" cellpadding="8">
   <tr>
@@ -588,10 +590,4 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </td>
   </tr>
 </table>
-</div>
-
-<div align="center">
-
-# scan to visit
-
 </div>

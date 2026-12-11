@@ -11,6 +11,8 @@
 # <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> 这是 shadrackovsky timothy john mwalyanga（sheldon）。
 </div>
 
+# <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 扫码访问。
+
 <div align="center">
 <table cellspacing="0" cellpadding="8">
   <tr>
@@ -26,12 +28,6 @@
     </td>
   </tr>
 </table>
-</div>
-
-<div align="center">
-
-# 扫码访问
-
 </div>
 
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
