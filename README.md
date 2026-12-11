@@ -578,3 +578,11 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
         <img src="/src/header-1.webp" alt="header banner" width="800">
     </a>
 </p>
+
+<p align="center">
+    <a href="https://zuck30.github.io/zuck30/">
+        <img src="/assets/qrcode_zuck30.github.io.png" alt="QR code to zuck30.github.io" width="180">
+    </a>
+    <br>
+    <sub>scan to visit <a href="https://zuck30.github.io/zuck30/">zuck30.github.io</a></sub>
+</p>
