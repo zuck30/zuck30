@@ -11,11 +11,22 @@
 # <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> 这是 shadrackovsky timothy john mwalyanga（sheldon）。
 </div>
 
-<p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="/src/header-1.webp" alt="header banner" width="800">
-    </a>
-</p>
+<div align="center">
+<table cellspacing="0" cellpadding="8">
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/zuck30">
+        <img src="/src/header-1.webp" alt="header banner" width="540">
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://zuck30.github.io/zuck30/">
+        <img src="/assets/qrcode_zuck30.github.io.png" alt="扫码访问 zuck30.github.io" width="180">
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
 
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
 [![](https://img.shields.io/badge/business-ags-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz)
@@ -521,11 +532,3 @@
 </div>
 
 # reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
-
-<p align="center">
-    <a href="https://zuck30.github.io/zuck30/">
-        <img src="/assets/qrcode_zuck30.github.io.png" alt="扫码访问 zuck30.github.io" width="180">
-    </a>
-    <br>
-    <sub>扫码访问 <a href="https://zuck30.github.io/zuck30/">zuck30.github.io</a></sub>
-</p>
