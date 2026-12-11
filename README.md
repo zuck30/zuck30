@@ -1,6 +1,6 @@
 Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app) and [PapoApp](https://papoapp.netlify.app).
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo, an ongoing mobile app.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo, an ongoing mobile app.
 
 <p align="center">
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
@@ -8,7 +8,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 <div align="center">
 
-### <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> this is shadrackovsky timothy john mwalyanga (sheldon).
+## <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> this is shadrackovsky timothy john mwalyanga (sheldon).
 </div>
 
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
@@ -20,7 +20,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/zuck30/zuck30/blob/main/README.zh.md)
 
 
-### **hello** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **i'm shadrack t.j.m**, i am a ferocious **ai - ml** and **software engineer** from tanzania <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">, doing web applications development, desktop applications, machine learning, retrieval-augmented generation, models fine-tuning and building systems around frontier ai models. i didn't grow up with a computer in my room until my lovely grandmother in heaven bought me my first laptop (second-hand old elitebook) when i joined college. i've built this journey fueled by tiring, long nights, insatiable curiosity, and a genuine love for understanding how things work and connected since i was a young boy. i'm obsessed with karpathy, ilya, lecun, andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
+## **hello** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **i'm shadrack t.j.m**, i am a ferocious **ai - ml** and **software engineer** from tanzania <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">, doing web applications development, desktop applications, machine learning, retrieval-augmented generation, models fine-tuning and building systems around frontier ai models. i didn't grow up with a computer in my room until my lovely grandmother in heaven bought me my first laptop (second-hand old elitebook) when i joined college. i've built this journey fueled by tiring, long nights, insatiable curiosity, and a genuine love for understanding how things work and connected since i was a young boy. i'm obsessed with karpathy, ilya, lecun, andrew ng, bengio, radford, ian goodfellow, alex krizhevsky, georgi gerganov.
 
 <p align="center">
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30's GitHub stats" width="500" /></a>
@@ -28,11 +28,11 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="top languages used by zuck30" width="500" /></a>
 </p>
 
-### how i work.
+## how i work.
 
-### i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
+## i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
 
-### <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
+## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,ruby,django,js,ts,bash,html,css&perline=9"/>
@@ -52,7 +52,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
 </p>
 
-### <img src="/assets/icons/emoji/bulb.webp" alt="" width="30" height="30" align="absmiddle"> roadmap i'm focusing right now.
+## <img src="/assets/icons/emoji/bulb.webp" alt="" width="30" height="30" align="absmiddle"> roadmap i'm focusing right now.
 
 <div align="center">
 
@@ -96,9 +96,9 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 </div>
 
-### <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> my learning framework.
+## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> my learning framework.
 
-### i'm a self taught software engineer, i watch tons of youtube or pirated tutorials and practise, practise to build new skills.
+## i'm a self taught software engineer, i watch tons of youtube or pirated tutorials and practise, practise to build new skills.
 
 <p align="center">
         <img src="/assets/laptop.webp" alt="laptop" width="800">
@@ -115,20 +115,20 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> i love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. this is how i love to approach software development. 
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> i love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. this is how i love to approach software development. 
 
 <p align="center">
         <img src="/assets/building-a-software.webp" alt="building a software" width="800">
 </p>
 
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> this is artificial intelligence mind map in tanzania that i created.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> this is artificial intelligence mind map in tanzania that i created.
 
 <p align="center">
         <img src="/assets/mind-map-0.webp" alt="mind map" width="800">
 </p>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> an ode to implementing data and ai solutions in tanzania.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> an ode to implementing data and ai solutions in tanzania.
 
 <p align="center">
         <img src="/assets/mind-map-1.webp" alt="mind map" width="800">
@@ -136,14 +136,14 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 
 
-### <img src="/assets/icons/emoji/duck.webp" alt="" width="30" height="30" align="absmiddle"> this is my rubber duck for rubber duck debugging. 
+## <img src="/assets/icons/emoji/duck.webp" alt="" width="30" height="30" align="absmiddle"> this is my rubber duck for rubber duck debugging. 
 
 <p align="center">
         <img src="/assets/duck-photorom.webp" alt="rubber duck" width="800">
 </p>
 
 
-### <img src="/assets/icons/emoji/gamepad.webp" alt="" width="30" height="30" align="absmiddle"> my desk setup gadgets.
+## <img src="/assets/icons/emoji/gamepad.webp" alt="" width="30" height="30" align="absmiddle"> my desk setup gadgets.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -169,17 +169,17 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 <td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>rubber duck</b><br/>debugging</sub></td>
 </tr></table>
 
-### <img src="/assets/icons/emoji/handshake.webp" alt="" width="30" height="30" align="absmiddle"> currently looking for.
+## <img src="/assets/icons/emoji/handshake.webp" alt="" width="30" height="30" align="absmiddle"> currently looking for.
 
-### open for freelance contracts in ai/ml and web development, open-source ai collaborations, remote software engineering roles.
+## open for freelance contracts in ai/ml and web development, open-source ai collaborations, remote software engineering roles.
 
-### <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my recently playing music.
+## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my recently playing music.
 
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
 </div>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> see malaika my ai companion.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> see malaika my ai companion.
 
 <p align="center">
     <a href="https://github.com/zuck30/Malaika">
@@ -187,7 +187,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> see swahili-gpt. a swahili language model i pre-trained from scratch.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> see swahili-gpt. a swahili language model i pre-trained from scratch.
 
 <p align="center">
     <a href="https://github.com/zuck30/swahili-llm-scratch">
@@ -195,7 +195,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> we're bootstrapping swahili-lm with deepseek api by wrapping with prompt engineering tuned for tanzanian context.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> we're bootstrapping swahili-lm with deepseek api by wrapping with prompt engineering tuned for tanzanian context.
 
 <p align="center">
     <a href="https://github.com/zuck30/SWAHIBA">
@@ -203,7 +203,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> if you wanna build chat agents, you don't need to start from scratch. try bruno and re-use the component in your app.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> if you wanna build chat agents, you don't need to start from scratch. try bruno and re-use the component in your app.
 
 <p align="center">
     <a href="https://aibruno.vercel.app/">
@@ -221,7 +221,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
 
 
 <p align="center">
@@ -230,33 +230,33 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/apple.webp" alt="" width="30" height="30" align="absmiddle"> mac os tahoe 26 is my favorite os. the hardware integration is genuinely absurd.
+## <img src="/assets/icons/emoji/apple.webp" alt="" width="30" height="30" align="absmiddle"> mac os tahoe 26 is my favorite os. the hardware integration is genuinely absurd.
 
 <p align="center">
         <img src="/assets/mac-os.webp" alt="antera logo" width="800">
 </p>
 
-### <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> garuda-linux dragonized gaming edition is my first favorite linux distro. i use arch by the way.
+## <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> garuda-linux dragonized gaming edition is my first favorite linux distro. i use arch by the way.
 
 <p align="center">
         <img src="/assets/garuda.webp" alt="antera logo" width="800">
 </p>
 
 
-### <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> the agrressive performance tuning is unmatched , instant access to any software that i want and btrfs has saved me from a lot of trouble.
+## <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> the agrressive performance tuning is unmatched , instant access to any software that i want and btrfs has saved me from a lot of trouble.
 
 <p align="center">
         <img src="/assets/garuda-1.webp" alt="antera logo" width="800">
 </p>
 
 
-### <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> kubuntu is my second favorite linux distro. it just works with kde.
+## <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> kubuntu is my second favorite linux distro. it just works with kde.
 
 <p align="center">
         <img src="/assets/kubuntu.webp" alt="antera logo" width="800">
 </p>
 
-### <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my favorite country artists.
+## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my favorite country artists.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -292,7 +292,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr></table>
 
 
-### <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my first favorite keyboard is the cepter cosmo tkl, my first mechanical keyboard.
+## <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my first favorite keyboard is the cepter cosmo tkl, my first mechanical keyboard.
 
 <p align="center">
         <img src="/assets/cosmo-1.webp" alt="cepter cosmo tkl" width="800">
@@ -305,7 +305,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my second favorite keyboard is logitech g213 prodigy.
+## <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my second favorite keyboard is logitech g213 prodigy.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -329,7 +329,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr></table>
 
 
-### <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my third favorite keyboard is epomaker x aula f75
+## <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my third favorite keyboard is epomaker x aula f75
 
 <p align="center">
         <img src="/assets/IMG-1.webp" alt="antera logo" width="800">
@@ -351,7 +351,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> see my business antera.
+## <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> see my business antera.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -370,9 +370,9 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </td>
   </tr></table>
 
-### <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> what is shadrackovsky building right now?
+## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> what is shadrackovsky building right now?
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist.
 
 
 <p align="center">
@@ -386,11 +386,11 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations.
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
 
 <p align="center">
     <a href="https://neststudio.netlify.app">
@@ -399,7 +399,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> pimafarm. it's a smart farming platform. think of pimafarm like a helper that watches your farm for you. it sees how your tractors and machines are working, and tells you simple things you can do to make things better.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> pimafarm. it's a smart farming platform. think of pimafarm like a helper that watches your farm for you. it sees how your tractors and machines are working, and tells you simple things you can do to make things better.
 
 <p align="center">
     <a href="https://github.com/zuck30">
@@ -408,8 +408,8 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> dandadan.
-### this project is a cinematic, spa anime recommendation engine.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> dandadan.
+## this project is a cinematic, spa anime recommendation engine.
 
 <p align="center">
     <a href="https://animedandadan.vercel.app">
@@ -417,9 +417,9 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### you just type your mood or thoughts or previous anime that you watched and the engine recommends an anime for you. 
+## you just type your mood or thoughts or previous anime that you watched and the engine recommends an anime for you. 
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> ramani. it is a map of the good web uis worth stealing from, tools worth keeping.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> ramani. it is a map of the good web uis worth stealing from, tools worth keeping.
 
 <p align="center">
     <a href="https://zuck30.github.io/ramani/">
@@ -427,7 +427,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky loves coffee and chess.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky loves coffee and chess.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -451,58 +451,58 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 
 
-### <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> more about my personality, culture and creative workflow.
+## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> more about my personality, culture and creative workflow.
 
-### i'm shadrackovsky, calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
+## i'm shadrackovsky, calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
 
-### my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
+## my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
 
-### my editors: neovim, dressed up with NvChad, and vscode right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. vscode i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
+## my editors: neovim, dressed up with NvChad, and vscode right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. vscode i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
 
 <p align="center">
     <img src="/assets/nvchad.webp" alt="my NvChad setup editing papo" width="800">
 </p>
 
-### <img src="/assets/icons/emoji/dragon.webp" alt="" width="30" height="30" align="absmiddle"> and yes, i am genuinely obsessed with chinese ai, chinese models, chinese tools and chinese open source. this is not a phase, it's a conviction:
+## <img src="/assets/icons/emoji/dragon.webp" alt="" width="30" height="30" align="absmiddle"> and yes, i am genuinely obsessed with chinese ai, chinese models, chinese tools and chinese open source. this is not a phase, it's a conviction:
 
-### **deepseek (深度求索)** my main api. open weights, brutal efficiency, honest research. my swahili-lm and malaika are bootstrapped on it. deepseek-v3 and r1 proved that open source can stand at the frontier.
-### **qwen (通义千问)** the most complete open model family on the planet, and qwencode is my daily terminal coding agent.
-### **xiaomi mimo** small, sharp, free. proof that focus beats bloat.
-### **zhipu glm, minimax, yi, bge embeddings, chatglm** the chinese open-source ecosystem is where i keep finding models that respect my gpu and my wallet.
-### **hugging face chinese orgs (opengvlab, openbmb, modelscope)** open weights, open architecture reports, open philosophy.
+## **deepseek (深度求索)** my main api. open weights, brutal efficiency, honest research. my swahili-lm and malaika are bootstrapped on it. deepseek-v3 and r1 proved that open source can stand at the frontier.
+## **qwen (通义千问)** the most complete open model family on the planet, and qwencode is my daily terminal coding agent.
+## **xiaomi mimo** small, sharp, free. proof that focus beats bloat.
+## **zhipu glm, minimax, yi, bge embeddings, chatglm** the chinese open-source ecosystem is where i keep finding models that respect my gpu and my wallet.
+## **hugging face chinese orgs (opengvlab, openbmb, modelscope)** open weights, open architecture reports, open philosophy.
 
-### why china? because they ship. they publish the weights, publish the tech reports, and undercut the closed labs. for a self-taught engineer in tanzania bootstrapping everything from scratch, chinese open source ai is the great equalizer. 智者顺时而谋. it let me pre-train swahili-gpt from scratch, fine-tune lora/qlora models, and build real systems without permission or a big budget.
+## why china? because they ship. they publish the weights, publish the tech reports, and undercut the closed labs. for a self-taught engineer in tanzania bootstrapping everything from scratch, chinese open source ai is the great equalizer. 智者顺时而谋. it let me pre-train swahili-gpt from scratch, fine-tune lora/qlora models, and build real systems without permission or a big budget.
 
-### my stack of preference: deepseek models + opencode / qwen code / kilocode / mimo code agents + linux. if there's a chinese open-source alternative for something, i'm trying it first. 「工欲善其事，必先利其器」 to do the work well, first sharpen the tools.
+## my stack of preference: deepseek models + opencode / qwen code / kilocode / mimo code agents + linux. if there's a chinese open-source alternative for something, i'm trying it first. 「工欲善其事，必先利其器」 to do the work well, first sharpen the tools.
 
-### <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> tools that i prefer are deepseek, opencode, qwencode, kilocode, mimocode cli's or anything chinese. (deepseek api billing).
+## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> tools that i prefer are deepseek, opencode, qwencode, kilocode, mimocode cli's or anything chinese. (deepseek api billing).
 
-### qwen code - free, with deepseek api or subscription.
+## qwen code - free, with deepseek api or subscription.
 
 <p align="center">
         <img src="/assets/qwen.webp" alt="zuck30" width="800">
 </p>
 
-### opencode - free, with deepseek api or subscription.
+## opencode - free, with deepseek api or subscription.
 
 <p align="center">
         <img src="/assets/opencode.webp" alt="zuck30" width="800">
 </p>
 
 
-### kilocode - free, with deepseek api or subscription.
+## kilocode - free, with deepseek api or subscription.
 
 <p align="center">
         <img src="/assets/kilo.webp" alt="zuck30" width="800">
 </p>
 
-### xiaomi mimocode - free, with deepseek api or subscription.
+## xiaomi mimocode - free, with deepseek api or subscription.
 
 <p align="center">
         <img src="/assets/mimo.webp" alt="zuck30" width="800">
 </p>
 
-### <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> if you want to book a safari, please checkout to: blacksandadventures
+## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> if you want to book a safari, please checkout to: blacksandadventures
 
 <p align="center">
     <a href="https://blacksandadventures.com/">
@@ -511,7 +511,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 </p>
 
 
-### <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> hire shadrackovsky today.
+## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> hire shadrackovsky today.
 
 <p align="center">
     <a href="https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf" download title="download cv (pdf)">
@@ -532,9 +532,9 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </a>
 </p>
 
-### <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com
+## <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> philosophy, stoicism and life. a few reels worth watching.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> philosophy, stoicism and life. a few reels worth watching.
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
@@ -583,9 +583,9 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr></table>
 </div>
 
-### reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
+## reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
 
-### <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> scan to visit.
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> scan to visit.
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
