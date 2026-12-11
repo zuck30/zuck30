@@ -1,0 +1,227 @@
+\documentclass[11pt,letterpaper]{article}
+
+% =====================================================================
+%  tajiri-john-cv-sourcesanspro - example CV built on the profile-7 template
+%  ("Software Engineer Timeline (Exact) - Black" layout, mathptmx base)
+% =====================================================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+% Source Sans Pro
+\usepackage{sourcesanspro}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[left=0.7in,right=0.7in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{tikz}
+\usepackage[table]{xcolor}
+\definecolor{cvAccent}{HTML}{14181F}
+\definecolor{ink}{HTML}{1F2328}
+\definecolor{muted}{HTML}{5C6470}
+\definecolor{linkblue}{HTML}{00D8FF}
+\usepackage{enumitem}
+\usepackage[normalem]{ulem}
+\usepackage[hidelinks]{hyperref}
+
+\ExplSyntaxOn
+\cs_new_protected:Npn \shadrack_hlink:nn #1#2
+  {
+    \tl_set:Nn \l_tmpa_tl {#2}
+    \tl_replace_all:Nnn \l_tmpa_tl {.} {.\allowbreak}
+    \tl_replace_all:Nnn \l_tmpa_tl {/} {/\allowbreak}
+    \tl_replace_all:Nnn \l_tmpa_tl {-} {-\allowbreak}
+    \regex_replace_all:nnN { ([^\s]+) } { \c{uline}\cB\{\1\cE\} } \l_tmpa_tl
+    \href {#1} { \textcolor{linkblue} { \l_tmpa_tl } }
+  }
+\NewDocumentCommand{\hlink}{mm}{\shadrack_hlink:nn {#1} {#2}}
+\ExplSyntaxOff
+\hypersetup{colorlinks=false}
+\setlength{\emergencystretch}{3em}
+
+\pagestyle{empty}
+\linespread{0.93}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.2em,label={\textbullet},%
+  itemsep=1pt,topsep=2pt,parsep=0pt,partopsep=0pt}
+
+% Exact calculations to ensure the right lines match perfectly
+\newlength{\colleft}
+\setlength{\colleft}{0.22\textwidth}
+\newlength{\colright}
+\setlength{\colright}{0.72\textwidth}
+\newlength{\rowwidth}
+\setlength{\rowwidth}{\dimexpr\colleft+\colright+2\tabcolsep\relax}
+
+% Width of each timeline column so the four columns match the markers exactly
+\newlength{\timelinecol}
+\setlength{\timelinecol}{\dimexpr(\rowwidth-8\tabcolsep-5\arrayrulewidth)/4\relax}
+
+% Custom command for the section labels and the dotted separator rows
+\newcommand{\sectionlabel}[1]{\textcolor{cvAccent}{\bfseries #1}}
+\newcommand{\dottedrow}{\multicolumn{2}{|c|}{\textcolor{cvAccent}{\makebox[\rowwidth]{\dotfill}}} \\}
+
+\begin{document}
+
+% ===== HEADER =====
+{\Huge \textbf{\textcolor{cvAccent}{Tajiri John}}} \\[0.2em]
+{\Large \textcolor{cvAccent}{Backend and Machine Learning Engineer}} \\[0.5em]
+
+% ===== MAIN TABLE =====
+\noindent
+\renewcommand{\arraystretch}{1.10} % Adjust row height for breathing room
+\setlength{\arrayrulewidth}{0.8pt} % Thick outer borders
+\arrayrulecolor{cvAccent}
+\setlength{\tabcolsep}{4pt}
+
+\begin{longtable}{|>{\raggedright\arraybackslash}p{\colleft}|>{\raggedright\arraybackslash}p{\colright}|}
+\hline
+
+% Row 1: Contact Info and Links
+\multicolumn{2}{|c|}{
+    \begin{tabular}{@{} >{\centering\arraybackslash}p{0.30\textwidth} | >{\centering\arraybackslash}p{0.30\textwidth} | >{\centering\arraybackslash}p{0.30\textwidth} @{}}
+    +255 762 019 384 & +255 698 447 210 & Mwanza, Tanzania \\
+    \hline
+    \href{mailto:tajiri.john@tutanota.com}{tajiri.john@tutanota.com} & \hlink{https://github.com/tajirijohn}{github.com/tajirijohn} & \hlink{https://tajirijohn.dev}{tajirijohn.dev} \\
+    \end{tabular}
+} \\
+\dottedrow
+
+% Row 2: Summary
+\sectionlabel{Summary} &
+Tajiri John builds backend platforms and machine learning pipelines for companies that need software to hold up under real traffic. He has spent eight years shipping services in Rust, Go, and Python, mostly in payments, logistics, and language technology.\par
+He runs an independent practice called Kilele Engineering, where he takes on a small number of clients at a time and stays with each build past launch. He is looking for a team where he can own systems end to end and keep learning in public.\par \\
+\dottedrow
+
+% Row 3: Background
+\sectionlabel{Background} &
+\begin{itemize}
+  \item \textbf{Education:} BSc in Computer Science, Ardhi University (2012 to 2016). MSc in Distributed Systems, KTH Royal Institute of Technology (2017 to 2018).
+  \item \textbf{Strengths:} Service architecture, performance tuning, model fine tuning, data pipeline design, developer tooling.
+  \item \textbf{Current work:} Independent engineering under Kilele Engineering for startups, cooperatives, and research groups.
+  \item \textbf{Writing:} Publishes notes at \hlink{https://tajirijohn.dev/notes}{tajirijohn.dev/notes} and keeps open source work at \hlink{https://github.com/tajirijohn}{github.com/tajirijohn}.
+\end{itemize} \\
+\dottedrow
+
+% Row 4: Education
+\sectionlabel{Education} &
+\textbf{KTH Royal Institute of Technology} \newline
+Stockholm, Sweden \newline
+MSc in Distributed Systems, 2017 to 2018 \newline
+Thesis: Leader Election Latency in Clusters With Intermittent Links \newline
+\textbf{Ardhi University} \newline
+Dar es Salaam, Tanzania \newline
+BSc in Computer Science, 2012 to 2016 \newline
+Upper Second Class Honours \newline
+\textbf{Coursera} \newline
+Remote \newline
+Deep Learning Specialization Certificate, 2019 \\
+\dottedrow
+
+% Row 5: Skills
+\sectionlabel{Skills} &
+\begin{tabular}{@{} p{0.45\colright} p{0.49\colright} @{}}
+\textbf{Languages:} Rust, Go, TypeScript, Python, C, Elixir, SQL & \textbf{Machine learning:} PyTorch, JAX, adapter fine tuning, retrieval pipelines, Hugging Face, vLLM, FAISS, model serving \\
+\textbf{Data:} PostgreSQL, ClickHouse, Redis, Kafka, Flink, dbt, Spark, Airflow, schema design, batch and stream processing & \textbf{Application layer:} React.js, Next.js, SvelteKit, Tailwind CSS, FastAPI, Django, GraphQL, gRPC \\
+\textbf{Platform:} Kubernetes, Docker, Terraform, AWS, GCP, Cloudflare Workers, Linux, eBPF, WebSockets & \textbf{Hosting:} Fly.io, Render, Hetzner, Supabase, Cloudflare, Google Cloud Run, Vercel \\
+\textbf{Habits:} Writes documentation before handoff, reviews code carefully, keeps runbooks current, on call for what he ships & \\
+\end{tabular} \\
+\dottedrow
+
+% Row 6: Work History
+\sectionlabel{Work History} &
+\begin{itemize}
+  \item \textbf{Principal Engineer, Kilele Engineering (2019 to Present):} Runs a small independent practice and leads delivery of backend platforms and machine learning systems for clients across East Africa. Built Shilingi Rail, a payments service in Rust that holds 9,000 requests per second across four nodes at 40 millisecond p99 latency. Built Nuru Desk, a bilingual support assistant using a fine tuned Qwen model with vector retrieval. Owns each engagement from scoping through launch and long term upkeep.
+  \item \textbf{Senior Backend Engineer, Nimbus Hosting Group (2016 to 2019):} Designed the billing and metering engine for a cloud hosting provider, cutting invoice generation from 3 hours to 5 minutes. Led the split of a monolith into gRPC services behind Kafka with a zero downtime cutover. Added tracing and metrics with OpenTelemetry, Grafana, and Prometheus, cutting mean time to resolution by 55 percent. Mentored four junior engineers and ran the weekly design review.
+  \item \textbf{Software Engineer, Pesa Flow (2014 to 2016):} Built loan origination and scoring services in Go and Python, integrating credit bureau APIs and mobile wallet providers. Wrote the first automated test suite and the first CI pipeline for the company. Shipped authentication flows using JWT and OTP, REST APIs, and Swahili language support for the local market.
+  \item \textbf{Engineering Intern, Coastal Data Systems (2013):} Worked on a log ingestion pipeline in Java and Kafka. Wrote internal scripts for schema validation and a small monitoring dashboard. Took part in sprint planning and code review.
+\end{itemize} \\
+\dottedrow
+
+% Row 7: Timeline (TikZ graphics)
+\multicolumn{2}{|c|}{
+    \makebox[\rowwidth]{%
+    \begin{tikzpicture}
+        % Draw the horizontal line
+        \draw[thick, cvAccent] (0,0) -- (\rowwidth,0);
+
+        % Four circles centred on the timeline columns below
+        \draw[thick, fill=white, cvAccent] (0.125\rowwidth,0) circle (6pt);
+        \draw[thick, fill=white, cvAccent] (0.375\rowwidth,0) circle (6pt);
+        \draw[thick, fill=white, cvAccent] (0.625\rowwidth,0) circle (6pt);
+        \draw[thick, fill=white, cvAccent] (0.875\rowwidth,0) circle (6pt);
+    \end{tikzpicture}%
+    }%
+} \\
+\dottedrow
+
+% Row 8: Timeline Details (4 Columns)
+\multicolumn{2}{|c|}{
+    \makebox[\rowwidth]{%
+    \begin{tabular}{|>{\raggedright\arraybackslash}p{\timelinecol}|>{\raggedright\arraybackslash}p{\timelinecol}|>{\raggedright\arraybackslash}p{\timelinecol}|>{\raggedright\arraybackslash}p{\timelinecol}|}
+    \hline
+    \sectionlabel{2019 to Present} & \sectionlabel{2016 to 2019} & \sectionlabel{2014 to 2016} & \sectionlabel{2013} \\
+    Principal Engineer & Senior Backend Engineer & Software Engineer & Engineering Intern \\
+    Kilele Engineering & Nimbus Hosting Group & Pesa Flow & Coastal Data Systems \\
+    \hline
+    \end{tabular}%
+    }%
+} \\
+\dottedrow
+
+% Row 9: Approach
+\sectionlabel{Approach} &
+Start with the smallest system that could possibly work. Instrument it before adding features. Treat every dependency as a liability that has to earn its place. Tajiri prefers plain infrastructure, explicit interfaces, and code that is easy to delete.\par
+For systems work he stays in the Rust and Go ecosystems. For model work he favors open weight families such as DeepSeek and Qwen, on the principle that no product should depend on a single vendor.\par \\
+\dottedrow
+
+% Row 10: Research Notes
+\sectionlabel{Research Notes} &
+\begin{itemize}
+  \item \textbf{Swahili language model:} Trained a \textbf{55 million parameter Transformer} for mixed Kiswahili and English text, with a custom SentencePiece tokenizer of 1,800 vocabulary items trained on 250,000 synthetic samples, bringing training loss from 9.8 down to 2.3 across 10 epochs on a single consumer GPU.
+  \item \textbf{Edge consensus:} MSc thesis on adapting Raft for clusters with intermittent connectivity, with a simulation harness written in Go and a published technical report.
+  \item \textbf{Visual companion model:} Fine tuned Mistral 7B and Qwen2.5 VL 7B Instruct through Hugging Face, added ChromaDB for long term memory, and wired in Moondream2 for live visual awareness.
+\end{itemize} \\
+\dottedrow
+
+% Row 11: Selected Work
+\sectionlabel{Selected Work} &
+\begin{itemize}
+  \item \textbf{Shilingi Rail:} A payments gateway in Rust handling mobile wallet callbacks, idempotent retries, and reconciliation reports, deployed on Fly.io with Postgres and Redis.
+  \item \textbf{Nuru Desk:} A bilingual support assistant for small businesses, built with Next.js, FastAPI, a fine tuned Qwen model, and ChromaDB retrieval.
+  \item \textbf{Jengo CLI:} An open source tool that scaffolds Rust and Go services with tracing, health checks, and Docker configuration included by default.
+  \item \textbf{Papo Shorts:} A Swahili first short drama storefront with daily episodes and a free trial arc, built with Next.js and Supabase.
+  \item \textbf{Ramani:} A curated gallery of well designed web interfaces and developer tools, maintained as an ongoing study of frontend craft.
+\end{itemize} \\
+\dottedrow
+
+% Row 12: Working Method
+\sectionlabel{Working Method} &
+He runs a build in four stages: scope, design, implement, refine. Refinement has one test. The work is done when nothing can be removed without changing what it is. His first principle is that interfaces are made of small decisions, and those small decisions are what make work feel deliberate rather than accidental. \\
+\dottedrow
+
+% Row 13: Availability and Interests
+\sectionlabel{Availability and Interests} &
+\begin{itemize}
+  \item \textbf{Open To:} Full-time, remote, or contract roles in software engineering, machine learning, distributed systems, or data engineering, plus open source collaboration on East African language and infrastructure projects.
+  \item \textbf{Interests:} Low resource language modeling, distributed consensus, applied generative AI, computational finance, open source intelligence, and AI systems for East African markets.
+\end{itemize} \\
+\dottedrow
+
+% Row 14: References
+\sectionlabel{References} &
+\begin{itemize}
+  \item \textbf{Neema Mushi} \newline CTO, Nimbus Hosting Group \newline Phone: +255 754 330 118 \newline Email: neema.mushi@nimbushosting.example
+  \item \textbf{Baraka Mwenda} \newline Founder, Pesa Flow \newline Phone: +255 715 902 447 \newline Email: baraka@pesaflow.example
+  \item \textbf{Aisha Kileo} \newline Research Lead, Coastal Data Systems \newline Phone: +255 786 441 205 \newline Email: aisha.kileo@coastaldata.example
+\end{itemize} \\
+\dottedrow
+
+% Row 15: Statement
+\sectionlabel{Statement} &
+I confirm that the details above are accurate to the best of my knowledge. \\
+\hline
+
+\end{longtable}
+
+\end{document}
