@@ -92,8 +92,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>computational finance</strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">quantitative modeling, algorithmic trading, risk analysis, portfolio optimization</td>
-  </tr>
-</table>
+  </tr></table>
 
 </div>
 
@@ -146,27 +145,29 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 # <img src="/assets/icons/emoji/gamepad.webp" alt="" width="30" height="30" align="absmiddle"> my desk setup gadgets.
 
-<table>
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
+  <tr>
+    <th colspan="7" style="border: 1px solid #8b949e; padding: 8px;">my desk setup gadgets</th>
+  </tr>
 <tr>
-<td align="center" width="14%"><img width="70" src="/images/MacBook_Pro_14-inch_M4_chip_Silv.webp"/><br/><sub><b>m3 macbook pro</b><br/>14" · 1tb</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/lymax-l1-plus-led-monitor.webp"/><br/><sub><b>monitor lightbar</b><br/>lymax l1 plus</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/vaydeer.webp"/><br/><sub><b>vertical stand</b><br/>vaydeer dock</sub></td>
-<td align="center" width="14%"><img width="70" src="images/360_stand.webp"/><br/><sub><b>360° stand</b><br/>multi-angle</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/glasses.webp"/><br/><sub><b>anti-blue ray</b><br/>eye protection</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/lenovo.webp"/><br/><sub><b>neckband</b><br/>lenovo he05x</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/chessboard.webp"/><br/><sub><b>chessboard</b><br/>focus and strategic breaks</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/MacBook_Pro_14-inch_M4_chip_Silv.webp"/><br/><sub><b>m3 macbook pro</b><br/>14" · 1tb</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/lymax-l1-plus-led-monitor.webp"/><br/><sub><b>monitor lightbar</b><br/>lymax l1 plus</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/vaydeer.webp"/><br/><sub><b>vertical stand</b><br/>vaydeer dock</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="images/360_stand.webp"/><br/><sub><b>360° stand</b><br/>multi-angle</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/glasses.webp"/><br/><sub><b>anti-blue ray</b><br/>eye protection</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/lenovo.webp"/><br/><sub><b>neckband</b><br/>lenovo he05x</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/chessboard.webp"/><br/><sub><b>chessboard</b><br/>focus and strategic breaks</sub></td>
 </tr>
 <tr>
-<td align="center" width="14%"><img width="70" src="/images/microfiber.webp"/><br/><sub><b>microfiber</b><br/>screen cleaning</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/mesh_holder.webp"/><br/><sub><b>desk organizer</b><br/>mesh holder</sub></td>
-<td align="center" width="14%"><img width="70" src="https://resource.logitechg.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/gaming/en/non-braid/g213-finch/g213-gallery-1-nb.png?v=1"/><br/><sub><b>logitech g213</b><br/>keyboard</sub></td>
-<td align="center" width="14%"><img width="70" src="https://image.rakuten.co.jp/koorui-japan/cabinet/10614646/imgrc0088998953.jpg"/><br/><sub><b>34" curved</b><br/>uhd monitor</sub></td>
-<td align="center" width="14%"><img width="70" src="https://www.arkergonomics.com/cdn/shop/products/desk-shelf-155385.jpg?v=1693121152&width=300"/><br/><sub><b>wooden shelf</b><br/>desk shelf</sub></td>
-<td align="center" width="14%"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XfMXN1tUb47sU8DFV16mj_OVt2DvnWyPwA&s"/><br/><sub><b>the broken wings</b><br/>kahlil gibran</sub></td>
-<td align="center" width="14%"><img width="70" src="https://www.penguin.co.uk/_next/image?url=https%3A%2F%2Fcdn.penguin.co.uk%2Fdam-assets%2Fbooks%2F9780099477778%2F9780099477778-jacket-large.jpg&w=819&q=100" width="70"/><br/><sub><b>island</b><br/>aldous huxley</sub></td>
-<td align="center" width="14%"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>rubber duck</b><br/>debugging</sub></td>
-</tr>
-</table>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/microfiber.webp"/><br/><sub><b>microfiber</b><br/>screen cleaning</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/mesh_holder.webp"/><br/><sub><b>desk organizer</b><br/>mesh holder</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://resource.logitechg.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/gaming/en/non-braid/g213-finch/g213-gallery-1-nb.png?v=1"/><br/><sub><b>logitech g213</b><br/>keyboard</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://image.rakuten.co.jp/koorui-japan/cabinet/10614646/imgrc0088998953.jpg"/><br/><sub><b>34" curved</b><br/>uhd monitor</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://www.arkergonomics.com/cdn/shop/products/desk-shelf-155385.jpg?v=1693121152&width=300"/><br/><sub><b>wooden shelf</b><br/>desk shelf</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XfMXN1tUb47sU8DFV16mj_OVt2DvnWyPwA&s"/><br/><sub><b>the broken wings</b><br/>kahlil gibran</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://www.penguin.co.uk/_next/image?url=https%3A%2F%2Fcdn.penguin.co.uk%2Fdam-assets%2Fbooks%2F9780099477778%2F9780099477778-jacket-large.jpg&w=819&q=100" width="70"/><br/><sub><b>island</b><br/>aldous huxley</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>rubber duck</b><br/>debugging</sub></td>
+</tr></table>
 
 # <img src="/assets/icons/emoji/handshake.webp" alt="" width="30" height="30" align="absmiddle"> currently looking for.
 
@@ -257,15 +258,18 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 # <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my favorite country artists.
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th colspan="2" style="border: 1px solid #8b949e; padding: 8px;">my favorite country artists</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://chrisstapleton.com/">
         <img src="/assets/chris-stapleton.webp" alt="chris stapleton" width="400">
       </a>
       <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> chris stapleton</b></p>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://morganwallen.com">
         <img src="/assets/morgan-wallen.webp" alt="morgan wallen" width="400">
       </a>
@@ -273,20 +277,19 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </td>
   </tr>
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://lukecombs.com">
         <img src="/assets/luke-combs.webp" alt="luke combs" width="400">
       </a>
       <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> luke combs</b></p>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.jacksondeanmusic.com/">
         <img src="/assets/jackson-dean.webp" alt="jackson dean" width="400">
       </a>
       <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> jackson dean</b></p>
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 
 # <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my first favorite keyboard is the cepter cosmo tkl, my first mechanical keyboard.
@@ -304,24 +307,26 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 # <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my second favorite keyboard is logitech g213 prodigy.
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th colspan="2" style="border: 1px solid #8b949e; padding: 8px;">logitech g213 prodigy</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-1-nb.webp" alt="Logitech G213 gallery 1" width="400">
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-2-nb.webp" alt="Logitech G213 gallery 2" width="400">
     </td>
   </tr>
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-3-nb.webp" alt="Logitech G213 gallery 3" width="400">
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-4-nb.webp" alt="Logitech G213 gallery 4" width="400">
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 
 # <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my third favorite keyboard is epomaker x aula f75
@@ -348,20 +353,22 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 # <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> see my business antera.
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th colspan="2" style="border: 1px solid #8b949e; padding: 8px;">see my business antera</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://antera.co.tz">
         <img src="/assets/tech-showcase-photoroom.webp" alt="antera logo" width="400">
       </a>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://antera.co.tz">
         <img src="/assets/antera.webp" alt="antera logo" width="400">
       </a>
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 # <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> what is shadrackovsky building right now?
 
@@ -422,22 +429,25 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky loves coffee and chess.
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th style="border: 1px solid #8b949e; padding: 8px;">chess</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">coffee</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://github.com/zuck30">
         <img src="/images/chessboard.webp" alt="chess" width="400">
       </a>
       <p align="center"><strong>my wooden chess board.</strong></p>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://github.com/zuck30">
         <img src="/assets/mug.webp" alt="coffee" width="400">
       </a>
       <p align="center"><strong>my coffee mug.</strong></p>
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 
 
@@ -527,21 +537,24 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> philosophy, stoicism and life. a few reels worth watching.
 
 <div align="center">
-<table cellspacing="0" cellpadding="4">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" width="33%">
+    <th colspan="3" style="border: 1px solid #8b949e; padding: 8px;">philosophy, stoicism and life</th>
+  </tr>
+  <tr>
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DgG3nYgoSJg/">
         <img src="/assets/instagram-DgG3nYgoSJg.webp" alt="The Grass Is Always Greener" width="136">
       </a><br>
       <sub><strong>the grass is always greener</strong><br>your dream life is somebody else's Tuesday.</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DgGYbPhDb4c/">
         <img src="/assets/instagram-DgGYbPhDb4c.webp" alt="Serenity, Courage, Wisdom" width="136">
       </a><br>
       <sub><strong>serenity, courage, wisdom</strong><br>most people spend their courage fighting the wall.</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/Df5f25Zkazc/">
         <img src="/assets/instagram-Df5f25Zkazc.webp" alt="The Stone Was Never the Punishment" width="136">
       </a><br>
@@ -549,26 +562,25 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfzZF3EiP77/">
         <img src="/assets/instagram-DfzZF3EiP77.webp" alt="You Never Failed at Learning" width="136">
       </a><br>
       <sub><strong>you never failed at learning</strong><br>you failed at performing it on command.</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfOlqcJkt2G/">
         <img src="/assets/instagram-DfOlqcJkt2G.webp" alt="Feelings Are a Terrible Manager" width="136">
       </a><br>
       <sub><strong>feelings are a terrible manager</strong><br>you do not let the weather pick your direction.</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfL08YLkpNh/">
         <img src="/assets/instagram-DfL08YLkpNh.webp" alt="The Desert and the Ocean" width="136">
       </a><br>
       <sub><strong>the desert teaches you more about water</strong><br>than the ocean ever will.</sub>
     </td>
-  </tr>
-</table>
+  </tr></table>
 </div>
 
 # reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
@@ -576,18 +588,21 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> scan to visit.
 
 <div align="center">
-<table cellspacing="0" cellpadding="8">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" valign="middle">
+    <th style="border: 1px solid #8b949e; padding: 8px;">header banner</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">qr code</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://github.com/zuck30">
         <img src="/src/header-1.webp" alt="header banner" width="540">
       </a>
     </td>
-    <td align="center" valign="middle">
+    <td align="center" valign="middle" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://zuck30.github.io/zuck30/">
         <img src="/assets/qrcode_zuck30.github.io.png" alt="QR code to zuck30.github.io" width="180">
       </a>
     </td>
-  </tr>
-</table>
+  </tr></table>
 </div>

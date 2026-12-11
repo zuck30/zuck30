@@ -14,20 +14,23 @@
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 扫码访问。
 
 <div align="center">
-<table cellspacing="0" cellpadding="8">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" valign="middle">
+    <th style="border: 1px solid #8b949e; padding: 8px;">头部横幅</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">二维码</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://github.com/zuck30">
         <img src="/src/header-1.webp" alt="header banner" width="540">
       </a>
     </td>
-    <td align="center" valign="middle">
+    <td align="center" valign="middle" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://zuck30.github.io/zuck30/">
         <img src="/assets/qrcode_zuck30.github.io.png" alt="扫码访问 zuck30.github.io" width="180">
       </a>
     </td>
-  </tr>
-</table>
+  </tr></table>
 </div>
 
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
@@ -73,16 +76,45 @@
 
 # <img src="/assets/icons/emoji/bulb.webp" alt="" width="30" height="30" align="absmiddle"> 我目前正在专注的路线图。
 
-| 领域 | 我目前正在掌握的内容 |
-|------|---------------------|
-| **genai 与 llms** | 微调（lora/qlora）、rag 系统、chroma 向量数据库、hugging face |
-| **python 与数据** | fastapi、pandas、numpy、pytorch、ai 模型与大型数据集训练 |
-| **数据工程** | sql、数据清洗、流水线、api 集成 |
-| **云与 devops** | docker、kurbenetes、git |
-| **前端** | react、next、vite、tailwind css、shadcn-ui |
-| **后端** | supabase、django、springboot |
-| **桌面应用** | tauri、electron、pyqt、tkinter、rust|
-| **计算金融** | 量化建模、算法交易、风险分析、投资组合优化 |
+<div align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
+  <tr>
+    <th style="border: 1px solid #8b949e; padding: 8px;">领域</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">我目前正在掌握的内容</th>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>genai 与 llms</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">微调（lora/qlora）、rag 系统、chroma 向量数据库、hugging face</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>python 与数据</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">fastapi、pandas、numpy、pytorch、ai 模型与大型数据集训练</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>数据工程</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">sql、数据清洗、流水线、api 集成</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>云与 devops</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">docker、kurbenetes、git</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>前端</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">react、next、vite、tailwind css、shadcn-ui</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>后端</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">supabase、django、springboot</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>桌面应用</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">tauri、electron、pyqt、tkinter、rust</td>
+  </tr>
+  <tr>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>计算金融</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">量化建模、算法交易、风险分析、投资组合优化</td>
+  </tr></table>
+</div>
 
 # <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> 我的学习框架。
 
@@ -127,27 +159,29 @@
 
 # <img src="/assets/icons/emoji/gamepad.webp" alt="" width="30" height="30" align="absmiddle"> 我的桌面设备。
 
-<table>
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
+  <tr>
+    <th colspan="7" style="border: 1px solid #8b949e; padding: 8px;">我的桌面设备</th>
+  </tr>
 <tr>
-<td align="center" width="14%"><img width="70" src="/images/MacBook_Pro_14-inch_M4_chip_Silv.webp"/><br/><sub><b>m3 macbook pro</b><br/>14" · 1tb</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/lymax-l1-plus-led-monitor.webp"/><br/><sub><b>显示器灯条</b><br/>lymax l1 plus</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/vaydeer.webp"/><br/><sub><b>立式支架</b><br/>vaydeer dock</sub></td>
-<td align="center" width="14%"><img width="70" src="images/360_stand.webp"/><br/><sub><b>360° 支架</b><br/>多角度</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/glasses.webp"/><br/><sub><b>防蓝光</b><br/>护眼</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/lenovo.webp"/><br/><sub><b>颈挂式耳机</b><br/>lenovo he05x</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/chessboard.webp"/><br/><sub><b>棋盘</b><br/>专注与策略性休息</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/MacBook_Pro_14-inch_M4_chip_Silv.webp"/><br/><sub><b>m3 macbook pro</b><br/>14" · 1tb</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/lymax-l1-plus-led-monitor.webp"/><br/><sub><b>显示器灯条</b><br/>lymax l1 plus</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/vaydeer.webp"/><br/><sub><b>立式支架</b><br/>vaydeer dock</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="images/360_stand.webp"/><br/><sub><b>360° 支架</b><br/>多角度</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/glasses.webp"/><br/><sub><b>防蓝光</b><br/>护眼</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/lenovo.webp"/><br/><sub><b>颈挂式耳机</b><br/>lenovo he05x</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/chessboard.webp"/><br/><sub><b>棋盘</b><br/>专注与策略性休息</sub></td>
 </tr>
 <tr>
-<td align="center" width="14%"><img width="70" src="/images/microfiber.webp"/><br/><sub><b>超细纤维布</b><br/>清洁屏幕</sub></td>
-<td align="center" width="14%"><img width="70" src="/images/mesh_holder.webp"/><br/><sub><b>桌面收纳</b><br/>网兜收纳</sub></td>
-<td align="center" width="14%"><img width="70" src="https://resource.logitechg.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/gaming/en/non-braid/g213-finch/g213-gallery-1-nb.png?v=1"/><br/><sub><b>logitech g213</b><br/>键盘</sub></td>
-<td align="center" width="14%"><img width="70" src="https://image.rakuten.co.jp/koorui-japan/cabinet/10614646/imgrc0088998953.jpg"/><br/><sub><b>34" 曲面</b><br/>uhd 显示器</sub></td>
-<td align="center" width="14%"><img width="70" src="https://www.arkergonomics.com/cdn/shop/products/desk-shelf-155385.jpg?v=1693121152&width=300"/><br/><sub><b>木质置物架</b><br/>桌面置物架</sub></td>
-<td align="center" width="14%"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XfMXN1tUb47sU8DFV16mj_OVt2DvnWyPwA&s"/><br/><sub><b>《折断的翅膀》</b><br/>纪伯伦</sub></td>
-<td align="center" width="14%"><img width="70" src="https://www.penguin.co.uk/_next/image?url=https%3A%2F%2Fcdn.penguin.co.uk%2Fdam-assets%2Fbooks%2F9780099477778%2F9780099477778-jacket-large.jpg&w=819&q=100" width="70"/><br/><sub><b>《岛》</b><br/>奥尔德斯·赫胥黎</sub></td>
-<td align="center" width="14%"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>小黄鸭</b><br/>调试</sub></td>
-</tr>
-</table>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/microfiber.webp"/><br/><sub><b>超细纤维布</b><br/>清洁屏幕</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/mesh_holder.webp"/><br/><sub><b>桌面收纳</b><br/>网兜收纳</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://resource.logitechg.com/w_692,c_lpad,ar_4:3,q_auto,f_auto,dpr_2.0/d_transparent.gif/content/dam/gaming/en/non-braid/g213-finch/g213-gallery-1-nb.png?v=1"/><br/><sub><b>logitech g213</b><br/>键盘</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://image.rakuten.co.jp/koorui-japan/cabinet/10614646/imgrc0088998953.jpg"/><br/><sub><b>34" 曲面</b><br/>uhd 显示器</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://www.arkergonomics.com/cdn/shop/products/desk-shelf-155385.jpg?v=1693121152&width=300"/><br/><sub><b>木质置物架</b><br/>桌面置物架</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8XfMXN1tUb47sU8DFV16mj_OVt2DvnWyPwA&s"/><br/><sub><b>《折断的翅膀》</b><br/>纪伯伦</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://www.penguin.co.uk/_next/image?url=https%3A%2F%2Fcdn.penguin.co.uk%2Fdam-assets%2Fbooks%2F9780099477778%2F9780099477778-jacket-large.jpg&w=819&q=100" width="70"/><br/><sub><b>《岛》</b><br/>奥尔德斯·赫胥黎</sub></td>
+<td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>小黄鸭</b><br/>调试</sub></td>
+</tr></table>
 
 # <img src="/assets/icons/emoji/handshake.webp" alt="" width="30" height="30" align="absmiddle"> 目前正在寻找。
 
@@ -238,15 +272,18 @@
 
 # <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> 我最喜欢的乡村音乐歌手。
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th colspan="2" style="border: 1px solid #8b949e; padding: 8px;">我最喜欢的乡村音乐歌手</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://chrisstapleton.com/">
         <img src="/assets/chris-stapleton.webp" alt="chris stapleton" width="400">
       </a>
       <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> chris stapleton</b></p>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://morganwallen.com">
         <img src="/assets/morgan-wallen.webp" alt="morgan wallen" width="400">
       </a>
@@ -254,20 +291,19 @@
     </td>
   </tr>
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://lukecombs.com">
         <img src="/assets/luke-combs.webp" alt="luke combs" width="400">
       </a>
       <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> luke combs</b></p>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.jacksondeanmusic.com/">
         <img src="/assets/jackson-dean.webp" alt="jackson dean" width="400">
       </a>
       <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> jackson dean</b></p>
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 
 # <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> 我最喜欢的第一个键盘是 cepter cosmo tkl，也是我的第一把机械键盘。
@@ -285,24 +321,26 @@
 
 # <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> 我最喜欢的第二个键盘是 logitech g213 prodigy。
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th colspan="2" style="border: 1px solid #8b949e; padding: 8px;">logitech g213 prodigy</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-1-nb.webp" alt="Logitech G213 Gallery 1" width="400">
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-2-nb.webp" alt="Logitech G213 Gallery 2" width="400">
     </td>
   </tr>
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-3-nb.webp" alt="Logitech G213 Gallery 3" width="400">
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <img src="/assets/g213-gallery-4-nb.webp" alt="Logitech G213 Gallery 4" width="400">
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 
 # <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> 我最喜欢的第三个键盘是 epomaker x aula f75
@@ -329,20 +367,22 @@
 
 # <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> 看看我的事业 antera。
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th colspan="2" style="border: 1px solid #8b949e; padding: 8px;">看看我的事业 antera</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://antera.co.tz">
         <img src="/assets/tech-showcase-photoroom.webp" alt="antera logo" width="400">
       </a>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://antera.co.tz">
         <img src="/assets/antera.webp" alt="antera logo" width="400">
       </a>
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 # <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky 现在正在构建什么？
 
@@ -403,22 +443,25 @@
 
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky 热爱咖啡与国际象棋。
 
-<table align="center">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" style="border: none; padding: 10px;">
+    <th style="border: 1px solid #8b949e; padding: 8px;">国际象棋</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">咖啡</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://github.com/zuck30">
         <img src="/images/chessboard.webp" alt="chess" width="400">
       </a>
       <p align="center"><strong>我的木质棋盘。</strong></p>
     </td>
-    <td align="center" style="border: none; padding: 10px;">
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://github.com/zuck30">
         <img src="/assets/mug.webp" alt="coffee" width="400">
       </a>
       <p align="center"><strong>我的咖啡杯。</strong></p>
     </td>
-  </tr>
-</table>
+  </tr></table>
 
 
 
@@ -489,21 +532,24 @@
 # <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 哲学、斯多葛与生活。几条值得一看的短片。
 
 <div align="center">
-<table cellspacing="0" cellpadding="4">
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <td align="center" width="33%">
+    <th colspan="3" style="border: 1px solid #8b949e; padding: 8px;">哲学、斯多葛与生活</th>
+  </tr>
+  <tr>
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DgG3nYgoSJg/">
         <img src="/assets/instagram-DgG3nYgoSJg.webp" alt="这山望着那山高" width="136">
       </a><br>
       <sub><strong>这山望着那山高</strong><br>你理想的生活，不过是别人普通的星期二。</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DgGYbPhDb4c/">
         <img src="/assets/instagram-DgGYbPhDb4c.webp" alt="平静、勇气与智慧" width="136">
       </a><br>
       <sub><strong>平静、勇气与智慧</strong><br>大多数人把勇气用在撞墙上。</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/Df5f25Zkazc/">
         <img src="/assets/instagram-Df5f25Zkazc.webp" alt="石头从来不是惩罚" width="136">
       </a><br>
@@ -511,26 +557,25 @@
     </td>
   </tr>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfzZF3EiP77/">
         <img src="/assets/instagram-DfzZF3EiP77.webp" alt="你从没败给学习" width="136">
       </a><br>
       <sub><strong>你从没败给学习</strong><br>你败给的是被要求随时表演所学。</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfOlqcJkt2G/">
         <img src="/assets/instagram-DfOlqcJkt2G.webp" alt="情绪是糟糕的管理者" width="136">
       </a><br>
       <sub><strong>情绪是糟糕的管理者</strong><br>别让天气替你决定方向。</sub>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfL08YLkpNh/">
         <img src="/assets/instagram-DfL08YLkpNh.webp" alt="沙漠比海洋更懂水" width="136">
       </a><br>
       <sub><strong>沙漠比海洋更懂水</strong><br>沙漠教给你的水，比海洋更多。</sub>
     </td>
-  </tr>
-</table>
+  </tr></table>
 </div>
 
 # reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
