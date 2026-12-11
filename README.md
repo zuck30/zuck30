@@ -582,11 +582,16 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
       </a>
     </td>
     <td align="center" valign="middle">
-      <h3>scan to visit</h3>
       <a href="https://zuck30.github.io/zuck30/">
         <img src="/assets/qrcode_zuck30.github.io.png" alt="QR code to zuck30.github.io" width="180">
       </a>
     </td>
   </tr>
 </table>
+</div>
+
+<div align="center">
+
+# scan to visit
+
 </div>
