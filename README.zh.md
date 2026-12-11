@@ -20,6 +20,7 @@
       </a>
     </td>
     <td align="center" valign="middle">
+      <h3>扫码访问</h3>
       <a href="https://zuck30.github.io/zuck30/">
         <img src="/assets/qrcode_zuck30.github.io.png" alt="扫码访问 zuck30.github.io" width="180">
       </a>
