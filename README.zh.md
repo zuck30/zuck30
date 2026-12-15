@@ -104,7 +104,7 @@
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>后端</strong></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;">supabase、django、springboot</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">supabase、django、springboot、laravel（php）</td>
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>桌面应用</strong></td>

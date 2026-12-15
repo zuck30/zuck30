@@ -83,7 +83,7 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>backend</strong></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;">supabase, django, springboot</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">supabase, django, springboot, laravel (php)</td>
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>desktop applications</strong></td>
