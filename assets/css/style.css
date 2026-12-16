@@ -2567,3 +2567,27 @@ a:focus-visible {
   border-color: var(--ss-edge-inner);
   opacity: 1;
 }
+
+.roadmap-table-wrapper {
+  max-width: 900px;
+  margin: var(--spacing-lg) auto 0;
+  padding: 3px;
+  border: 1px solid var(--ss-edge);
+  border-radius: var(--radius-md);
+  outline: 1px solid var(--ss-edge-inner);
+  outline-offset: -4px;
+}
+
+.gadgets-table {
+  padding: 6px;
+  border: 1px solid var(--ss-edge);
+  border-radius: var(--radius-md);
+  outline: 1px solid var(--ss-edge-inner);
+  outline-offset: -4px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.gadgets-table td {
+  border: 0;
+}
