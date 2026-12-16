@@ -209,7 +209,7 @@ a:focus-visible {
   z-index: 100;
   background: rgba(15, 15, 17, 0.9);
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 0;
 }
 
 .header-inner {
