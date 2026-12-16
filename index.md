@@ -56,7 +56,7 @@ layout: default
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" class="tech-logo" title="CSS3">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" class="tech-logo" title="FastAPI">
         </div>
-        <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" class="inline-emoji"></a>
+        <a href="#" class="card-btn">Explore <img src="https://cdn-icons-png.flaticon.com/128/9903/9903638.png" alt="" class="flaticon" style="width:14px;height:14px;" aria-hidden="true"></a>
       </article>
       <article class="card card-with-photo">
         <h3 class="card-title">Frameworks & Tools</h3>
@@ -68,7 +68,7 @@ layout: default
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" class="tech-logo" title="Java">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" class="tech-logo" title="Spring Boot">
         </div>
-        <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" class="inline-emoji"></a>
+        <a href="#" class="card-btn">Explore <img src="https://cdn-icons-png.flaticon.com/128/9903/9903638.png" alt="" class="flaticon" style="width:14px;height:14px;" aria-hidden="true"></a>
       </article>
       <article class="card card-with-photo">
         <h3 class="card-title">AI & Data</h3>
@@ -80,7 +80,7 @@ layout: default
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" alt="Hugging Face" class="tech-logo" title="Hugging Face">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" alt="Anaconda" class="tech-logo" title="Anaconda">
         </div>
-        <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" class="inline-emoji"></a>
+        <a href="#" class="card-btn">Explore <img src="https://cdn-icons-png.flaticon.com/128/9903/9903638.png" alt="" class="flaticon" style="width:14px;height:14px;" aria-hidden="true"></a>
       </article>
       <article class="card card-with-photo">
         <h3 class="card-title">Cloud & DevOps</h3>
@@ -99,7 +99,7 @@ layout: default
           <img src="{{ '/assets/icons/google-cloud-run.svg' | relative_url }}" alt="Cloud Run" class="tech-logo" title="Cloud Run">
           <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" alt="Netlify" class="tech-logo" title="Netlify">
         </div>
-        <a href="#" class="card-btn">Explore <img src="{{ '/assets/icons/emoji/arrow.webp' | relative_url }}" alt="" width="16" height="16" class="inline-emoji"></a>
+        <a href="#" class="card-btn">Explore <img src="https://cdn-icons-png.flaticon.com/128/9903/9903638.png" alt="" class="flaticon" style="width:14px;height:14px;" aria-hidden="true"></a>
       </article>
     </div>
   </div>
@@ -112,10 +112,10 @@ layout: default
     </header>
     <div class="github-stats">
       <a href="https://github.com/zuck30" target="_blank" rel="noopener">
-        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&amp;show_icons=true&amp;theme=radical&amp;hide=stars,contribs&amp;card_width=500&amp;line_height=30" alt="zuck30's GitHub stats" loading="lazy">
+        <img src="https://github-stats-extended.vercel.app/api?username=zuck30&amp;show_icons=true&amp;theme=graywhite&amp;hide=stars,contribs&amp;card_width=500&amp;line_height=30" alt="zuck30's GitHub stats" loading="lazy">
       </a>
       <a href="https://github.com/zuck30" target="_blank" rel="noopener">
-        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&amp;layout=compact&amp;theme=radical&amp;card_width=500" alt="top languages used by zuck30" loading="lazy">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&amp;layout=compact&amp;theme=graywhite&amp;card_width=500" alt="top languages used by zuck30" loading="lazy">
       </a>
     </div>
   </div>
