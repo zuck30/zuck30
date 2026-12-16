@@ -45,10 +45,6 @@
             <img src="https://cdn-icons-png.flaticon.com/128/2297/2297872.png" alt="" class="flaticon" aria-hidden="true">
             Blog
           </a>
-          <a href="{{ '/poetry/' | relative_url }}" class="nav-item{% if page.url == '/poetry/' %} is-active{% endif %}">
-            <span class="poetry-glyph" aria-hidden="true"></span>
-            Poetry
-          </a>
           <a href="{{ home_prefix }}#contact" class="nav-item">
             <img src="https://cdn-icons-png.flaticon.com/128/15047/15047587.png" alt="" class="flaticon" aria-hidden="true">
             Contact
@@ -88,7 +84,6 @@
             <li><a href="{{ home_prefix }}#skills">Skills</a></li>
             <li><a href="{{ home_prefix }}#projects">Projects</a></li>
             <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
-            <li><a href="{{ '/poetry/' | relative_url }}">Poetry</a></li>
             <li><a href="{{ home_prefix }}#contact">Contact</a></li>
             <li><a href="{{ '/profile/profile-7/shadrack-profile-sourcesanspro.pdf' | relative_url }}" download>CV</a></li>
           </ul>
@@ -246,7 +241,6 @@
           { label: 'Projects', href: '{{ home_prefix }}#projects', kind: 'Section' },
           { label: 'Blog', href: '{{ "/blog/" | relative_url }}', kind: 'Page', page: true },
           { label: 'Contact', href: '{{ home_prefix }}#contact', kind: 'Section' },
-          { label: 'Poetry', href: '{{ "/poetry/" | relative_url }}', kind: 'Page', page: true },
           { label: 'Download CV', href: '{{ "/profile/profile-7/shadrack-profile-sourcesanspro.pdf" | relative_url }}', kind: 'Document', external: true }
         ];
 
