@@ -151,6 +151,11 @@ layout: default
               <td>Short Swahili drama episodes streamed daily, first 15 episodes free.</td>
               <td><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp.netlify.app</a></td>
             </tr>
+            <tr>
+              <td><strong>Neema</strong></td>
+              <td>A minimal Rust workbench for files, code and CLI agents: multi-tab editor, real pty terminal, file explorer and 21 themes with layout profiles.</td>
+              <td><a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener noreferrer">zuck30.github.io/neema</a></td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -399,6 +404,15 @@ layout: default
         <a href="https://zuck30.github.io/ramani/" target="_blank" rel="noopener">
         <img src="{{ '/assets/ramani-shot-1.webp' | relative_url }}" alt="Ramani Screenshot 1" width="800" loading="lazy">
         </a>
+      </div>
+
+      <div class="project-gallery-item">
+        <h3 class="project-caption">Neema</h3>
+        <p class="project-desc">Neema is a minimal Rust workbench for files, code and CLI agents, with a VS Code-style layout, multi-tab editor, real pty terminal, file explorer and 21 themes with layout profiles. Built with Tauri 2, Leptos 0.8, Rust and xterm.js.</p>
+        <a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/neema.webp' | relative_url }}" alt="Neema workbench" width="800" loading="lazy">
+        </a>
+        <p class="project-desc"><a href="https://github.com/zuck30/neema" target="_blank" rel="noopener">GitHub Repository</a></p>
       </div>
 
       <div class="project-gallery-item">

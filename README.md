@@ -1,4 +1,4 @@
-Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app) and [PapoApp](https://papoapp.netlify.app).
+Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app), [PapoApp](https://papoapp.netlify.app) and [Neema](https://zuck30.github.io/neema/).
 
 ## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo, an ongoing mobile app.
 
@@ -425,6 +425,14 @@ Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.
 <p align="center">
     <a href="https://zuck30.github.io/ramani/">
         <img src="/assets/ramani-shot-1.webp" alt="Ramani screenshot 1" width="800">
+    </a>
+</p>
+
+## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, a real pty terminal and 21 themes. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
+
+<p align="center">
+    <a href="https://zuck30.github.io/neema/">
+        <img src="/assets/neema.webp" alt="Neema workbench" width="800">
     </a>
 </p>
 
