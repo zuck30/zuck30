@@ -1379,10 +1379,12 @@ a:focus-visible {
   display: inline-block;
   margin-bottom: var(--spacing-lg);
   font-family: var(--font-sans);
-  font-size: 0.72rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 4px;
   color: var(--text-primary);
 }
 
@@ -1394,16 +1396,17 @@ a:focus-visible {
 }
 
 .footer-links a {
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: var(--text-secondary);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 4px;
   transition: color 0.2s ease;
 }
 
 .footer-links a:hover,
 .footer-links a:focus-visible {
   color: var(--accent);
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .footer-social {
@@ -1460,8 +1463,10 @@ a:focus-visible {
 
 .footer-bottom p {
   text-align: center;
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }
 
 @media (max-width: 768px) {
