@@ -44,13 +44,13 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/azampay-logo.jpg" alt="azampay logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>azampay</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://azampay.com/">azampay</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">software engineering intern<br>internship</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ learning<br>in public</em></td>
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/amecore-logo.png" alt="amecore logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>amecore</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://amecore.co.tz/">amecore</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">engineering intern<br>internship</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ enterprise<br>systems</em></td>
   </tr>

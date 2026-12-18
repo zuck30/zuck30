@@ -48,7 +48,7 @@ layout: default
         <div class="exp-left">
           <div class="exp-logo logo-cell"><img src="{{ '/images/azampay-logo.jpg' | relative_url }}" alt="Azampay logo" loading="lazy" /></div>
           <div class="exp-info">
-            <h3 class="exp-title"><a href="#roadmap">Azampay</a></h3>
+            <h3 class="exp-title"><a href="https://azampay.com/" target="_blank" rel="noopener noreferrer">Azampay</a></h3>
             <p class="exp-role">Software Engineering Intern</p>
           </div>
         </div>
@@ -66,7 +66,7 @@ layout: default
         <div class="exp-left">
           <div class="exp-logo logo-cell"><img src="{{ '/images/amecore-logo.png' | relative_url }}" alt="Amecore logo" loading="lazy" /></div>
           <div class="exp-info">
-            <h3 class="exp-title">Amecore</h3>
+            <h3 class="exp-title"><a href="https://amecore.co.tz/" target="_blank" rel="noopener noreferrer">Amecore</a></h3>
             <p class="exp-role">Engineering Intern</p>
           </div>
         </div>
