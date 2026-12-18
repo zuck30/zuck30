@@ -187,7 +187,7 @@ layout: default
             <tr><td><strong>Cloud & DevOps</strong></td><td>Docker, Kubernetes, Git</td></tr>
             <tr><td><strong>Frontend</strong></td><td>React, Next.js, Vite, Tailwind CSS, shadcn/ui</td></tr>
             <tr><td><strong>Backend</strong></td><td>Supabase, Django, Spring Boot, Laravel (PHP)</td></tr>
-            <tr><td><strong>Desktop Applications</strong></td><td>Tauri, Electron, PyQt, Tkinter, Rust</td></tr>
+            <tr><td><strong>Desktop Applications</strong></td><td>Tauri, PyQt, Rust</td></tr>
             <tr><td><strong>Computational Finance</strong></td><td>Quantitative modeling, algorithmic trading, risk analysis, portfolio optimization</td></tr>
           </tbody>
         </table>

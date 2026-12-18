@@ -109,7 +109,7 @@
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>桌面应用</strong></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;">tauri、electron、pyqt、tkinter、rust</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">tauri、pyqt、rust</td>
   </tr>
   <tr>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong>计算金融</strong></td>
