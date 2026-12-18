@@ -43,7 +43,7 @@
 [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-58a6ff?style=flat-square&labelColor=0d1117)](https://github.com/zuck30/zuck30/blob/main/README.zh.md)
 
 
-## **你好** <img src="/assets/icons/emoji/wave.webp" alt="" width="30" height="30" align="absmiddle"> **我是 shadrackovsky timothy john**，一位来自坦桑尼亚 <img src="/assets/icons/emoji/flag.webp" alt="" width="30" height="30" align="absmiddle">、强悍的 **AI - ML** 与 **软件工程师**，从事 Web 应用开发、桌面应用开发、机器学习、检索增强生成（RAG）、模型微调，以及围绕前沿 AI 模型构建系统。直到我上大学时，我亲爱的祖母（在天堂）给我买了第一台笔记本电脑（一台二手的旧 EliteBook），我的房间里才有了电脑。这段旅程由疲惫的漫漫长夜、永不满足的好奇心，以及我从少年时代起对事物运作原理和相互联系的真挚热爱所推动。我痴迷于 karpathy、ilya、lecun、andrew ng、bengio、radford、ian goodfellow、alex krizhevsky、georgi gerganov。
+## **你好** **我是 shadrack timothy john mwalyanga**，位来自坦桑尼亚 、强悍的 **AI - ML** 与 **软件工程师**，从事 Web 应用开发、桌面应用开发、机器学习、检索增强生成（RAG）、模型微调，以及围绕前沿 AI 模型构建系统。直到我上大学时，我亲爱的祖母（在天堂）给我买了第一台笔记本电脑（台二手的旧 EliteBook），我的房间里才有了电脑。这段旅程由疲惫的漫漫长夜、永不满足的好奇心，以及我从少年时代起对事物运作原理和相互联系的真挚热爱所推动。我痴迷于 karpathy、ilya、lecun、andrew ng、bengio、radford、ian goodfellow、alex krizhevsky、georgi gerganov。
 
 <p align="center">
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api?username=zuck30&show_icons=true&theme=radical&hide=stars,contribs&card_width=500&line_height=30" alt="zuck30 的 GitHub 统计" width="500" /></a>
@@ -53,7 +53,7 @@
 
 ## 我的工作方式。
 
-我分四步工作：发现、架构、构建、打磨。最后一步有一个简单的检验标准：当再拿掉任何东西都会改变它的本质时，这个网站才算完成。我坚持六条原则。第一条：界面由一个个决定构成，而最小的那些决定，往往决定了作品是经过深思熟虑，还是出于偶然。
+我分四步工作：发现、架构、构建、打磨。最后 步有一个简单的检验标准：当再拿掉任何东西都会改变它的本质时，这个网站才算完成。我坚持六条原则。第条：界面由 个个决定构成，而最小的那些决定，往往决定了作品是经过深思熟虑，还是出于偶然。
 
 ## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> 我每天使用的技术。
 
