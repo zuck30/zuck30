@@ -450,7 +450,7 @@
 </p>
 
 <p align="center">
-    <img src="/assets/mockup.webp" alt="Toppa AI mockup" width="800">
+    <img src="/assets/mockup-0.webp" alt="Toppa AI mockup" width="800">
 </p>
 
 

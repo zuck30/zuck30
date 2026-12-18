@@ -436,7 +436,7 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
 </p>
 
 <p align="center">
-    <img src="/assets/mockup.webp" alt="Toppa AI mockup" width="800">
+    <img src="/assets/mockup-0.webp" alt="Toppa AI mockup" width="800">
 </p>
 
 
