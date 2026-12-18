@@ -513,7 +513,7 @@ layout: default
         </a>
         <br>
         <a href="https://www.toppai.co.tz/" target="_blank" rel="noopener">
-        <img src="{{ '/assets/mockup-0.webp' | relative_url }}" alt="Toppa AI mockup" width="800" loading="lazy">
+        <img src="{{ '/assets/mockup-1.webp' | relative_url }}" alt="Toppa AI mockup" width="800" loading="lazy">
         </a>
       </div>
       
