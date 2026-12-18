@@ -482,9 +482,9 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
 
 ## why china? because they ship. they publish the weights, publish the tech reports, and undercut the closed labs. for a self-taught engineer in tanzania bootstrapping everything from scratch, chinese open source ai is the great equalizer. 智者顺时而谋. it let me pre-train swahili-gpt from scratch, fine-tune lora/qlora models, and build real systems without permission or a big budget.
 
-## my stack of preference: deepseek models + opencode / qwen code / kilocode / mimo code agents + linux. if there's a chinese open-source alternative for something, i'm trying it first. 「工欲善其事，必先利其器」 to do the work well, first sharpen the tools.
+## my stack of preference: deepseek models + opencode / qwen code / mimo code agents + linux. if there's a chinese open-source alternative for something, i'm trying it first. 「工欲善其事，必先利其器」 to do the work well, first sharpen the tools.
 
-## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> tools that i prefer are deepseek, opencode, qwencode, kilocode, mimocode cli's or anything chinese. (deepseek api billing).
+## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> tools that i prefer are deepseek, opencode, qwencode, mimocode cli's or anything chinese. (deepseek api billing).
 
 ## qwen code - free, with deepseek api or subscription.
 
@@ -498,12 +498,6 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
         <img src="/assets/opencode.webp" alt="zuck30" width="800">
 </p>
 
-
-## kilocode - free, with deepseek api or subscription.
-
-<p align="center">
-        <img src="/assets/kilo.webp" alt="zuck30" width="800">
-</p>
 
 ## xiaomi mimocode - free, with deepseek api or subscription.
 

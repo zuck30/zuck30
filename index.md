@@ -221,7 +221,7 @@ layout: default
         
         <p>Why China? Because they ship. They publish the weights, publish the tech reports, and undercut the closed labs. For a self-taught engineer in Tanzania bootstrapping everything from scratch, Chinese open source AI is the great equalizer. 智者顺时而谋. It let me pre-train Swahili-GPT from scratch, fine-tune LoRA/QLoRA models, and build real systems without permission or a big budget.</p>
         
-        <p>My stack of preference: DeepSeek models + opencode / qwen code / kilocode / mimo code agents + Linux. If there's a Chinese open-source alternative for something, I'm trying it first. 「工欲善其事，必先利其器」 : to do the work well, first sharpen the tools.</p>
+        <p>My stack of preference: DeepSeek models + opencode / qwen code / mimo code agents + Linux. If there's a Chinese open-source alternative for something, I'm trying it first. 「工欲善其事，必先利其器」 : to do the work well, first sharpen the tools.</p>
       </div>
     </div>
   </section>
@@ -427,7 +427,6 @@ layout: default
         <h3 class="project-caption">Chinese AI Tools I Use</h3>
         <img src="{{ '/assets/qwen.webp' | relative_url }}" alt="Qwen" width="800" loading="lazy">
         <img src="{{ '/assets/opencode.webp' | relative_url }}" alt="OpenCode" width="800" loading="lazy">
-        <img src="{{ '/assets/kilo.webp' | relative_url }}" alt="KiloCode" width="800" loading="lazy">
         <img src="{{ '/assets/mimo.webp' | relative_url }}" alt="Xiaomi MimoCode" width="800" loading="lazy">
       </div>
       

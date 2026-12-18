@@ -44,13 +44,13 @@ five pieces. no magic in between.
 
 ## opencode is two things
 
-opencode is not one thing. it is an interface and a harness. the terminal ui is the interface. the part that talks to the model and runs the tools is the harness, and it sits underneath. qwencode, kilocode and mimocode follow the same shape: an interface wrapped around a harness.
+opencode is not one thing. it is an interface and a harness. the terminal ui is the interface. the part that talks to the model and runs the tools is the harness, and it sits underneath. qwencode and mimocode follow the same shape: an interface wrapped around a harness.
 
 this is why the confusion exists. the app bakes the harness in, so from the outside you only see one thing. but the harness is a separate piece, and it can be shipped inside other apps. that is how different coding agents end up running the same engine underneath, and why the same model can feel like a different worker depending on which one you launch.
 
 ## the kitchen
 
-the comparison i liked most: a harness is a kitchen, and an llm is a chef. the kitchen has pots, pans, knives, blenders. no kitchen has everything every chef wants, so good harnesses let you bring your own tools. most of the important tools still come from the harness itself. opencode ships a solid set out of the box, qwencode, kilocode and mimocode ship their own flavours, and smaller harnesses ship very little.
+the comparison i liked most: a harness is a kitchen, and an llm is a chef. the kitchen has pots, pans, knives, blenders. no kitchen has everything every chef wants, so good harnesses let you bring your own tools. most of the important tools still come from the harness itself. opencode ships a solid set out of the box, qwencode and mimocode ship their own flavours, and smaller harnesses ship very little.
 
 the line theo draws is that the human and the model cannot see or touch the tools directly. the harness is what exposes them to both sides.
 
@@ -86,7 +86,7 @@ theo's own example is t3 code, which is not a harness. it is a restaurant that l
 
 ## why i care
 
-in tanzania i bootstrap everything. i pay for deepseek tokens, and i move between opencode, qwencode, kilocode and mimocode depending on the task. the same model feels different in each one. that difference is not the model. it is the harness: which tools it exposes, how it describes them, how it loops, how it hands results back.
+in tanzania i bootstrap everything. i pay for deepseek tokens, and i move between opencode, qwencode and mimocode depending on the task. the same model feels different in each one. that difference is not the model. it is the harness: which tools it exposes, how it describes them, how it loops, how it hands results back.
 
 before i read this i thought of the harness as plumbing. now i think of it as the part that decides what the model is allowed to become. a weak harness makes a strong model feel useless. a good one makes a cheap open model feel like a capable engineer.
 
