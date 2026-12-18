@@ -38,6 +38,131 @@ layout: default
   </div>
 </section>
 
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 id="experience-title" class="section-title">Professional Experience</h2>
+    </header>
+    <div class="exp-list">
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/images/azampay-logo.jpg' | relative_url }}" alt="Azampay logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="#roadmap">Azampay</a></h3>
+            <p class="exp-role">Software Engineering Intern</p>
+          </div>
+        </div>
+        <div class="exp-side">Internship</div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>learning</span><span>in public</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/images/amecore-logo.png' | relative_url }}" alt="Amecore logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title">Amecore</h3>
+            <p class="exp-role">Engineering Intern</p>
+          </div>
+        </div>
+        <div class="exp-side">Internship</div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>enterprise</span><span>systems</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/ict.png' | relative_url }}" alt="ICTPack logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://ictpack.com/" target="_blank" rel="noopener noreferrer">ICTPack</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>shipping</span><span>end to end</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/antera.png' | relative_url }}" alt="antera logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://antera.co.tz" target="_blank" rel="noopener noreferrer">antera</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>systems for</span><span>small teams</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/toppai-logo.png' | relative_url }}" alt="Toppa AI logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">Toppa AI</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>AI career</span><span>workspace</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/papo-icon-512.png' | relative_url }}" alt="PapoApp logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">PapoApp</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>Swahili</span><span>short drama</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/neema-icon.png' | relative_url }}" alt="Neema logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://github.com/zuck30/neema" target="_blank" rel="noopener noreferrer">Neema</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>rust</span><span>workbench</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="skills" aria-labelledby="skills-title">
   <div class="wrapper">
     <header class="section-header">
