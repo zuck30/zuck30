@@ -1,6 +1,6 @@
 Other Ongoing projects: [Toppai](https://toppai.co.tz), [Mjumbe](https://mjumbe.vercel.app), [PapoApp](https://papoapp.netlify.app) and [Neema](https://zuck30.github.io/neema/).
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> tanlo, an ongoing mobile app.
+## tanlo, an ongoing mobile app.
 
 <p align="center">
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
