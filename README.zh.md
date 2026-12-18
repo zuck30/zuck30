@@ -55,6 +55,59 @@
 
 我分四步工作：发现、架构、构建、打磨。最后 步有一个简单的检验标准：当再拿掉任何东西都会改变它的本质时，这个网站才算完成。我坚持六条原则。第条：界面由 个个决定构成，而最小的那些决定，往往决定了作品是经过深思熟虑，还是出于偶然。
 
+## <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> 专业经历。
+
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
+  <tr>
+    <th style="border: 1px solid #8b949e; padding: 8px;">标志</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">公司</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">职位</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">页边手记</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/azampay-logo.jpg" alt="azampay logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>azampay</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">软件工程实习生<br>实习</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 公开学习<br>在实战中成长</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/amecore-logo.png" alt="amecore logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>amecore</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">工程实习生<br>实习</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 企业<br>系统</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/ict.png" alt="ictpack logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://ictpack.com/">ictpack</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">参与产品与交付</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 端到端<br>交付</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/antera.png" alt="antera logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://antera.co.tz">antera</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">创始人、软件工程师</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 为小团队<br>打造系统</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/toppai-logo.png" alt="toppa ai logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://toppai.co.tz">toppa ai</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">构建者</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ ai 职业<br>工作台</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/papo-icon-512.png" alt="papoapp logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://papoapp.netlify.app">papoapp</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">构建者</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 斯瓦希里<br>短剧</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/neema-icon.png" alt="neema logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://github.com/zuck30/neema">neema</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">创造者</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ rust<br>工作台</em></td>
+  </tr>
+</table>
+
 ## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> 我每天使用的技术。
 
 <p>

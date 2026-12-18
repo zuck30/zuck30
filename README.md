@@ -33,6 +33,59 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
 
 ## i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
 
+## <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> professional experience.
+
+<table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
+  <tr>
+    <th style="border: 1px solid #8b949e; padding: 8px;">logo</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">company</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">role</th>
+    <th style="border: 1px solid #8b949e; padding: 8px;">margin note</th>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/azampay-logo.jpg" alt="azampay logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>azampay</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">software engineering intern<br>internship</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ learning<br>in public</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/images/amecore-logo.png" alt="amecore logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong>amecore</strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">engineering intern<br>internship</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ enterprise<br>systems</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/ict.png" alt="ictpack logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://ictpack.com/">ictpack</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">working across products and delivery</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ shipping<br>end to end</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/antera.png" alt="antera logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://antera.co.tz">antera</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">founder, software engineer</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ systems for<br>small teams</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/toppai-logo.png" alt="toppa ai logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://toppai.co.tz">toppa ai</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">builder</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ ai career<br>workspace</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/papo-icon-512.png" alt="papoapp logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://papoapp.netlify.app">papoapp</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">builder</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ swahili<br>short drama</em></td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/neema-icon.png" alt="neema logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://github.com/zuck30/neema">neema</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">creator</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ rust<br>workbench</em></td>
+  </tr>
+</table>
+
 ## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
 
 <p>
