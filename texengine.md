@@ -5,13 +5,13 @@ how the `.tex` files in this repo become the `.pdf` files that ship with it. the
 ## 1. engine
 
 <table align="center">
-  <tr><td><strong>engine</strong></td><td><code>pdflatex</code>, pdftex 3.141592653-2.6-1.40.27</td></tr>
+  <tr><td><strong>engine</strong></td><td><code>pdflatex</code>, pdftex 3.141592653-2.6-1.40.27, and <code>xelatex</code> for the oxanium and e-mobility variants</td></tr>
   <tr><td><strong>distribution</strong></td><td>tex live 2025</td></tr>
   <tr><td><strong>binary</strong></td><td><code>/Library/TeX/texbin/pdflatex</code></td></tr>
   <tr><td><strong>output</strong></td><td><code>.pdf</code> directly, no <code>.dvi</code> and no postscript step</td></tr>
 </table>
 
-check the local install with `pdflatex --version`. pdflatex is used rather than xelatex or lualatex because every document here needs only typefaces that ship with tex live. system fonts such as real cambria or georgia would need xelatex with `fontspec`.
+check the local install with `pdflatex --version` and `xelatex --version`. pdflatex builds the six tex live typeface variants. the oxanium and e-mobility variants use custom ttf files from `assets/fonts/` and need xelatex with `fontspec`. system fonts such as real cambria or georgia would also need xelatex with `fontspec`.
 
 ## 2. the build command
 
@@ -50,47 +50,61 @@ a single pass leaves the footer reading `Page 1 of ??` and the table of contents
   <tr><td><code>profile/profile-1/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-1/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-1/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-1/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-1/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
   <tr><td><code>profile/profile-2/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica</td></tr>
   <tr><td><code>profile/profile-2/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
   <tr><td><code>profile/profile-2/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
   <tr><td><code>profile/profile-2/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-2/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-2/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-2/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-2/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
   <tr><td><code>profile/profile-3/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (stars solid layout)</td></tr>
   <tr><td><code>profile/profile-3/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
   <tr><td><code>profile/profile-3/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
   <tr><td><code>profile/profile-3/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-3/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-3/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-3/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-3/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
   <tr><td><code>profile/profile-4/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (curriculum vitae layout)</td></tr>
   <tr><td><code>profile/profile-4/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
   <tr><td><code>profile/profile-4/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
   <tr><td><code>profile/profile-4/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-4/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-4/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-4/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-4/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
   <tr><td><code>profile/profile-5/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (structured cv layout)</td></tr>
   <tr><td><code>profile/profile-5/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
   <tr><td><code>profile/profile-5/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
   <tr><td><code>profile/profile-5/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-5/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-5/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-5/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-5/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
   <tr><td><code>profile/profile-6/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>helvetica (venture timeline layout)</td></tr>
   <tr><td><code>profile/profile-6/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
   <tr><td><code>profile/profile-6/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
   <tr><td><code>profile/profile-6/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-6/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-6/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-6/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-6/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
   <tr><td><code>profile/profile-7/shadrack-profile.tex</code></td><td><code>shadrack-profile.pdf</code></td><td>mathptmx (software engineer timeline layout)</td></tr>
   <tr><td><code>profile/profile-7/-cambria.tex</code></td><td><code>-cambria.pdf</code></td><td>caladea</td></tr>
   <tr><td><code>profile/profile-7/-lato.tex</code></td><td><code>-lato.pdf</code></td><td>lato</td></tr>
   <tr><td><code>profile/profile-7/-garamond.tex</code></td><td><code>-garamond.pdf</code></td><td>eb garamond</td></tr>
   <tr><td><code>profile/profile-7/-sourcesanspro.tex</code></td><td><code>-sourcesanspro.pdf</code></td><td>source sans pro</td></tr>
   <tr><td><code>profile/profile-7/-georgia.tex</code></td><td><code>-georgia.pdf</code></td><td>gelasio</td></tr>
+  <tr><td><code>profile/profile-7/-oxanium.tex</code></td><td><code>-oxanium.pdf</code></td><td>oxanium (xelatex)</td></tr>
+  <tr><td><code>profile/profile-7/-emobility.tex</code></td><td><code>-emobility.pdf</code></td><td>e-mobility text (xelatex)</td></tr>
 </table>
 
 ## 4. font variants
 
-seven designs live side by side. within each folder, all six files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, `profile-6` is the "Venture" timeline layout, and `profile-7` is the "Software Engineer Timeline (Exact)" boxed table with the TikZ timeline. regenerate a variant by copying the base file and swapping the font block. for `profile-1` to `profile-6` that is these two lines:
+seven designs live side by side. within each folder, all eight files are identical except for one block in the preamble: `profile-1` is the plain one-column layout, `profile-2` is the dotted-rule layout with the coloured top bar, `profile-3` is the two-column "Stars Solid" layout with a dashed sidebar border, `profile-4` is the classic "Curriculum Vitae (CV)" layout, `profile-5` is the "Structured CV" layout with a tinted summary box and table, `profile-6` is the "Venture" timeline layout, and `profile-7` is the "Software Engineer Timeline (Exact)" boxed table with the TikZ timeline. regenerate a variant by copying the base file and swapping the font block. for `profile-1` to `profile-6` that is these two lines:
 
 ```latex
 \usepackage{helvet}
@@ -111,6 +125,8 @@ for the variant block:
   <tr><td><strong>garamond</strong></td><td><code>\usepackage{ebgaramond}</code></td></tr>
   <tr><td><strong>source sans pro</strong></td><td><code>\usepackage{sourcesanspro}</code> plus the <code>\sfdefault</code> line</td></tr>
   <tr><td><strong>georgia</strong></td><td><code>\usepackage{gelasio}</code></td></tr>
+  <tr><td><strong>oxanium</strong></td><td><code>\usepackage{fontspec}</code> plus <code>\setmainfont</code> pointing at <code>assets/fonts/Oxanium-Regular.ttf</code> and <code>Oxanium-Bold.ttf</code>, built with xelatex</td></tr>
+  <tr><td><strong>e-mobility</strong></td><td><code>\usepackage{fontspec}</code> plus <code>\setmainfont</code> pointing at <code>assets/fonts/e_mobilitytext-Regular.ttf</code> and <code>e_mobilitytext-Bold.ttf</code>, built with xelatex</td></tr>
 </table>
 
 cambria and georgia are not installed on this machine, so their metric compatible tex live clones are used, caladea and gelasio. they match the originals in width and proportion, not pixel for pixel. for the genuine fonts, install them and compile with xelatex:
@@ -119,7 +135,7 @@ cambria and georgia are not installed on this machine, so their metric compatibl
 xelatex document.tex   # with \usepackage{fontspec} and \setmainfont{Cambria}
 ```
 
-keep the sans variants on `\sfdefault` and the serif variants, cambria, garamond and georgia, on the default roman family.
+oxanium is the typeface from the neema workbench and e-mobility text is the face used on the toppai website. both are stored as ttf files in `assets/fonts/` and compiled with xelatex; the other six variants stay on pdflatex. keep the sans variants on `\sfdefault` and the serif variants, cambria, garamond and georgia, on the default roman family.
 
 ## 5. verify without opening a viewer
 
