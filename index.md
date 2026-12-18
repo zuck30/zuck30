@@ -341,7 +341,7 @@ layout: default
         <h2 id="personality-title" class="section-title">Personality, Culture & Creative Workflow</h2>
       </header>
       <div class="personality-content">
-        <p>I'm shadrackovsky, calm, deliberate, and quietly obsessive. I think in systems, I work in silence, and I let the work speak. I resonate very deeply with Chinese culture in that: the discipline, the patience, the 书香 (shūxiāng) tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.</p>
+        <p>I'm shadrackovsky,I am calm, deliberate, and quietly obsessive. I think in systems, I work in silence, and I let the work speak. I resonate very deeply with Chinese culture in that: the discipline, the patience, the 书香 (shūxiāng) tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.</p>
         
         <p>My creative workflow follows that spirit. I go wide to understand a system, then go deep to make it reliable. I observe first, prototype fast, iterate relentlessly, and polish until it feels right. I keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. Deep work over noise. Finish over talk.</p>
 

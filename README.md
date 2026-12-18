@@ -515,7 +515,7 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
 
 ## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> more about my personality, culture and creative workflow.
 
-## i'm shadrackovsky, calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
+## i'm shadrackovsky,i am calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
 
 ## my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
 
