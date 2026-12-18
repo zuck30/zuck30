@@ -1081,8 +1081,8 @@ a:focus-visible {
   position: relative;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
 }
 
 .exp-row + .exp-row {
@@ -1093,7 +1093,7 @@ a:focus-visible {
   display: flex;
   align-items: center;
   gap: var(--spacing-lg);
-  flex: 1;
+  flex: 0 1 auto;
   min-width: 0;
 }
 
@@ -1153,7 +1153,9 @@ a:focus-visible {
 }
 
 .exp-side {
+  order: 2;
   flex-shrink: 0;
+  margin-left: auto;
   text-align: right;
   font-size: 0.85rem;
   color: var(--text-muted);
@@ -1161,14 +1163,12 @@ a:focus-visible {
 }
 
 .hand-note {
-  position: absolute;
-  left: 100%;
-  top: 50%;
-  transform: translateY(-50%);
-  display: none;
+  order: 1;
+  position: static;
+  display: flex;
   align-items: center;
   gap: var(--spacing-xs);
-  width: 144px;
+  width: auto;
   margin-left: var(--spacing-sm);
   font-family: var(--font-hand);
   font-size: 1.25rem;
@@ -1188,12 +1188,6 @@ a:focus-visible {
   display: flex;
   flex-direction: column;
   transform: rotate(-6deg);
-}
-
-@media (min-width: 1024px) {
-  .hand-note {
-    display: flex;
-  }
 }
 
 .card {
