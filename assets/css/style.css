@@ -2590,8 +2590,10 @@ a:focus-visible {
   }
 }
 
-/* Underline every heading, matching the footer treatment */
-h1, h2, h3, h4, h5, h6 {
+/* Underline headings, matching the footer treatment, except hero titles */
+h1:not(.hero-title):not(.hero-headline),
+h2:not(.hero-title):not(.hero-headline),
+h3, h4, h5, h6 {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
