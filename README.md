@@ -28,7 +28,7 @@
 
 ## i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
 
-## <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> professional experience.
+## professional experience.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -81,7 +81,7 @@
   </tr>
 </table>
 
-## <img src="/assets/icons/emoji/wrench.webp" alt="" width="30" height="30" align="absmiddle"> technologies i use everyday.
+## technologies i use everyday.
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,ruby,rust,django,js,ts,bash,html,css&perline=9"/>
@@ -101,7 +101,7 @@
 <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Run" />
 </p>
 
-## <img src="/assets/icons/emoji/bulb.webp" alt="" width="30" height="30" align="absmiddle"> roadmap i'm focusing right now.
+## roadmap i'm focusing right now.
 
 <div align="center">
 
@@ -145,7 +145,7 @@
 
 </div>
 
-## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> my learning framework.
+## my learning framework.
 
 ## i'm a self taught software engineer, i watch tons of youtube or pirated tutorials and practise, practise to build new skills.
 
@@ -164,20 +164,20 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> i love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. this is how i love to approach software development. 
+## i love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. this is how i love to approach software development. 
 
 <p align="center">
         <img src="/assets/building-a-software.webp" alt="building a software" width="800">
 </p>
 
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> this is artificial intelligence mind map in tanzania that i created.
+## this is artificial intelligence mind map in tanzania that i created.
 
 <p align="center">
         <img src="/assets/mind-map-0.webp" alt="mind map" width="800">
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> an ode to implementing data and ai solutions in tanzania.
+## an ode to implementing data and ai solutions in tanzania.
 
 <p align="center">
         <img src="/assets/mind-map-1.webp" alt="mind map" width="800">
@@ -185,14 +185,14 @@
 
 
 
-## <img src="/assets/icons/emoji/duck.webp" alt="" width="30" height="30" align="absmiddle"> this is my rubber duck for rubber duck debugging. 
+## this is my rubber duck for rubber duck debugging. 
 
 <p align="center">
         <img src="/assets/duck-photorom.webp" alt="rubber duck" width="800">
 </p>
 
 
-## <img src="/assets/icons/emoji/gamepad.webp" alt="" width="30" height="30" align="absmiddle"> my desk setup gadgets.
+## my desk setup gadgets.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -218,17 +218,17 @@
 <td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>rubber duck</b><br/>debugging</sub></td>
 </tr></table>
 
-## <img src="/assets/icons/emoji/handshake.webp" alt="" width="30" height="30" align="absmiddle"> currently looking for.
+## currently looking for.
 
 ## open for freelance contracts in ai/ml and web development, open-source ai collaborations, remote software engineering roles.
 
-## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my recently playing music.
+## my recently playing music.
 
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
 </div>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> see malaika my ai companion.
+## see malaika my ai companion.
 
 <p align="center">
     <a href="https://github.com/zuck30/Malaika">
@@ -236,7 +236,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> see swahili-gpt. a swahili language model i pre-trained from scratch.
+## see swahili-gpt. a swahili language model i pre-trained from scratch.
 
 <p align="center">
     <a href="https://github.com/zuck30/swahili-llm-scratch">
@@ -244,7 +244,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> we're bootstrapping swahili-lm with deepseek api by wrapping with prompt engineering tuned for tanzanian context.
+## we're bootstrapping swahili-lm with deepseek api by wrapping with prompt engineering tuned for tanzanian context.
 
 <p align="center">
     <a href="https://github.com/zuck30/SWAHIBA">
@@ -252,7 +252,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> if you wanna build chat agents, you don't need to start from scratch. try bruno and re-use the component in your app.
+## if you wanna build chat agents, you don't need to start from scratch. try bruno and re-use the component in your app.
 
 <p align="center">
     <a href="https://aibruno.vercel.app/">
@@ -270,7 +270,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
+## shadrackovsky is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
 
 
 <p align="center">
@@ -279,33 +279,33 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/apple.webp" alt="" width="30" height="30" align="absmiddle"> mac os tahoe 26 is my favorite os. the hardware integration is genuinely absurd.
+## mac os tahoe 26 is my favorite os. the hardware integration is genuinely absurd.
 
 <p align="center">
         <img src="/assets/mac-os.webp" alt="antera logo" width="800">
 </p>
 
-## <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> garuda-linux dragonized gaming edition is my first favorite linux distro. i use arch by the way.
+## garuda-linux dragonized gaming edition is my first favorite linux distro. i use arch by the way.
 
 <p align="center">
         <img src="/assets/garuda.webp" alt="antera logo" width="800">
 </p>
 
 
-## <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> the agrressive performance tuning is unmatched , instant access to any software that i want and btrfs has saved me from a lot of trouble.
+## the agrressive performance tuning is unmatched , instant access to any software that i want and btrfs has saved me from a lot of trouble.
 
 <p align="center">
         <img src="/assets/garuda-1.webp" alt="antera logo" width="800">
 </p>
 
 
-## <img src="/assets/icons/emoji/linux.webp" alt="" width="30" height="30" align="absmiddle"> kubuntu is my second favorite linux distro. it just works with kde.
+## kubuntu is my second favorite linux distro. it just works with kde.
 
 <p align="center">
         <img src="/assets/kubuntu.webp" alt="antera logo" width="800">
 </p>
 
-## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> my favorite country artists.
+## my favorite country artists.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -316,13 +316,13 @@
       <a href="https://chrisstapleton.com/">
         <img src="/assets/chris-stapleton.webp" alt="chris stapleton" width="400">
       </a>
-      <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> chris stapleton</b></p>
+      <p align="center"><b>chris stapleton</b></p>
     </td>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://morganwallen.com">
         <img src="/assets/morgan-wallen.webp" alt="morgan wallen" width="400">
       </a>
-      <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> morgan wallen</b></p>
+      <p align="center"><b>morgan wallen</b></p>
     </td>
   </tr>
   <tr>
@@ -330,18 +330,18 @@
       <a href="https://lukecombs.com">
         <img src="/assets/luke-combs.webp" alt="luke combs" width="400">
       </a>
-      <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> luke combs</b></p>
+      <p align="center"><b>luke combs</b></p>
     </td>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.jacksondeanmusic.com/">
         <img src="/assets/jackson-dean.webp" alt="jackson dean" width="400">
       </a>
-      <p align="center"><b><img src="/assets/icons/emoji/guitar.webp" alt="" width="20" height="20" align="absmiddle"> jackson dean</b></p>
+      <p align="center"><b>jackson dean</b></p>
     </td>
   </tr></table>
 
 
-## <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my first favorite keyboard is the cepter cosmo tkl, my first mechanical keyboard.
+## my first favorite keyboard is the cepter cosmo tkl, my first mechanical keyboard.
 
 <p align="center">
         <img src="/assets/cosmo-1.webp" alt="cepter cosmo tkl" width="800">
@@ -354,7 +354,7 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my second favorite keyboard is logitech g213 prodigy.
+## my second favorite keyboard is logitech g213 prodigy.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -378,7 +378,7 @@
   </tr></table>
 
 
-## <img src="/assets/icons/emoji/keyboard.webp" alt="" width="30" height="30" align="absmiddle"> my third favorite keyboard is epomaker x aula f75
+## my third favorite keyboard is epomaker x aula f75
 
 <p align="center">
         <img src="/assets/IMG-1.webp" alt="antera logo" width="800">
@@ -400,7 +400,7 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/briefcase.webp" alt="" width="30" height="30" align="absmiddle"> see my business antera.
+## see my business antera.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -419,9 +419,9 @@
     </td>
   </tr></table>
 
-## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> what is shadrackovsky building right now?
+## what is shadrackovsky building right now?
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist.
+## toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist.
 
 
 <p align="center">
@@ -435,9 +435,9 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
+## it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
+## nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
 
 <p align="center">
     <a href="https://neststudio.netlify.app">
@@ -446,7 +446,7 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> pimafarm. it's a smart farming platform. think of pimafarm like a helper that watches your farm for you. it sees how your tractors and machines are working, and tells you simple things you can do to make things better.
+## pimafarm. it's a smart farming platform. think of pimafarm like a helper that watches your farm for you. it sees how your tractors and machines are working, and tells you simple things you can do to make things better.
 
 <p align="center">
     <a href="https://github.com/zuck30">
@@ -455,7 +455,7 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> dandadan.
+## dandadan.
 ## this project is a cinematic, spa anime recommendation engine.
 
 <p align="center">
@@ -466,7 +466,7 @@
 
 ## you just type your mood or thoughts or previous anime that you watched and the engine recommends an anime for you. 
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> ramani. it is a map of the good web uis worth stealing from, tools worth keeping.
+## ramani. it is a map of the good web uis worth stealing from, tools worth keeping.
 
 <p align="center">
     <a href="https://zuck30.github.io/ramani/">
@@ -474,7 +474,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, a real pty terminal and 21 themes. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
+## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, a real pty terminal and 21 themes. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
 
 <p align="center">
     <a href="https://zuck30.github.io/neema/">
@@ -482,7 +482,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> shadrackovsky loves coffee and chess.
+## shadrackovsky loves coffee and chess.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -506,7 +506,7 @@
 
 
 
-## <img src="/assets/icons/emoji/guitar.webp" alt="" width="30" height="30" align="absmiddle"> more about my personality, culture and creative workflow.
+## more about my personality, culture and creative workflow.
 
 ## i'm shadrackovsky,i am calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
 
@@ -541,7 +541,7 @@
         <img src="/assets/mimo.webp" alt="zuck30" width="800">
 </p>
 
-## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> if you want to book a safari, please checkout to: blacksandadventures
+## if you want to book a safari, please checkout to: blacksandadventures
 
 <p align="center">
     <a href="https://blacksandadventures.com/">
@@ -550,7 +550,7 @@
 </p>
 
 
-## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> hire shadrackovsky today.
+## hire shadrackovsky today.
 
 <p align="center">
     <a href="https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf" download title="download cv (pdf)">
@@ -573,7 +573,7 @@
 
 ## <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> philosophy, stoicism and life. a few reels worth watching.
+## philosophy, stoicism and life. a few reels worth watching.
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
@@ -624,7 +624,7 @@
 
 ## reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
 
-## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> scan to visit.
+## scan to visit.
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
