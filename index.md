@@ -565,9 +565,10 @@ layout: default
       
       <div class="project-gallery-item">
         <h3 class="project-caption">Chinese AI Tools I Use</h3>
-        <img src="{{ '/assets/qwen.webp' | relative_url }}" alt="Qwen" width="800" loading="lazy">
-        <img src="{{ '/assets/opencode.webp' | relative_url }}" alt="OpenCode" width="800" loading="lazy">
-        <img src="{{ '/assets/mimo.webp' | relative_url }}" alt="Xiaomi MimoCode" width="800" loading="lazy">
+        <p class="project-desc">Qwen Code, OpenCode and Mimo Code, running inside Neema, my own code editor.</p>
+        <img src="{{ '/assets/qwen.webp' | relative_url }}" alt="Qwen Code in Neema" width="800" loading="lazy">
+        <img src="{{ '/assets/opencode.webp' | relative_url }}" alt="OpenCode in Neema" width="800" loading="lazy">
+        <img src="{{ '/assets/mimo.webp' | relative_url }}" alt="Mimo Code in Neema" width="800" loading="lazy">
       </div>
       
       <div class="project-gallery-item">
