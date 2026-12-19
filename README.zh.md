@@ -6,11 +6,6 @@
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
 </p>
 
-<div align="center">
-
-## <img src="/assets/icons/emoji/peace.webp" alt="" width="30" height="30" align="absmiddle"> 这是 shadrackovsky timothy john mwalyanga（sheldon）。
-</div>
-
 ## <img src="/assets/icons/emoji/planet.webp" alt="" width="30" height="30" align="absmiddle"> 扫码访问。
 
 <div align="center">
