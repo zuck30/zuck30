@@ -535,17 +535,21 @@
 
 ## <img src="/assets/icons/emoji/dragon.webp" alt="" width="30" height="30" align="absmiddle"> 没错，我确实痴迷于中国 AI、中国模型、中国工具和中国开源。这不是一时兴起，而是一种信念：
 
-## **deepseek（深度求索）** 我的主力 api。开放权重、极致效率、诚实研究。我的 swahili-lm 和 malaika 都基于它引导。deepseek-v3 和 r1 证明了开源可以站在前沿。
-## **qwen（通义千问）** 地球上最完整的开源模型家族，而 qwencode 是我日常使用的终端编码智能体。
-## **xiaomi mimo** 小而锐利、免费。证明专注胜过臃肿。
-## **zhipu glm、minimax、yi、bge embeddings、chatglm** 中国开源生态是我不断发现尊重我的 GPU 和钱包的模型的地方。
-## **hugging face 中国组织（opengvlab、openbmb、modelscope）** 开放权重、开放架构报告、开放哲学。
+**deepseek（深度求索）** 我的主力 api。开放权重、极致效率、诚实研究。我的 swahili-lm 和 malaika 都基于它引导。deepseek-v3 和 r1 证明了开源可以站在前沿。
 
-## 为什么是中国？因为他们真的交付。他们发布权重、发布技术报告，并以更低价格击败闭源实验室。对于在坦桑尼亚从零起步、白手起家的自学工程师来说，中国开源 AI 是最大的平衡器。智者顺时而谋。它让我从零预训练 swahili-gpt、微调 lora/qlora 模型，并在没有许可或大预算的情况下构建真正的系统。
+**qwen（通义千问）** 地球上最完整的开源模型家族，而 qwencode 是我日常使用的终端编码智能体。
 
-## 我的偏好技术栈：deepseek 模型 + opencode / qwen code / mimo code 智能体 + linux。如果某件事有中国开源替代品，我会先尝试它。「工欲善其事，必先利其器」。
+**xiaomi mimo** 小而锐利、免费。证明专注胜过臃肿。
 
-## <img src="/assets/icons/emoji/laptop.webp" alt="" width="30" height="30" align="absmiddle"> 我更偏好的工具是 deepseek、opencode、qwencode、mimocode 等 CLI，或任何中国的工具。（deepseek api 计费）。
+**zhipu glm、minimax、yi、bge embeddings、chatglm** 中国开源生态是我不断发现尊重我的 GPU 和钱包的模型的地方。
+
+**hugging face 中国组织（opengvlab、openbmb、modelscope）** 开放权重、开放架构报告、开放哲学。
+
+为什么是中国？因为他们真的交付。他们发布权重、发布技术报告，并以更低价格击败闭源实验室。对于在坦桑尼亚从零起步、白手起家的自学工程师来说，中国开源 AI 是最大的平衡器。智者顺时而谋。它让我从零预训练 swahili-gpt、微调 lora/qlora 模型，并在没有许可或大预算的情况下构建真正的系统。
+
+我的偏好技术栈：deepseek 模型 + opencode / qwen code / mimo code 智能体 + linux。如果某件事有中国开源替代品，我会先尝试它。「工欲善其事，必先利其器」。
+
+我更偏好的工具是 deepseek、opencode、qwencode、mimocode 等 CLI，或任何中国的工具。（deepseek api 计费）。
 
 ## qwen code - 免费，搭配 deepseek api 或订阅。
 
