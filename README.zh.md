@@ -534,8 +534,7 @@ xiaomi mimo：小而锐利、免费。证明专注胜过臃肿。<br>
 zhipu glm、minimax、yi、bge embeddings、chatglm：中国开源生态是我不断发现尊重我的 GPU 和钱包的模型的地方。<br>
 hugging face 中国组织（opengvlab、openbmb、modelscope）：开放权重、开放架构报告、开放哲学。<br>
 为什么是中国？因为他们真的交付。他们发布权重、发布技术报告，并以更低价格击败闭源实验室。对于在坦桑尼亚从零起步、白手起家的自学工程师来说，中国开源 AI 是最大的平衡器。智者顺时而谋。它让我从零预训练 swahili-gpt、微调 lora/qlora 模型，并在没有许可或大预算的情况下构建真正的系统。<br>
-我的偏好技术栈：deepseek 模型 + opencode / qwen code / mimo code 智能体 + linux。如果某件事有中国开源替代品，我会先尝试它。「工欲善其事，必先利其器」。<br>
-我更偏好的工具是 deepseek、opencode、qwencode、mimocode 等 CLI，或任何中国的工具。（deepseek api 计费）。
+我的偏好技术栈：deepseek 模型 + opencode / qwen code / mimo code 智能体 + linux，或任何中国的工具。如果某件事有中国开源替代品，我会先尝试它。「工欲善其事，必先利其器」。（deepseek api 计费）。
 
 ## qwen code - 免费，搭配 deepseek api 或订阅。我在 neema 中使用它。
 

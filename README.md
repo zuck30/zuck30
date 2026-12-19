@@ -526,8 +526,7 @@ xiaomi mimo: small, sharp, free. proof that focus beats bloat.<br>
 zhipu glm, minimax, yi, bge embeddings, chatglm: the chinese open-source ecosystem is where i keep finding models that respect my gpu and my wallet.<br>
 hugging face chinese orgs (opengvlab, openbmb, modelscope): open weights, open architecture reports, open philosophy.<br>
 why china? because they ship. they publish the weights, the tech reports, and undercut the closed labs. for a self-taught engineer in tanzania bootstrapping from scratch, chinese open source ai is the great equalizer. 智者顺时而谋. it let me pre-train swahili-gpt, fine-tune lora/qlora models, and build real systems without permission or a big budget.<br>
-my stack of preference: deepseek models + opencode / qwen code / mimo code agents + linux. if there's a chinese open-source alternative for something, i'm trying it first. 「工欲善其事，必先利其器」 - to do the work well, first sharpen the tools.<br>
-tools that i prefer are deepseek, opencode, qwencode, mimocode cli's or anything chinese. (deepseek api billing).
+my stack of preference: deepseek models + opencode / qwen code / mimo code agents + linux, or anything chinese. if there's a chinese open-source alternative for something, i'm trying it first. 「工欲善其事，必先利其器」 - to do the work well, first sharpen the tools. (deepseek api billing).
 
 ## qwen code - free, with deepseek api or subscription. i use it in neema.
 
