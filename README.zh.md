@@ -528,13 +528,19 @@
 
 ## 没错，我痴迷于中国 AI、模型、工具和开源。这不是一时兴起，而是信念：
 
-deepseek（深度求索）：我的主力 api。开放权重、极致效率、诚实研究。swahili-lm 和 malaika 跑在它上面。<br>
-qwen（通义千问）：最完整的开源模型家族，qwencode 是我每天的编码智能体。<br>
-xiaomi mimo：小而锐利、免费。专注胜过臃肿。<br>
-zhipu glm、minimax、yi、bge embeddings、chatglm：尊重我的 GPU 和钱包的中国开源。<br>
-hugging face 中国组织（opengvlab、openbmb、modelscope）：开放权重、开放报告、开放哲学。<br>
-为什么是中国？因为他们真的交付：权重、技术报告，以及闭源实验室无法匹配的价格。它让我在没有许可或大预算的情况下预训练 swahili-gpt。智者顺时而谋。<br>
-我的技术栈：deepseek + opencode / qwen code / mimo code + linux，或任何中国的工具。「工欲善其事，必先利其器」。（deepseek api 计费）
+### deepseek（深度求索）：我的主力 api。开放权重、极致效率、诚实研究。swahili-lm 和 malaika 跑在它上面。
+
+### qwen（通义千问）：最完整的开源模型家族，qwencode 是我每天的编码智能体。
+
+### xiaomi mimo：小而锐利、免费。专注胜过臃肿。
+
+### zhipu glm、minimax、yi、bge embeddings、chatglm：尊重我的 GPU 和钱包的中国开源。
+
+### hugging face 中国组织（opengvlab、openbmb、modelscope）：开放权重、开放报告、开放哲学。
+
+### 为什么是中国？因为他们真的交付：权重、技术报告，以及闭源实验室无法匹配的价格。它让我在没有许可或大预算的情况下预训练 swahili-gpt。智者顺时而谋。
+
+### 我的技术栈：deepseek + opencode / qwen code / mimo code + linux，或任何中国的工具。「工欲善其事，必先利其器」。（deepseek api 计费）
 
 ## qwen code - 免费，搭配 deepseek api 或订阅。我在 neema 中使用它。
 

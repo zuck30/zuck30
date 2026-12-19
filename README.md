@@ -520,13 +520,19 @@
 
 ## yes, i'm genuinely obsessed with chinese ai, models, tools and open source. not a phase, a conviction:
 
-deepseek (深度求索): my main api. open weights, brutal efficiency, honest research. swahili-lm and malaika run on it.<br>
-qwen (通义千问): the most complete open model family, and qwencode is my daily coding agent.<br>
-xiaomi mimo: small, sharp, free. focus beats bloat.<br>
-zhipu glm, minimax, yi, bge embeddings, chatglm: chinese open source that respects my gpu and my wallet.<br>
-hugging face chinese orgs (opengvlab, openbmb, modelscope): open weights, open reports, open philosophy.<br>
-why china? because they ship: weights, tech reports, prices the closed labs can't match. it let me pre-train swahili-gpt without permission or a big budget. 智者顺时而谋.<br>
-my stack: deepseek + opencode / qwen code / mimo code + linux, or anything chinese. 「工欲善其事，必先利其器」. (deepseek api billing)
+### deepseek (深度求索): my main api. open weights, brutal efficiency, honest research. swahili-lm and malaika run on it.
+
+### qwen (通义千问): the most complete open model family, and qwencode is my daily coding agent.
+
+### xiaomi mimo: small, sharp, free. focus beats bloat.
+
+### zhipu glm, minimax, yi, bge embeddings, chatglm: chinese open source that respects my gpu and my wallet.
+
+### hugging face chinese orgs (opengvlab, openbmb, modelscope): open weights, open reports, open philosophy.
+
+### why china? because they ship: weights, tech reports, prices the closed labs can't match. it let me pre-train swahili-gpt without permission or a big budget. 智者顺时而谋.
+
+### my stack: deepseek + opencode / qwen code / mimo code + linux, or anything chinese. 「工欲善其事，必先利其器」. (deepseek api billing)
 
 ## qwen code - free, with deepseek api or subscription. i use it in neema.
 
