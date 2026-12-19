@@ -4,7 +4,7 @@ layout: default
 
 <section class="hero" id="home" aria-labelledby="hero-title">
   <div class="hero-photo" aria-hidden="true" style="background-image: url('{{ '/assets/laptop-neon-for-card-background-removed.webp' | relative_url }}');"></div>
-  <h1 id="hero-title" class="hero-title">shadrackovsky</h1>
+  <h1 id="hero-title" class="hero-title">Shadrack</h1>
   <h2 class="hero-headline">AI/ML & Software Engineer from <span class="highlight">Tanzania</span></h2>
   <p class="hero-subtitle">Building intelligent systems with LLMs, RAG, fine-tuning, and modern web and desktop technologies. Self-taught, late-night coder, obsessed with Chinese open-source AI.</p>
   <div class="hero-buttons">
@@ -20,7 +20,7 @@ layout: default
       <h2 id="about-title" class="section-title">About</h2>
     </header>
     <div style="max-width: 700px; margin: 0 auto; text-align: center;">
-      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8;">Hello I'm <strong>shadrackovsky timothy john</strong>, a ferocious <strong>AI/ML</strong> and <strong>Software Engineer</strong> from Tanzania.</p>
+      <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8;">Hello I'm <strong>Shadrack timothy john</strong>, a ferocious <strong>AI/ML</strong> and <strong>Software Engineer</strong> from Tanzania.</p>
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-top: var(--spacing-md);">I build web and desktop applications, machine learning systems, RAG pipelines, and fine-tune models. My journey started with a second-hand laptop from my grandmother, fueled by curiosity and late nights.</p>
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-top: var(--spacing-md);">Obsessed with: Karpathy, Ilya, LeCun, Andrew Ng, Bengio, and the Chinese open-source AI ecosystem (DeepSeek, Qwen, Zhipu, MiniMax).</p>
     </div>
@@ -341,7 +341,7 @@ layout: default
         <h2 id="personality-title" class="section-title">Personality, Culture & Creative Workflow</h2>
       </header>
       <div class="personality-content">
-        <p>I'm shadrackovsky,I am calm, deliberate, and quietly obsessive. I think in systems, I work in silence, and I let the work speak. I resonate very deeply with Chinese culture in that: the discipline, the patience, the 书香 (shūxiāng) tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.</p>
+        <p>I'm Shadrack,I am calm, deliberate, and quietly obsessive. I think in systems, I work in silence, and I let the work speak. I resonate very deeply with Chinese culture in that: the discipline, the patience, the 书香 (shūxiāng) tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.</p>
         
         <p>My creative workflow follows that spirit. I go wide to understand a system, then go deep to make it reliable. I observe first, prototype fast, iterate relentlessly, and polish until it feels right. I keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. Deep work over noise. Finish over talk.</p>
 
@@ -433,7 +433,7 @@ layout: default
       
       <div class="project-gallery-item">
         <h3 class="project-caption">Smarbo Digital</h3>
-        <p class="project-desc">Shadrackovsky is also a co-creator of Smarbo Digital : a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.</p>
+        <p class="project-desc">Shadrack is also a co-creator of Smarbo Digital : a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.</p>
       </div>
       
       <div class="project-gallery-item">
@@ -558,7 +558,7 @@ layout: default
 
       <div class="project-gallery-item">
         <h3 class="project-caption">Coffee & Chess</h3>
-        <p class="project-desc">Shadrackovsky loves coffee and chess.</p>
+        <p class="project-desc">Shadrack loves coffee and chess.</p>
         <img src="{{ '/assets/mug.webp' | relative_url }}" alt="Coffee Mug" width="400" loading="lazy">
         <img src="{{ '/images/chessboard.webp' | relative_url }}" alt="Chess Board" width="400" loading="lazy">
       </div>

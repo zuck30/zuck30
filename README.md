@@ -270,7 +270,7 @@
     </a>
 </p>
 
-## shadrackovsky is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
+## Shadrack is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
 
 
 <p align="center">
@@ -419,7 +419,7 @@
     </td>
   </tr></table>
 
-## what is shadrackovsky building right now?
+## what is Shadrack building right now?
 
 ## toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist.
 
@@ -482,7 +482,7 @@
     </a>
 </p>
 
-## shadrackovsky loves coffee and chess.
+## Shadrack loves coffee and chess.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -508,7 +508,7 @@
 
 ## more about my personality, culture and creative workflow.
 
-## i'm shadrackovsky,i am calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
+## i'm Shadrack,i am calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
 
 ## my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
 
@@ -550,7 +550,7 @@
 </p>
 
 
-## hire shadrackovsky today.
+## hire Shadrack today.
 
 <p align="center">
     <a href="https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf" download title="download cv (pdf)">

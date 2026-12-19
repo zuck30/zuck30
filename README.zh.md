@@ -284,7 +284,7 @@
     </a>
 </p>
 
-## shadrackovsky 也是 smarbo digital 的联合创造者。smarbo digital 是一款 Web 应用，帮助你在一个简单的仪表盘中跟踪活动的邀请、礼金与出席情况。
+## Shadrack 也是 smarbo digital 的联合创造者。smarbo digital 是一款 Web 应用，帮助你在一个简单的仪表盘中跟踪活动的邀请、礼金与出席情况。
 
 
 <p align="center">
@@ -433,7 +433,7 @@
     </td>
   </tr></table>
 
-## shadrackovsky 现在正在构建什么？
+## Shadrack 现在正在构建什么？
 
 ## toppa ai 是面向坦桑尼亚职场人士的 AI 职业工作台，帮助你把一张空白简历变成面试名单上的名字。
 
@@ -496,7 +496,7 @@
     </a>
 </p>
 
-## shadrackovsky 热爱咖啡与国际象棋。
+## Shadrack 热爱咖啡与国际象棋。
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -522,7 +522,7 @@
 
 ## 更多关于我的个性、文化与创作流程。
 
-## 我是 shadrackovsky，冷静、从容、安静而执着。我以系统思考，在沉默中工作，让作品说话。我与中华文化有着极深的共鸣：那份自律、耐心、书香传统中先精通技艺再对外宣告的理念，以及 匠心（jiàngxīn） - 匠人之心，全神贯注地打造，绝不走捷径。
+## 我是 Shadrack，冷静、从容、安静而执着。我以系统思考，在沉默中工作，让作品说话。我与中华文化有着极深的共鸣：那份自律、耐心、书香传统中先精通技艺再对外宣告的理念，以及 匠心（jiàngxīn） - 匠人之心，全神贯注地打造，绝不走捷径。
 
 ## 我的创作流程遵循这种精神。我先观察，快速原型，无情迭代，打磨到感觉对了为止。我保持一张小书桌、一只小黄鸭、一副用于策略性休息的棋盘，以及漫长的深夜时光，让想法在安静中复利。巧者劳而智者忧。深度工作胜过喧嚣。完成胜过空谈。
 
@@ -558,7 +558,7 @@
 </p>
 
 
-## 今天就雇佣 shadrackovsky。
+## 今天就雇佣 Shadrack。
 
 <p align="center">
     <a href="https://github.com/zuck30">
