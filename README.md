@@ -519,7 +519,7 @@ Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.
 
 ## my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
 
-## my editors: neovim, dressed up with NvChad, and vscode right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. vscode i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
+## my editors: neovim, dressed up with NvChad, and neema right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. neema i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
 
 <p align="center">
     <img src="/assets/nvchad.webp" alt="my NvChad setup editing papo" width="800">
