@@ -1,4 +1,4 @@
-## Other Ongoing projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.vercel.app), [papo app](https://papoapp.netlify.app) and [neema](https://zuck30.github.io/neema/).
+## Personal Ongoing Projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.vercel.app), [papo app](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
 ## tanlo, an ongoing mobile app.
 

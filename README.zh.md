@@ -1,4 +1,4 @@
-## 其他正在进行的项目：[toppai](https://toppai.co.tz)、[mjumbe](https://mjumbe.vercel.app)、[papo app](https://papoapp.netlify.app) 和 [neema](https://zuck30.github.io/neema/)。
+## 个人正在进行的项目：[toppai](https://toppai.co.tz)、[mjumbe](https://mjumbe.vercel.app)、[papo app](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
 ## tanlo，款正在开发的移动应用。
 
