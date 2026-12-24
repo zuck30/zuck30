@@ -1,6 +1,6 @@
 Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papoapp](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/).
 
 ## tanlo, an ongoing mobile app.
 
@@ -438,17 +438,6 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 
 
 ## it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
-
-## dandadan.
-## this project is a cinematic, spa anime recommendation engine.
-
-<p align="center">
-    <a href="https://animedandadan.vercel.app">
-        <img src="/assets/dan-1.webp" alt="antera logo" width="800">
-    </a>
-</p>
-
-## you just type your mood or thoughts or previous anime that you watched and the engine recommends an anime for you. 
 
 ## ramani. it is a map of the good web uis worth stealing from, tools worth keeping.
 

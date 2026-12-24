@@ -1,6 +1,6 @@
 个人正在进行的项目：[toppai](https://toppai.co.tz)、[papoapp](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
-其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)。
+其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)。
 
 ## tanlo，款正在开发的移动应用。
 
@@ -452,17 +452,6 @@
 
 
 ## 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
-
-## dandadan。
-## 这个项目是一个电影感十足的单页动漫推荐引擎。
-
-<p align="center">
-    <a href="https://animedandadan.vercel.app">
-        <img src="/assets/dan-1.webp" alt="antera logo" width="800">
-    </a>
-</p>
-
-## 你只需输入你的心情、想法或之前看过的动漫，引擎就会为你推荐一部动漫。
 
 ## ramani。它是一张值得借鉴的优秀 Web UI 地图，也是值得保留的工具。
 
