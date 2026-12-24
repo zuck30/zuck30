@@ -438,7 +438,7 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 </p>
 
 
-## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
+## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor. terminal and file tree for agents. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
 
 <p align="center">
     <a href="https://zuck30.github.io/neema/">

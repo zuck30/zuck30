@@ -452,7 +452,7 @@
 </p>
 
 
-## neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
+## neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器。为智能体准备的终端和文件树。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
 
 <p align="center">
     <a href="https://zuck30.github.io/neema/">
