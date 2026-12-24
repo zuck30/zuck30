@@ -402,7 +402,7 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 ## neema works best with these cli agents:
 
 <p align="center">
-    <img src="/assets/neema-agents/opencode.webp" alt="opencode" title="opencode" height="32">
+    <img src="/assets/neema-agents/opencode.png" alt="opencode" title="opencode" height="32">
     <img src="/assets/neema-agents/mimocode.svg" alt="mimocode" title="mimocode" height="32">
     <img src="/assets/neema-agents/claude.svg" alt="claude code" title="claude code" height="32">
     <img src="/assets/neema-agents/codex.svg" alt="codex" title="codex" height="32">
@@ -417,7 +417,7 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
     <img src="/assets/neema-agents/copilot.svg" alt="copilot" title="copilot" height="32">
     <img src="/assets/neema-agents/droid.svg" alt="droid" title="droid" height="32">
     <img src="/assets/neema-agents/kilo.svg" alt="kilo" title="kilo" height="32">
-    <img src="/assets/neema-agents/kimi.webp" alt="kimi" title="kimi" height="32">
+    <img src="/assets/neema-agents/kimi.png" alt="kimi" title="kimi" height="32">
 </p>
 
 ## Shadrack loves coffee and chess.

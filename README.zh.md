@@ -416,7 +416,7 @@
 ## neema 最适合与这些 CLI 智能体一起使用：
 
 <p align="center">
-    <img src="/assets/neema-agents/opencode.webp" alt="opencode" title="opencode" height="32">
+    <img src="/assets/neema-agents/opencode.png" alt="opencode" title="opencode" height="32">
     <img src="/assets/neema-agents/mimocode.svg" alt="mimocode" title="mimocode" height="32">
     <img src="/assets/neema-agents/claude.svg" alt="claude code" title="claude code" height="32">
     <img src="/assets/neema-agents/codex.svg" alt="codex" title="codex" height="32">
@@ -431,7 +431,7 @@
     <img src="/assets/neema-agents/copilot.svg" alt="copilot" title="copilot" height="32">
     <img src="/assets/neema-agents/droid.svg" alt="droid" title="droid" height="32">
     <img src="/assets/neema-agents/kilo.svg" alt="kilo" title="kilo" height="32">
-    <img src="/assets/neema-agents/kimi.webp" alt="kimi" title="kimi" height="32">
+    <img src="/assets/neema-agents/kimi.png" alt="kimi" title="kimi" height="32">
 </p>
 
 ## Shadrack 热爱咖啡与国际象棋。
