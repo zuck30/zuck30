@@ -1,6 +1,6 @@
 Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papoapp](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/).
 
 ## tanlo, an ongoing mobile app.
 
@@ -438,15 +438,6 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 
 
 ## it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
-
-## nest studio. it is a team of customer service agents who manage inbound and outbound calls in a central location or remotely.
-
-<p align="center">
-    <a href="https://neststudio.netlify.app">
-        <img src="/assets/nest-0.webp" alt="nest studio" width="800">
-    </a>
-</p>
-
 
 ## pimafarm. it's a smart farming platform. think of pimafarm like a helper that watches your farm for you. it sees how your tractors and machines are working, and tells you simple things you can do to make things better.
 

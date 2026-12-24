@@ -1,6 +1,6 @@
 个人正在进行的项目：[toppai](https://toppai.co.tz)、[papoapp](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
-其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)。
+其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)。
 
 ## tanlo，款正在开发的移动应用。
 
@@ -452,15 +452,6 @@
 
 
 ## 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
-
-## nest studio。它是一支客户服务坐席团队，在集中地点或远程管理呼入与呼出电话。
-
-<p align="center">
-    <a href="https://neststudio.netlify.app">
-        <img src="/assets/nest-0.webp" alt="nest studio" width="800">
-    </a>
-</p>
-
 
 ## pimafarm。它是一个智慧农业平台。可以把 pimafarm 想象成一个替你照看农场的助手。它观察你的拖拉机和机械如何运作，并告诉你一些可以改善现状的简单方法。
 
