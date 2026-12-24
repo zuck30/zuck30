@@ -437,9 +437,7 @@
 
 ## Shadrack 现在正在构建什么？
 
-## toppa ai 是面向坦桑尼亚职场人士的 AI 职业工作台，帮助你把一张空白简历变成面试名单上的名字。
-
-## 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
+## toppa ai 是面向坦桑尼亚职场人士的 AI 职业工作台，帮助你把一张空白简历变成面试名单上的名字。它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
 
 <p align="center">
     <a href="https://www.toppai.co.tz/">
