@@ -1,6 +1,6 @@
 Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papoapp](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/).
 
 ## tanlo, an ongoing mobile app.
 
@@ -505,15 +505,6 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 <p align="center">
         <img src="/assets/mimo.webp" alt="zuck30" width="800">
 </p>
-
-## if you want to book a safari, please checkout to: blacksandadventures
-
-<p align="center">
-    <a href="https://blacksandadventures.com/">
-        <img src="/assets/blacksand.webp" alt="zuck30" width="800">
-    </a>
-</p>
-
 
 ## hire Shadrack today.
 

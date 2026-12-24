@@ -1,6 +1,6 @@
 个人正在进行的项目：[toppai](https://toppai.co.tz)、[papoapp](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
-其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)。
+其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)。
 
 ## tanlo，款正在开发的移动应用。
 
@@ -513,15 +513,6 @@
 <p align="center">
         <img src="/assets/mimo.webp" alt="zuck30" width="800">
 </p>
-
-## 如果你想预订野生动物园之旅，请访问：blacksandadventures
-
-<p align="center">
-    <a href="https://blacksandadventures.com/">
-        <img src="/assets/blacksand.webp" alt="zuck30" width="800">
-    </a>
-</p>
-
 
 ## 今天就雇佣 Shadrack。
 
