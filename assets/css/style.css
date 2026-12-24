@@ -1444,7 +1444,7 @@ a:focus-visible {
 .footer-wordmark {
   padding: 0 var(--spacing-md);
   font-family: var(--font-sans);
-  font-size: clamp(3rem, 16vw, 13rem);
+  font-size: clamp(2rem, 10vw, 8rem);
   font-weight: 700;
   line-height: 0.85;
   letter-spacing: -0.05em;
@@ -1491,7 +1491,7 @@ a:focus-visible {
   }
 
   .footer-wordmark {
-    font-size: clamp(2rem, 12.5vw, 5rem);
+    font-size: clamp(1.5rem, 8vw, 4rem);
     letter-spacing: -0.06em;
   }
 }
