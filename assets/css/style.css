@@ -432,6 +432,17 @@ a:focus-visible {
   stroke: var(--accent);
 }
 
+.social-x svg {
+  fill: var(--text-secondary);
+  stroke: none;
+  transition: fill var(--transition);
+}
+
+.social-x:hover svg {
+  fill: var(--accent);
+  stroke: none;
+}
+
 /* Liquid shimmer ring on the navbar action buttons */
 .search-btn,
 .theme-toggle,
