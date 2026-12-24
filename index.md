@@ -551,7 +551,7 @@ layout: default
         <h3 class="project-caption">Neema</h3>
         <p class="project-desc">Neema is a minimal Rust workbench for files, code and CLI agents, with a VS Code-style layout, multi-tab editor, real pty terminal, file explorer and 21 themes with layout profiles. Built with Tauri 2, Leptos 0.8, Rust and xterm.js.</p>
         <a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener">
-        <img src="{{ '/assets/neema.webp' | relative_url }}" alt="Neema workbench" width="800" loading="lazy">
+        <img src="{{ '/assets/background-wallpaper.webp' | relative_url }}" alt="Neema workbench" width="800" loading="lazy">
         </a>
         <p class="project-desc"><a href="https://github.com/zuck30/neema" target="_blank" rel="noopener">GitHub Repository</a></p>
       </div>

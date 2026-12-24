@@ -390,13 +390,7 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 ## why i built neema: the goal was simple: a minimal workspace to see my file trees, edit code and run my cli agents, with files, editor and terminal as the whole interface.
 
 <p align="center">
-    <a href="https://zuck30.github.io/neema/">
-        <img src="/assets/neema.webp" alt="Neema workbench" width="800">
-    </a>
-</p>
-
-<p align="center">
-    <img src="/assets/neema-multiple-terminals.webp" alt="neema terminal panel split into multiple terminals running separate sessions and cli agents side by side" width="800">
+    <img src="/assets/background-wallpaper.webp" alt="Neema workbench" width="800">
 </p>
 
 ## neema works best with these cli agents:

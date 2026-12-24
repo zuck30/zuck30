@@ -404,13 +404,7 @@
 ## 为什么我构建 neema：目标很简单：一个最小的工作区，让我查看文件树、编辑代码并运行 CLI 智能体，文件、编辑器和终端就是整个界面。
 
 <p align="center">
-    <a href="https://zuck30.github.io/neema/">
-        <img src="/assets/neema.webp" alt="Neema 工作台" width="800">
-    </a>
-</p>
-
-<p align="center">
-    <img src="/assets/neema-multiple-terminals.webp" alt="neema 终端面板分成多个并排的终端，分别运行独立的会话和 CLI 智能体" width="800">
+    <img src="/assets/background-wallpaper.webp" alt="Neema 工作台" width="800">
 </p>
 
 ## neema 最适合与这些 CLI 智能体一起使用：
