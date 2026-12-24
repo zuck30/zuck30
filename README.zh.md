@@ -454,10 +454,37 @@
 
 ## neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器。为智能体准备的终端和文件树。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
 
+## 为什么我构建 neema：目标很简单：一个最小的工作区，让我查看文件树、编辑代码并运行 CLI 智能体，文件、编辑器和终端就是整个界面。
+
 <p align="center">
     <a href="https://zuck30.github.io/neema/">
         <img src="/assets/neema.webp" alt="Neema 工作台" width="800">
     </a>
+</p>
+
+<p align="center">
+    <img src="/assets/neema-multiple-terminals.webp" alt="neema 终端面板分成多个并排的终端，分别运行独立的会话和 CLI 智能体" width="800">
+</p>
+
+## neema 最适合与这些 CLI 智能体一起使用：
+
+<p align="center">
+    <img src="/assets/neema-agents/opencode.webp" alt="opencode" title="opencode" height="32">
+    <img src="/assets/neema-agents/mimocode.svg" alt="mimocode" title="mimocode" height="32">
+    <img src="/assets/neema-agents/claude.svg" alt="claude code" title="claude code" height="32">
+    <img src="/assets/neema-agents/codex.svg" alt="codex" title="codex" height="32">
+    <img src="/assets/neema-agents/gemini.svg" alt="gemini" title="gemini" height="32">
+    <img src="/assets/neema-agents/aider.svg" alt="aider" title="aider" height="32">
+    <img src="/assets/neema-agents/cursor.svg" alt="cursor agent" title="cursor agent" height="32">
+    <img src="/assets/neema-agents/amp.svg" alt="amp" title="amp" height="32">
+    <img src="/assets/neema-agents/goose.svg" alt="goose" title="goose" height="32">
+    <img src="/assets/neema-agents/cline.svg" alt="cline" title="cline" height="32">
+    <img src="/assets/neema-agents/crush.png" alt="crush" title="crush" height="32">
+    <img src="/assets/neema-agents/qwen.svg" alt="qwen" title="qwen" height="32">
+    <img src="/assets/neema-agents/copilot.svg" alt="copilot" title="copilot" height="32">
+    <img src="/assets/neema-agents/droid.svg" alt="droid" title="droid" height="32">
+    <img src="/assets/neema-agents/kilo.svg" alt="kilo" title="kilo" height="32">
+    <img src="/assets/neema-agents/kimi.webp" alt="kimi" title="kimi" height="32">
 </p>
 
 ## Shadrack 热爱咖啡与国际象棋。

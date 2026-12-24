@@ -440,10 +440,37 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 
 ## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor. terminal and file tree for agents. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
 
+## why i built neema: the goal was simple: a minimal workspace to see my file trees, edit code and run my cli agents, with files, editor and terminal as the whole interface.
+
 <p align="center">
     <a href="https://zuck30.github.io/neema/">
         <img src="/assets/neema.webp" alt="Neema workbench" width="800">
     </a>
+</p>
+
+<p align="center">
+    <img src="/assets/neema-multiple-terminals.webp" alt="neema terminal panel split into multiple terminals running separate sessions and cli agents side by side" width="800">
+</p>
+
+## neema works best with these cli agents:
+
+<p align="center">
+    <img src="/assets/neema-agents/opencode.webp" alt="opencode" title="opencode" height="32">
+    <img src="/assets/neema-agents/mimocode.svg" alt="mimocode" title="mimocode" height="32">
+    <img src="/assets/neema-agents/claude.svg" alt="claude code" title="claude code" height="32">
+    <img src="/assets/neema-agents/codex.svg" alt="codex" title="codex" height="32">
+    <img src="/assets/neema-agents/gemini.svg" alt="gemini" title="gemini" height="32">
+    <img src="/assets/neema-agents/aider.svg" alt="aider" title="aider" height="32">
+    <img src="/assets/neema-agents/cursor.svg" alt="cursor agent" title="cursor agent" height="32">
+    <img src="/assets/neema-agents/amp.svg" alt="amp" title="amp" height="32">
+    <img src="/assets/neema-agents/goose.svg" alt="goose" title="goose" height="32">
+    <img src="/assets/neema-agents/cline.svg" alt="cline" title="cline" height="32">
+    <img src="/assets/neema-agents/crush.png" alt="crush" title="crush" height="32">
+    <img src="/assets/neema-agents/qwen.svg" alt="qwen" title="qwen" height="32">
+    <img src="/assets/neema-agents/copilot.svg" alt="copilot" title="copilot" height="32">
+    <img src="/assets/neema-agents/droid.svg" alt="droid" title="droid" height="32">
+    <img src="/assets/neema-agents/kilo.svg" alt="kilo" title="kilo" height="32">
+    <img src="/assets/neema-agents/kimi.webp" alt="kimi" title="kimi" height="32">
 </p>
 
 ## Shadrack loves coffee and chess.
