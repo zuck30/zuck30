@@ -439,7 +439,7 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 
 ## it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
 
-## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, a real pty terminal and 21 themes. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
+## neema. a calm, fast desktop workbench for people who live in the terminal. neema (swahili for grace) brings the files, code, terminal and cli agents you use every day into one focused window: a multi-tab editor, a real pty terminal, a file explorer and 21 themes with layout profiles, all built to feel light and stay out of your way. written in rust with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
 
 <p align="center">
     <a href="https://zuck30.github.io/neema/">
