@@ -38,6 +38,7 @@ _site/
 
 # private conversation record (never commit)
 app.md
+theapp.html
 
 # local app deployment plan (never commit the .md; the .html is published)
 plan.md
