@@ -1,6 +1,6 @@
 个人正在进行的项目：[toppai](https://toppai.co.tz)、[papoapp](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
-其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)、[malaika](https://github.com/zuck30/Malaika)。
+其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)、[malaika](https://github.com/zuck30/Malaika)、[swahili-gpt](https://github.com/zuck30/swahili-llm-scratch)、[swahiba](https://github.com/zuck30/SWAHIBA)、[bruno](https://aibruno.vercel.app/)、[smarbodigital](https://smarbodigital.co.tz)。
 
 ## tanlo，款正在开发的移动应用。
 
@@ -243,49 +243,6 @@
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
 </div>
-
-## 来看看 swahili-gpt，我从零预训练的斯瓦希里语模型。
-
-<p align="center">
-    <a href="https://github.com/zuck30/swahili-llm-scratch">
-        <img src="/assets/swahili.webp" alt="swahili lm screenshot" width="800">
-    </a>
-</p>
-
-## 我们正通过为坦桑尼亚语境调优的提示工程封装 deepseek api，来引导 swahili-lm 的诞生。
-
-<p align="center">
-    <a href="https://github.com/zuck30/SWAHIBA">
-        <img src="/assets/swahiba.webp" alt="malaika screenshot" width="800">
-    </a>
-</p>
-
-## 如果你想构建聊天智能体，不必从零开始。试试 bruno，并在你的应用中复用该组件。
-
-<p align="center">
-    <a href="https://aibruno.vercel.app/">
-        <img src="/assets/bruno-photoroom.webp" alt="bruno screenshot" width="800">
-    </a>
-</p>
-
-<p align="center">
-    <a href="https://aibruno.vercel.app/">
-        <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="live demo">
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://github.com/zuck30/Bruno">
-        <img src="https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="github repository">
-    </a>
-</p>
-
-## Shadrack 也是 smarbo digital 的联合创造者。smarbo digital 是一款 Web 应用，帮助你在一个简单的仪表盘中跟踪活动的邀请、礼金与出席情况。
-
-
-<p align="center">
-    <a href="https://smarbodigital.co.tz">
-        <img src="/assets/smarbo-digital-5.webp" alt="antera logo" width="800">
-    </a>
-</p>
 
 ## mac os tahoe 26 是我最喜欢的操作系统。它的硬件整合确实令人惊叹。
 

@@ -1,6 +1,6 @@
 Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papoapp](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/), [malaika](https://github.com/zuck30/Malaika).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/), [malaika](https://github.com/zuck30/Malaika), [swahili-gpt](https://github.com/zuck30/swahili-llm-scratch), [swahiba](https://github.com/zuck30/SWAHIBA), [bruno](https://aibruno.vercel.app/), [smarbodigital](https://smarbodigital.co.tz).
 
 ## tanlo, an ongoing mobile app.
 
@@ -229,49 +229,6 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
 </div>
-
-## see swahili-gpt. a swahili language model i pre-trained from scratch.
-
-<p align="center">
-    <a href="https://github.com/zuck30/swahili-llm-scratch">
-        <img src="/assets/swahili.webp" alt="swahili lm screenshot" width="800">
-    </a>
-</p>
-
-## we're bootstrapping swahili-lm with deepseek api by wrapping with prompt engineering tuned for tanzanian context.
-
-<p align="center">
-    <a href="https://github.com/zuck30/SWAHIBA">
-        <img src="/assets/swahiba.webp" alt="malaika screenshot" width="800">
-    </a>
-</p>
-
-## if you wanna build chat agents, you don't need to start from scratch. try bruno and re-use the component in your app.
-
-<p align="center">
-    <a href="https://aibruno.vercel.app/">
-        <img src="/assets/bruno-photoroom.webp" alt="bruno screenshot" width="800">
-    </a>
-</p>
-
-<p align="center">
-    <a href="https://aibruno.vercel.app/">
-        <img src="https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="live demo">
-    </a>
-    &nbsp;&nbsp;
-    <a href="https://github.com/zuck30/Bruno">
-        <img src="https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="github repository">
-    </a>
-</p>
-
-## Shadrack is also a co-creator of smarbo digital. smarbo digital is a web application that helps you track invitations, contributions and attendance for your event, in one simple dashboard.
-
-
-<p align="center">
-    <a href="https://smarbodigital.co.tz">
-        <img src="/assets/smarbo-digital-5.webp" alt="antera logo" width="800">
-    </a>
-</p>
 
 ## mac os tahoe 26 is my favorite os. the hardware integration is genuinely absurd.
 
