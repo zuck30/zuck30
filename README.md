@@ -438,7 +438,7 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 </p>
 
 
-## neema. a calm, fast desktop workbench for people who live in the terminal. neema (swahili for grace) brings the files, code, terminal and cli agents you use every day into one focused window: a multi-tab editor, a real pty terminal, a file explorer and 21 themes with layout profiles, all built to feel light and stay out of your way. written in rust with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
+## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor, a real pty terminal and 21 themes. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
 
 <p align="center">
     <a href="https://zuck30.github.io/neema/">

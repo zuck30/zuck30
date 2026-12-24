@@ -452,7 +452,7 @@
 </p>
 
 
-## neema。一个为常年住在终端里的人打造的安静、快速的桌面工作台。neema（斯瓦希里语意为“恩典”）把日常使用的文件、代码、终端和 CLI 智能体收进同一个专注的窗口：多标签编辑器、真实 pty 终端、文件浏览器，以及 21 套主题和布局配置，轻量、顺手、不打扰。它使用 Rust、Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
+## neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器、真实 pty 终端和 21 套主题。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
 
 <p align="center">
     <a href="https://zuck30.github.io/neema/">
