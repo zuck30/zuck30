@@ -439,15 +439,6 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 
 ## it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
 
-## pimafarm. it's a smart farming platform. think of pimafarm like a helper that watches your farm for you. it sees how your tractors and machines are working, and tells you simple things you can do to make things better.
-
-<p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="/assets/pima.webp" alt="antera logo" width="800">
-    </a>
-</p>
-
-
 ## dandadan.
 ## this project is a cinematic, spa anime recommendation engine.
 

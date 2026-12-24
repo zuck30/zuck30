@@ -453,15 +453,6 @@
 
 ## 它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
 
-## pimafarm。它是一个智慧农业平台。可以把 pimafarm 想象成一个替你照看农场的助手。它观察你的拖拉机和机械如何运作，并告诉你一些可以改善现状的简单方法。
-
-<p align="center">
-    <a href="https://github.com/zuck30">
-        <img src="/assets/pima.webp" alt="antera logo" width="800">
-    </a>
-</p>
-
-
 ## dandadan。
 ## 这个项目是一个电影感十足的单页动漫推荐引擎。
 
