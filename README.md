@@ -1,6 +1,6 @@
-Personal Ongoing Projects: [toppai](https://toppai.co.tz), [mjumbe](https://mjumbe.vercel.app), [papo app](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
+Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papo app](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/).
 
 ## tanlo, an ongoing mobile app.
 
