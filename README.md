@@ -1,6 +1,6 @@
 Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papoapp](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/), [malaika](https://github.com/zuck30/Malaika).
 
 ## tanlo, an ongoing mobile app.
 
@@ -229,14 +229,6 @@ Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckr
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
 </div>
-
-## see malaika my ai companion.
-
-<p align="center">
-    <a href="https://github.com/zuck30/Malaika">
-        <img src="/assets/malaika.webp" alt="malaika screenshot" width="800">
-    </a>
-</p>
 
 ## see swahili-gpt. a swahili language model i pre-trained from scratch.
 

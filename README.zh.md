@@ -1,6 +1,6 @@
 个人正在进行的项目：[toppai](https://toppai.co.tz)、[papoapp](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
-其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)。
+其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)、[malaika](https://github.com/zuck30/Malaika)。
 
 ## tanlo，款正在开发的移动应用。
 
@@ -243,14 +243,6 @@
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
 </div>
-
-## 来看看 malaika，我的 AI 伙伴。
-
-<p align="center">
-    <a href="https://github.com/zuck30/Malaika">
-        <img src="/assets/malaika.webp" alt="malaika screenshot" width="800">
-    </a>
-</p>
 
 ## 来看看 swahili-gpt，我从零预训练的斯瓦希里语模型。
 
