@@ -19,7 +19,7 @@ layout: default
     <header class="section-header">
       <h2 id="about-title" class="section-title">About</h2>
     </header>
-    <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+    <div class="content-copy" style="max-width: 700px; margin: 0 auto; text-align: center;">
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8;">Hello I'm <strong>Shadrack timothy john</strong>, a ferocious <strong>AI/ML</strong> and <strong>Software Engineer</strong> from Tanzania.</p>
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-top: var(--spacing-md);">I build web and desktop applications, machine learning systems, RAG pipelines, and fine-tune models. My journey started with a second-hand laptop from my grandmother, fueled by curiosity and late nights.</p>
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-top: var(--spacing-md);">Obsessed with: Karpathy, Ilya, LeCun, Andrew Ng, Bengio, and the Chinese open-source AI ecosystem (DeepSeek, Qwen, Zhipu, MiniMax).</p>
@@ -668,7 +668,7 @@ layout: default
     <header class="section-header">
       <h2 id="contact-title" class="section-title">Contact</h2>
     </header>
-    <div style="max-width: 500px; margin: 0 auto; text-align: center;">
+    <div class="content-copy" style="max-width: 500px; margin: 0 auto; text-align: center;">
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-bottom: var(--spacing-lg);">Open for freelance contracts in AI/ML and web development, open-source AI collaborations, remote software engineering roles.</p>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--spacing-sm);">
         <a href="{{ '/profile/profile-7/shadrack-profile-sourcesanspro.pdf' | relative_url }}" class="btn btn-primary btn-block" download>
