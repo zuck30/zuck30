@@ -1,6 +1,6 @@
 Personal Ongoing Projects: [toppai](https://toppai.co.tz), [papoapp](https://papoapp.netlify.app), [neema](https://zuck30.github.io/neema/) and [ramani](https://zuck30.github.io/ramani/).
 
-Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/), [malaika](https://github.com/zuck30/Malaika), [swahili-gpt](https://github.com/zuck30/swahili-llm-scratch), [swahiba](https://github.com/zuck30/SWAHIBA), [bruno](https://aibruno.vercel.app/), [smarbodigital](https://smarbodigital.co.tz).
+Some Other Projects: [mjumbe](https://mjumbe.vercel.app), [recoop](https://zuckrecoop.netlify.app/), [allencollege](https://zuckallencollege.netlify.app/), [neststudio](https://neststudio.netlify.app/), [animedandadan](https://animedandadan.vercel.app/), [blacksandadventures](https://blacksandadventures.com/), [malaika](https://github.com/zuck30/Malaika), [swahili-gpt](https://github.com/zuck30/swahili-llm-scratch), [swahiba](https://github.com/zuck30/SWAHIBA), [bruno](https://aibruno.vercel.app/), [smarbodigital](https://smarbodigital.co.tz), [kimicareers](https://kimicareers.netlify.app/).
 
 ## tanlo, an ongoing mobile app.
 
