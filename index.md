@@ -159,6 +159,22 @@ layout: default
           <span class="hand-text"><span>rust</span><span>workbench</span></span>
         </div>
       </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/roblox-ignition.png' | relative_url }}" alt="Roblox Ignition logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">Roblox Ignition</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>roblox</span><span>game growth</span></span>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -296,6 +312,11 @@ layout: default
               <td><strong>Neema</strong></td>
               <td>A minimal Rust workbench for files, code and CLI agents: multi-tab editor, real pty terminal, file explorer and 21 themes with layout profiles.</td>
               <td><a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener noreferrer">zuck30.github.io/neema</a></td>
+            </tr>
+            <tr>
+              <td><strong>Roblox Ignition</strong></td>
+              <td>A growth platform for Roblox developers: creator discovery, influencer campaigns, playtests and player acquisition, with AI-assisted campaign planning.</td>
+              <td><a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition.com</a></td>
             </tr>
           </tbody>
         </table>

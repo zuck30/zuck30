@@ -82,6 +82,12 @@ Some Other Projects: <a href="https://zuckrecoop.netlify.app/" target="_blank" r
     <td style="border: 1px solid #8b949e; padding: 8px;">creator</td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ rust<br>workbench</em></td>
   </tr>
+  <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/roblox-ignition.png" alt="roblox ignition logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://www.robloxignition.com/">roblox ignition</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">builder</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ roblox<br>game growth</em></td>
+  </tr>
 </table>
 
 ## technologies i use everyday.
