@@ -1,6 +1,6 @@
 个人正在进行的项目：[toppai](https://toppai.co.tz)、[papoapp](https://papoapp.netlify.app)、[neema](https://zuck30.github.io/neema/) 和 [ramani](https://zuck30.github.io/ramani/)。
 
-其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)、[malaika](https://github.com/zuck30/Malaika)、[swahili-gpt](https://github.com/zuck30/swahili-llm-scratch)、[swahiba](https://github.com/zuck30/SWAHIBA)、[bruno](https://aibruno.vercel.app/)、[smarbodigital](https://smarbodigital.co.tz)、[kimicareers](https://kimicareers.netlify.app/)、[nhifselfservice](https://nhifselfservice.netlify.app/)。
+其他项目：[mjumbe](https://mjumbe.vercel.app)、[recoop](https://zuckrecoop.netlify.app/)、[allencollege](https://zuckallencollege.netlify.app/)、[neststudio](https://neststudio.netlify.app/)、[animedandadan](https://animedandadan.vercel.app/)、[blacksandadventures](https://blacksandadventures.com/)、[malaika](https://github.com/zuck30/Malaika)、[swahili-gpt](https://github.com/zuck30/swahili-llm-scratch)、[swahiba](https://github.com/zuck30/SWAHIBA)、[bruno](https://aibruno.vercel.app/)、[kimicareers](https://kimicareers.netlify.app/)、[nhifselfservice](https://nhifselfservice.netlify.app/)。
 
 ## tanlo，款正在开发的移动应用。
 
