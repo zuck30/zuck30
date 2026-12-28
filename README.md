@@ -11,7 +11,7 @@ Some Other Projects: <a href="https://zuckrecoop.netlify.app/" target="_blank" r
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
 [![](https://img.shields.io/badge/business-ags-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz)
 [![](https://img.shields.io/badge/instagram-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=instagram&logoColor=58a6ff)](https://instagram.com/sheddysilicon)
-[![](https://img.shields.io/badge/x-timotheshadrack-58a6ff?style=flat-square&labelColor=0d1117&logo=x&logoColor=58a6ff)](https://x.com/timotheshadrack)
+[![](https://img.shields.io/badge/x-timmyshadrack-58a6ff?style=flat-square&labelColor=0d1117&logo=x&logoColor=58a6ff)](https://x.com/timmyshadrack)
 [![](https://img.shields.io/badge/website-zuck30.github.io-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=58a6ff)](https://zuck30.github.io/zuck30)
 [![](https://img.shields.io/badge/portfolio-sheddysilicon-58a6ff?style=flat-square&labelColor=0d1117&logo=github&logoColor=58a6ff)](https://zuck30.github.io/sheddysilicon/index.html)
 [![](https://visitor-badge.laobi.icu/badge?page_id=zuck30.zuck30&color=58a6ff&labelColor=0d1117)](https://github.com/zuck30)
