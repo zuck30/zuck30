@@ -130,9 +130,9 @@ layout: default
 
       <div class="exp-row">
         <div class="exp-left">
-          <div class="exp-logo logo-cell"><img src="{{ '/assets/papo-icon-512.png' | relative_url }}" alt="PapoApp logo" loading="lazy" /></div>
+          <div class="exp-logo logo-cell"><img src="{{ '/assets/papo-icon-512.png' | relative_url }}" alt="Poadrama logo" loading="lazy" /></div>
           <div class="exp-info">
-            <h3 class="exp-title"><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">PapoApp</a></h3>
+            <h3 class="exp-title"><a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">Poadrama</a></h3>
           </div>
         </div>
         <div class="hand-note" aria-hidden="true">
@@ -140,7 +140,7 @@ layout: default
             <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
             <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
           </svg>
-          <span class="hand-text"><span>Swahili</span><span>short drama</span></span>
+          <span class="hand-text"><span>short drama</span></span>
         </div>
       </div>
 
@@ -304,9 +304,9 @@ layout: default
               <td><a href="https://mjumbe.vercel.app" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
             </tr>
             <tr>
-              <td><strong>PapoApp</strong></td>
-              <td>Short Swahili drama episodes streamed daily, first 15 episodes free.</td>
-              <td><a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp.netlify.app</a></td>
+              <td><strong>Poadrama</strong></td>
+              <td>Short drama episodes streamed daily, first 15 episodes free.</td>
+              <td><a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama.co.tz</a></td>
             </tr>
             <tr>
               <td><strong>Neema</strong></td>

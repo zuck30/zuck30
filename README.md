@@ -1,4 +1,4 @@
-Ongoing Projects: <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>, <a href="https://papoapp.netlify.app" target="_blank" rel="noopener noreferrer">papoapp</a>, <a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener noreferrer">neema</a> and <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>.
+Ongoing Projects: <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>, <a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a>, <a href="https://zuck30.github.io/neema/" target="_blank" rel="noopener noreferrer">neema</a> and <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>.
 
 Some Other Projects: <a href="https://zuckrecoop.netlify.app/" target="_blank" rel="noopener noreferrer">recoop</a>, <a href="https://zuckallencollege.netlify.app/" target="_blank" rel="noopener noreferrer">allencollege</a>, <a href="https://neststudio.netlify.app/" target="_blank" rel="noopener noreferrer">neststudio</a>, <a href="https://animedandadan.vercel.app/" target="_blank" rel="noopener noreferrer">animedandadan</a>, <a href="https://blacksandadventures.com/" target="_blank" rel="noopener noreferrer">blacksandadventures</a>, <a href="https://github.com/zuck30/Malaika" target="_blank" rel="noopener noreferrer">malaika</a>, <a href="https://github.com/zuck30/swahili-llm-scratch" target="_blank" rel="noopener noreferrer">swahili-gpt</a>, <a href="https://github.com/zuck30/SWAHIBA" target="_blank" rel="noopener noreferrer">swahiba</a>, <a href="https://aibruno.vercel.app/" target="_blank" rel="noopener noreferrer">bruno</a>, <a href="https://kimicareers.netlify.app/" target="_blank" rel="noopener noreferrer">kimicareers</a>, <a href="https://nhifselfservice.netlify.app/" target="_blank" rel="noopener noreferrer">nhifselfservice</a>, <a href="https://zuck30.github.io/ramani/" target="_blank" rel="noopener noreferrer">ramani</a>.
 
@@ -71,10 +71,10 @@ Some Other Projects: <a href="https://zuckrecoop.netlify.app/" target="_blank" r
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ ai career<br>workspace</em></td>
   </tr>
   <tr>
-    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/papo-icon-512.png" alt="papoapp logo"></td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://papoapp.netlify.app">papoapp</a></strong></td>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/papo-icon-512.png" alt="poadrama logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://poadrama.co.tz">poadrama</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">builder</td>
-    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ swahili<br>short drama</em></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ short<br>drama</em></td>
   </tr>
   <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/neema-icon.png" alt="neema logo"></td>
