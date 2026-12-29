@@ -1,11 +1,5 @@
 ## <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a>、<a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。
 
-## tanlo，一款正在开发的移动应用。
-
-<p align="center">
-    <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
-</p>
-
 ## 扫码访问。
 
 <div align="center">
