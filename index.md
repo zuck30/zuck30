@@ -323,7 +323,7 @@ layout: default
       </div>
       <figure class="ongoing-shot">
         <figcaption class="ongoing-shot-caption">Tanlo</figcaption>
-        <img src="{{ '/assets/tanlo.webp' | relative_url }}" alt="Tanlo, a react native mobile app" width="800" loading="lazy">
+        <img src="{{ '/assets/tanlo.webp' | relative_url }}" alt="Tanlo, an ongoing mobile app" width="800" loading="lazy">
       </figure>
     </div>
   </section>
