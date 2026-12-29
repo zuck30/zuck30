@@ -1,4 +1,4 @@
-## <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>, <a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a>, <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>.
+## Founder of: <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>, <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>.
 
 [![](https://img.shields.io/badge/blog-antera.co.tz%2Fblog-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz/blog)
 [![](https://img.shields.io/badge/business-ags-58a6ff?style=flat-square&labelColor=0d1117)](https://antera.co.tz)
