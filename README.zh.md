@@ -1,6 +1,6 @@
-## 正在进行的项目：<a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a> 和 <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。
+## 现已上线：<a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a> 和 <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。
 
-## tanlo，款正在开发的移动应用。
+## tanlo，一款 react native 移动应用。
 
 <p align="center">
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">

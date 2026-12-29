@@ -1,6 +1,6 @@
-## Ongoing Projects: <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>, <a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a> and <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>.
+## live now: <a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>, <a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama</a> and <a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>.
 
-## tanlo, an ongoing mobile app.
+## tanlo, a react native mobile app.
 
 <p align="center">
     <img src="/assets/tanlo.webp" alt="Tanlo" width="800">
