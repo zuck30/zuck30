@@ -321,7 +321,7 @@ layout: default
             </tr>
             <tr>
               <td><strong>Poadrama</strong></td>
-              <td>Short drama episodes streamed daily, first 15 episodes free.</td>
+              <td>Free short-drama streaming site with short dramas and series in browsable shelves, free to watch with a free account, in the browser or as an installable web app.</td>
               <td><a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama.co.tz</a></td>
             </tr>
             <tr>
