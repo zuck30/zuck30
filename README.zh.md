@@ -1,6 +1,4 @@
-## 创始人：<a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。
-
-## 创造者：<a href="https://zuck30.github.io/bomba-icons/" target="_blank" rel="noopener noreferrer">bomba icons</a>、<a href="https://poadrama.co.tz/" target="_blank" rel="noopener noreferrer">poadrama</a>。
+## 创始人：<a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。<br>创造者：<a href="https://zuck30.github.io/bomba-icons/" target="_blank" rel="noopener noreferrer">bomba icons</a>、<a href="https://poadrama.co.tz/" target="_blank" rel="noopener noreferrer">poadrama</a>。
 
 ## 扫码访问。
 
