@@ -459,25 +459,6 @@
 
 ## my stack is all chinese open source: deepseek is my main api, running swahili-lm and malaika; qwen is the most complete family, with qwencode as my daily coding agent; xiaomi mimo, zhipu glm, minimax, yi, bge, chatglm, hugging face chinese orgs, opencode and linux fill the rest, because they ship weights, reports and prices closed labs can't match, so 智者顺时而谋, 「工欲善其事，必先利其器」.
 
-## qwen code - free, with deepseek api or subscription. i use it in neema.
-
-<p align="center">
-        <img src="/assets/qwen.webp" alt="zuck30" width="800">
-</p>
-
-## opencode - free, with deepseek api or subscription. i use it in neema.
-
-<p align="center">
-        <img src="/assets/opencode.webp" alt="zuck30" width="800">
-</p>
-
-
-## xiaomi mimocode - free, with deepseek api or subscription. i use it in neema.
-
-<p align="center">
-        <img src="/assets/mimo.webp" alt="zuck30" width="800">
-</p>
-
 ## hire Shadrack today.
 
 <p align="center">

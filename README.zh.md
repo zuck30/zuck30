@@ -467,25 +467,6 @@
 
 ## 我的技术栈全是中国开源：deepseek 是我的主力 api，跑着 swahili-lm 和 malaika；qwen 是最完整的家族，qwencode 是我每天的编码智能体；xiaomi mimo、zhipu glm、minimax、yi、bge、chatglm、hugging face 中国组织、opencode 和 linux 补全其余，因为他们真的交付权重、报告，以及闭源实验室无法匹配的价格，所以智者顺时而谋，「工欲善其事，必先利其器」。
 
-## qwen code - 免费，搭配 deepseek api 或订阅。我在 neema 中使用它。
-
-<p align="center">
-        <img src="/assets/qwen.webp" alt="zuck30" width="800">
-</p>
-
-## opencode - 免费，搭配 deepseek api 或订阅。我在 neema 中使用它。
-
-<p align="center">
-        <img src="/assets/opencode.webp" alt="zuck30" width="800">
-</p>
-
-
-## xiaomi mimocode - 免费，搭配 deepseek api 或订阅。我在 neema 中使用它。
-
-<p align="center">
-        <img src="/assets/mimo.webp" alt="zuck30" width="800">
-</p>
-
 ## 今天就雇佣 Shadrack。
 
 <p align="center">
