@@ -93,6 +93,12 @@
     <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ 短剧</em></td>
   </tr>
   <tr>
+    <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://zuck30.github.io/bomba-icons/assets/logo.svg" alt="bomba icons logo"></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://zuck30.github.io/bomba-icons/">bomba icons</a></strong></td>
+    <td style="border: 1px solid #8b949e; padding: 8px;">创造者</td>
+    <td style="border: 1px solid #8b949e; padding: 8px;"><em style="font-family: 'caveat', 'comic sans ms', cursive; font-size: 15px;">↗ svg<br>图标库</em></td>
+  </tr>
+  <tr>
     <td align="center" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="/assets/neema-icon.png" alt="neema logo"></td>
     <td style="border: 1px solid #8b949e; padding: 8px;"><strong><a href="https://github.com/zuck30/neema">neema</a></strong></td>
     <td style="border: 1px solid #8b949e; padding: 8px;">创造者</td>

@@ -146,6 +146,22 @@ layout: default
 
       <div class="exp-row">
         <div class="exp-left">
+          <div class="exp-logo logo-cell"><img src="https://zuck30.github.io/bomba-icons/assets/logo.svg" alt="Bomba Icons logo" loading="lazy" /></div>
+          <div class="exp-info">
+            <h3 class="exp-title"><a href="https://zuck30.github.io/bomba-icons/" target="_blank" rel="noopener noreferrer">Bomba Icons</a></h3>
+          </div>
+        </div>
+        <div class="hand-note" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+            <path stroke-linecap="round" d="M3 17c6-1 12-5 15-13" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M14 4l4-1 2 4" />
+          </svg>
+          <span class="hand-text"><span>svg icon</span><span>library</span></span>
+        </div>
+      </div>
+
+      <div class="exp-row">
+        <div class="exp-left">
           <div class="exp-logo logo-cell"><img src="{{ '/assets/neema-icon.png' | relative_url }}" alt="Neema logo" loading="lazy" /></div>
           <div class="exp-info">
             <h3 class="exp-title"><a href="https://github.com/zuck30/neema" target="_blank" rel="noopener noreferrer">Neema</a></h3>
@@ -307,6 +323,11 @@ layout: default
               <td><strong>Poadrama</strong></td>
               <td>Short drama episodes streamed daily, first 15 episodes free.</td>
               <td><a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama.co.tz</a></td>
+            </tr>
+            <tr>
+              <td><strong>Bomba Icons</strong></td>
+              <td>Hand-drawn SVG icon and artwork library (2,260 icons) with React, React Native and Flutter bundles, published on npm.</td>
+              <td><a href="https://zuck30.github.io/bomba-icons/" target="_blank" rel="noopener noreferrer">zuck30.github.io/bomba-icons</a></td>
             </tr>
             <tr>
               <td><strong>Neema</strong></td>
@@ -670,6 +691,12 @@ layout: default
         </table>
       </div>
       
+      <div class="project-gallery-item">
+        <h3 class="project-caption">Bomba Icons</h3>
+        <p class="project-desc">A hand-drawn SVG icon and artwork library — 2,260 stroke icons and layered desk scenes, with React, React Native and Flutter bundles on npm.</p>
+        <img src="https://zuck30.github.io/bomba-icons/artworks/analytics-desk.svg" alt="Bomba Icons analytics desk artwork" width="800" loading="lazy">
+      </div>
+
       <div class="project-gallery-cta">
         <a href="https://github.com/zuck30" target="_blank" rel="noopener" class="btn btn-primary">
           <img src="https://cdn-icons-png.flaticon.com/128/5968/5968846.png" alt="" class="flaticon" style="width:18px;height:18px;">
