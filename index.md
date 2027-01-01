@@ -879,3 +879,77 @@ layout: default
     </div>
   </div>
 </section>
+
+<section class="section" id="philosophy" aria-labelledby="philosophy-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 id="philosophy-title" class="section-title">Philosophy, Stoicism and Life</h2>
+      <p class="section-subtitle">A few reels worth watching.</p>
+    </header>
+    <div class="reels-grid">
+      <a class="reel-card" href="https://www.instagram.com/reel/DgG3nYgoSJg/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DgG3nYgoSJg.webp' | relative_url }}" alt="The Grass Is Always Greener" width="360" height="640" loading="lazy">
+        <span class="reel-title">The grass is always greener</span>
+        <span class="reel-sub">Your dream life is somebody else's Tuesday.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/DgGYbPhDb4c/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DgGYbPhDb4c.webp' | relative_url }}" alt="Serenity, Courage, Wisdom" width="360" height="640" loading="lazy">
+        <span class="reel-title">Serenity, courage, wisdom</span>
+        <span class="reel-sub">Most people spend their courage fighting the wall.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/Df5f25Zkazc/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-Df5f25Zkazc.webp' | relative_url }}" alt="The Stone Was Never the Punishment" width="360" height="640" loading="lazy">
+        <span class="reel-title">The stone was never the punishment</span>
+        <span class="reel-sub">The ones who stay sane stopped resenting the climb.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/DhoaMfYD5Of/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DhoaMfYD5Of.webp' | relative_url }}" alt="You're Not Waiting Until You're Ready" width="360" height="640" loading="lazy">
+        <span class="reel-title">You're not waiting until you're ready</span>
+        <span class="reel-sub">You're waiting until it doesn't scare you. That day isn't coming.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/DfzZF3EiP77/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DfzZF3EiP77.webp' | relative_url }}" alt="You Never Failed at Learning" width="360" height="640" loading="lazy">
+        <span class="reel-title">You never failed at learning</span>
+        <span class="reel-sub">You failed at performing it on command.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/DfOlqcJkt2G/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DfOlqcJkt2G.webp' | relative_url }}" alt="Feelings Are a Terrible Manager" width="360" height="640" loading="lazy">
+        <span class="reel-title">Feelings are a terrible manager</span>
+        <span class="reel-sub">You do not let the weather pick your direction.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/DfL08YLkpNh/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DfL08YLkpNh.webp' | relative_url }}" alt="The Desert and the Ocean" width="360" height="640" loading="lazy">
+        <span class="reel-title">The desert teaches you more about water</span>
+        <span class="reel-sub">Than the ocean ever will.</span>
+      </a>
+      <a class="reel-card" href="https://www.instagram.com/reel/DhoX6u5jfg0/" target="_blank" rel="noopener">
+        <img src="{{ '/assets/instagram-DhoX6u5jfg0.webp' | relative_url }}" alt="Being Right and Being Heard" width="360" height="640" loading="lazy">
+        <span class="reel-title">Being right and being heard</span>
+        <span class="reel-sub">Two different skills. Most people only train one.</span>
+      </a>
+    </div>
+    <p class="reels-credit">Reels by <a href="https://www.instagram.com/artiststoiccodex/" target="_blank" rel="noopener">@artiststoiccodex</a></p>
+  </div>
+</section>
+
+<section class="section" id="scan" aria-labelledby="scan-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h2 id="scan-title" class="section-title">Scan to Visit</h2>
+    </header>
+    <div class="scan-grid">
+      <figure class="scan-item">
+        <a href="https://github.com/zuck30" target="_blank" rel="noopener">
+          <img src="{{ '/src/header-1.webp' | relative_url }}" alt="Header banner" width="540" loading="lazy">
+        </a>
+        <figcaption>Header banner</figcaption>
+      </figure>
+      <figure class="scan-item">
+        <a href="https://zuck30.github.io/zuck30/" target="_blank" rel="noopener">
+          <img src="{{ '/assets/qrcode_zuck30.github.io.png' | relative_url }}" alt="QR code to zuck30.github.io" width="180" loading="lazy">
+        </a>
+        <figcaption>QR code</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

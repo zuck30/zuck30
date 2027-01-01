@@ -1002,6 +1002,90 @@ a:focus-visible {
   margin: 0 auto;
 }
 
+.reels-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.reel-card {
+  display: block;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+.reel-card img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  display: block;
+  margin: 0 auto var(--spacing-sm);
+  border-radius: var(--radius-md);
+  transition: opacity var(--transition);
+}
+
+.reel-card:hover img {
+  opacity: 0.85;
+}
+
+.reel-title {
+  display: block;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.reel-sub {
+  display: block;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-top: 2px;
+}
+
+.reels-credit {
+  text-align: center;
+  margin-top: var(--spacing-lg);
+  color: var(--text-secondary);
+}
+
+.scan-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-xl);
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.scan-item {
+  margin: 0;
+}
+
+.scan-item img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto var(--spacing-sm);
+  border-radius: var(--radius-md);
+}
+
+.scan-item figcaption {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .reels-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .github-stats {
   display: grid;
   grid-template-columns: 1fr;
