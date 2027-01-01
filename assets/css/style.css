@@ -784,6 +784,11 @@ a:focus-visible {
   padding: 12px 14px;
 }
 
+#contact .btn,
+.project-gallery-cta .btn {
+  border-radius: 4px;
+}
+
 .project-gallery {
   display: flex;
   flex-direction: column;

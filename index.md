@@ -865,14 +865,15 @@ layout: default
       <p style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.8; margin-bottom: var(--spacing-lg);">Open for freelance contracts in AI/ML and web development, open-source AI collaborations, remote software engineering roles.</p>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: var(--spacing-sm);">
         <a href="{{ '/profile/profile-7/shadrack-profile-sourcesanspro.pdf' | relative_url }}" class="btn btn-primary btn-block" download>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M12 3.5v12M7.5 11l4.5 4.5 4.5-4.5M4 17v1.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V17"/> <path d="M8.6 11.4L12 14.4l3.4-3z" fill="currentColor" stroke="none"/> </svg>
           Download CV (PDF)
         </a>
         <a href="mailto:mwalyangashadrack@gmail.com" class="btn btn-primary btn-block">
-          <img src="https://cdn-icons-png.flaticon.com/128/15047/15047587.png" alt="" class="flaticon" style="width:18px;height:18px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="5.5" width="18" height="13" rx="2.8" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M3.8 7.5L12 13l8.2-5.5"/> <path d="M5.5 9.8L12 14.3l6.5-4.5"/> </svg>
           Email Me
         </a>
         <a href="mailto:sheldoncodesdaily@gmail.com" class="btn btn-primary btn-block">
-          <img src="https://cdn-icons-png.flaticon.com/128/15047/15047587.png" alt="" class="flaticon" style="width:18px;height:18px;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <rect x="3" y="5.5" width="18" height="13" rx="2.8" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M3.8 7.5L12 13l8.2-5.5"/> <path d="M5.5 9.8L12 14.3l6.5-4.5"/> </svg>
           Email Me
         </a>
       </div>
