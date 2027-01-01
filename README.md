@@ -487,46 +487,58 @@
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
-    <th colspan="3" style="border: 1px solid #8b949e; padding: 8px;">philosophy, stoicism and life</th>
+    <th colspan="4" style="border: 1px solid #8b949e; padding: 8px;">philosophy, stoicism and life</th>
   </tr>
   <tr>
-    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DgG3nYgoSJg/">
         <img src="/assets/instagram-DgG3nYgoSJg.webp" alt="The Grass Is Always Greener" width="136">
       </a><br>
       <sub><strong>the grass is always greener</strong><br>your dream life is somebody else's Tuesday.</sub>
     </td>
-    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DgGYbPhDb4c/">
         <img src="/assets/instagram-DgGYbPhDb4c.webp" alt="Serenity, Courage, Wisdom" width="136">
       </a><br>
       <sub><strong>serenity, courage, wisdom</strong><br>most people spend their courage fighting the wall.</sub>
     </td>
-    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/Df5f25Zkazc/">
         <img src="/assets/instagram-Df5f25Zkazc.webp" alt="The Stone Was Never the Punishment" width="136">
       </a><br>
       <sub><strong>the stone was never the punishment</strong><br>the ones who stay sane stopped resenting the climb.</sub>
     </td>
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
+      <a href="https://www.instagram.com/reel/DhoaMfYD5Of/">
+        <img src="/assets/instagram-DhoaMfYD5Of.webp" alt="You're Not Waiting Until You're Ready" width="136">
+      </a><br>
+      <sub><strong>you're not waiting until you're ready</strong><br>you're waiting until it doesn't scare you. that day isn't coming.</sub>
+    </td>
   </tr>
   <tr>
-    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfzZF3EiP77/">
         <img src="/assets/instagram-DfzZF3EiP77.webp" alt="You Never Failed at Learning" width="136">
       </a><br>
       <sub><strong>you never failed at learning</strong><br>you failed at performing it on command.</sub>
     </td>
-    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfOlqcJkt2G/">
         <img src="/assets/instagram-DfOlqcJkt2G.webp" alt="Feelings Are a Terrible Manager" width="136">
       </a><br>
       <sub><strong>feelings are a terrible manager</strong><br>you do not let the weather pick your direction.</sub>
     </td>
-    <td align="center" width="33%" style="border: 1px solid #8b949e; padding: 8px;">
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
       <a href="https://www.instagram.com/reel/DfL08YLkpNh/">
         <img src="/assets/instagram-DfL08YLkpNh.webp" alt="The Desert and the Ocean" width="136">
       </a><br>
       <sub><strong>the desert teaches you more about water</strong><br>than the ocean ever will.</sub>
+    </td>
+    <td align="center" width="25%" style="border: 1px solid #8b949e; padding: 8px;">
+      <a href="https://www.instagram.com/reel/DhoX6u5jfg0/">
+        <img src="/assets/instagram-DhoX6u5jfg0.webp" alt="Being Right and Being Heard" width="136">
+      </a><br>
+      <sub><strong>being right and being heard</strong><br>two different skills. most people only train one.</sub>
     </td>
   </tr></table>
 </div>
