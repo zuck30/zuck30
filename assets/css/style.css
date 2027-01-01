@@ -815,7 +815,8 @@ a:focus-visible {
   line-height: 1.7;
 }
 
-.project-gallery-item img {
+.project-gallery-item img,
+.project-gallery-item svg.bomba-artwork {
   max-width: 100%;
   height: auto;
   display: inline-block;
@@ -2381,6 +2382,7 @@ a:focus-visible {
 }
 
 .project-gallery-item img,
+.project-gallery-item svg.bomba-artwork,
 .ongoing-shot img,
 .personality-content img,
 .post-prose img {

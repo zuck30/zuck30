@@ -693,8 +693,153 @@ layout: default
       
       <div class="project-gallery-item">
         <h3 class="project-caption">Bomba Icons</h3>
-        <p class="project-desc">A hand-drawn SVG icon and artwork library — 2,260 stroke icons and layered desk scenes, with React, React Native and Flutter bundles on npm.</p>
-        <img src="https://zuck30.github.io/bomba-icons/artworks/analytics-desk.svg" alt="Bomba Icons analytics desk artwork" width="800" loading="lazy">
+        <p class="project-desc">A hand-drawn SVG icon and artwork library: 2,260 stroke icons and layered desk scenes, with React, React Native and Flutter bundles on npm.</p>
+        <svg viewBox="0 0 1800 1150" width="800" height="511" preserveAspectRatio="xMidYMid meet" class="bomba-artwork" role="img" aria-label="Bomba Icons desk artwork: a laptop and a mac mini on a desk" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0" y="838" width="1800" height="312" fill="#C7D6DE"/>
+          <line x1="0" y1="838" x2="1800" y2="838" stroke="#0A2A3A" stroke-width="5"/>
+          <ellipse cx="700" cy="861" rx="580" ry="25" fill="#ACC0CD"/>
+          <ellipse cx="1545" cy="821" rx="225" ry="25" fill="#ACC0CD"/>
+          <polygon points="1335,605 1395,568 1620,568 1680,605" fill="#CBDAE2" stroke="#0A2A3A" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="1335" y="605" width="345" height="195" rx="10" fill="#E2EBF0" stroke="#0A2A3A" stroke-width="5" />
+          <line x1="1335" y1="640" x2="1680" y2="640" stroke="#B0C4D0" stroke-width="4"/>
+          <line x1="1372" y1="664" x2="1505" y2="664" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="1372" y1="686" x2="1505" y2="686" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="1372" y1="708" x2="1505" y2="708" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          <rect x="1372" y="742" width="74" height="24" rx="6" fill="#C6D6E0" stroke="#0A2A3A" stroke-width="4" />
+          <rect x="1462" y="742" width="74" height="24" rx="6" fill="#C6D6E0" stroke="#0A2A3A" stroke-width="4" />
+          <circle cx="1638" cy="662" r="10" fill="#AEEAD7" stroke="#0A2A3A" stroke-width="3"/>
+          <circle cx="1507" cy="588" r="10" fill="none" stroke="#0A2A3A" stroke-width="3.5"/><circle cx="1507" cy="588" r="4" fill="#0A2A3A"/>
+          <polyline points="1682,752 1745,845" fill="none" stroke="#7896A5" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round"/>
+          <rect x="90" y="70" width="1160" height="650" rx="26" fill="#10364A" stroke="#0A2A3A" stroke-width="6" />
+          <rect x="135" y="115" width="1070" height="560" rx="18" fill="#081A26" />
+          <polygon points="205,675 560,115 730,115 375,675" fill="#0F3248"/>
+          <rect x="152" y="130" width="1036" height="54" rx="12" fill="#123A50" />
+          <rect x="605" y="115" width="110" height="24" rx="10" fill="#040E1B" />
+          <circle cx="660" cy="127" r="5" fill="#8CBEDC"/>
+          <circle cx="190" cy="157" r="10" fill="#AEEAD7" stroke="#0A2A3A" stroke-width="2.5"/>
+          <circle cx="228" cy="157" r="10" fill="#6DBBE8" stroke="#0A2A3A" stroke-width="2.5"/>
+          <circle cx="266" cy="157" r="10" fill="#B7A6DD" stroke="#0A2A3A" stroke-width="2.5"/>
+          <rect x="320" y="141" width="132" height="32" rx="10" fill="#1B4A66" />
+          <text x="340" y="166" font-family="ui-monospace, Menlo, monospace" font-size="27" fill="#FAFFFD">html</text>
+          <rect x="468" y="141" width="112" height="32" rx="10" fill="#1B4A66" />
+          <text x="488" y="166" font-family="ui-monospace, Menlo, monospace" font-size="27" fill="#FAFFFD">jsx</text>
+          <rect x="596" y="141" width="166" height="32" rx="10" fill="#1B4A66" />
+          <text x="616" y="166" font-family="ui-monospace, Menlo, monospace" font-size="27" fill="#FAFFFD">artwork</text>
+          <rect x="830" y="141" width="330" height="32" rx="10" fill="#0D2C3E" />
+          <text x="852" y="166" font-family="ui-monospace, Menlo, monospace" font-size="26" fill="#A0C8DC">bomba/icons</text>
+          <rect x="152" y="200" width="73" height="458" rx="12" fill="#0D2C3E" />
+          <rect x="170" y="232" width="37" height="34" rx="9" fill="none" stroke="#AEEAD7" stroke-width="4" />
+          <rect x="170" y="294" width="37" height="34" rx="9" fill="#6DBBE8" />
+          <rect x="170" y="356" width="37" height="34" rx="9" fill="none" stroke="#B7A6DD" stroke-width="4" />
+          <rect x="170" y="418" width="37" height="34" rx="9" fill="#FAFFFD" />
+          <rect x="170" y="480" width="37" height="34" rx="9" fill="none" stroke="#6DBBE8" stroke-width="4" />
+          <rect x="170" y="542" width="37" height="34" rx="9" fill="#AEEAD7" />
+          <rect x="430" y="600" width="500" height="60" rx="16" fill="#18506E" />
+          <rect x="458" y="610" width="42" height="40" rx="10" fill="#AEEAD7" />
+          <circle cx="479" cy="630" r="6" fill="#081A26"/>
+          <rect x="536" y="610" width="42" height="40" rx="10" fill="#6DBBE8" />
+          <circle cx="557" cy="630" r="6" fill="#081A26"/>
+          <rect x="614" y="610" width="42" height="40" rx="10" fill="#B7A6DD" />
+          <circle cx="635" cy="630" r="6" fill="#081A26"/>
+          <rect x="692" y="610" width="42" height="40" rx="10" fill="#FAFFFD" />
+          <circle cx="713" cy="630" r="6" fill="#081A26"/>
+          <rect x="770" y="610" width="42" height="40" rx="10" fill="#6DBBE8" />
+          <circle cx="791" cy="630" r="6" fill="#081A26"/>
+          <rect x="848" y="610" width="42" height="40" rx="10" fill="#AEEAD7" />
+          <circle cx="869" cy="630" r="6" fill="#081A26"/>
+          <polygon points="110,720 1230,720 1310,812 30,812" fill="#D7E3EA" stroke="#0A2A3A" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="208" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="262" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="316" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="370" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="424" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="478" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="532" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="586" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="640" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="694" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="748" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="802" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="856" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="910" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="964" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="1018" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="1072" y="734" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="160" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="214" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="268" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="322" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="376" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="430" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="484" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="538" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="592" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="646" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="700" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="754" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="808" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="862" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="916" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="970" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="1024" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="1078" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <rect x="1132" y="762" width="42" height="22" rx="6" fill="#C6D6E0" stroke="#96AAB8" stroke-width="2.5" />
+          <polygon points="562,790 778,790 794,808 546,808" fill="#CDDCE4" stroke="#0A2A3A" stroke-width="4" stroke-linejoin="round"/>
+          <polygon points="30,812 1310,812 1310,842 30,842" fill="#8FA6B4" stroke="#0A2A3A" stroke-width="5" stroke-linejoin="round"/>
+          <rect x="600" y="812" width="140" height="16" rx="7" fill="#C7D6DE" />
+          <line x1="90" y1="842" x2="1250" y2="842" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          <g transform="rotate(-8 153 971)">
+          <rect x="78" y="896" width="150" height="150" rx="2" fill="#AEEAD7" stroke="#0A2A3A" stroke-width="4" />
+          <line x1="102" y1="940" x2="196" y2="940" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="102" y1="972" x2="174" y2="972" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          <line x1="102" y1="1004" x2="152" y2="1004" stroke="#0A2A3A" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <g transform="rotate(4 575 995)">
+          <rect x="430" y="915" width="290" height="160" rx="2" fill="#FAFFFD" stroke="#0A2A3A" stroke-width="4" />
+          <line x1="430" y1="935" x2="452" y2="935" stroke="#0A2A3A" stroke-width="3.5"/>
+          <circle cx="466" cy="935" r="4.5" fill="#6DBBE8"/>
+          <line x1="430" y1="959" x2="452" y2="959" stroke="#0A2A3A" stroke-width="3.5"/>
+          <circle cx="466" cy="959" r="4.5" fill="#6DBBE8"/>
+          <line x1="430" y1="983" x2="452" y2="983" stroke="#0A2A3A" stroke-width="3.5"/>
+          <circle cx="466" cy="983" r="4.5" fill="#6DBBE8"/>
+          <line x1="430" y1="1007" x2="452" y2="1007" stroke="#0A2A3A" stroke-width="3.5"/>
+          <circle cx="466" cy="1007" r="4.5" fill="#6DBBE8"/>
+          <line x1="430" y1="1031" x2="452" y2="1031" stroke="#0A2A3A" stroke-width="3.5"/>
+          <circle cx="466" cy="1031" r="4.5" fill="#6DBBE8"/>
+          <line x1="430" y1="1055" x2="452" y2="1055" stroke="#0A2A3A" stroke-width="3.5"/>
+          <circle cx="466" cy="1055" r="4.5" fill="#6DBBE8"/>
+          <line x1="500" y1="960" x2="660" y2="960" stroke="#7896A5" stroke-width="4.5" stroke-linecap="round"/>
+          <line x1="500" y1="995" x2="620" y2="995" stroke="#7896A5" stroke-width="4.5" stroke-linecap="round"/>
+          <line x1="500" y1="1030" x2="580" y2="1030" stroke="#7896A5" stroke-width="4.5" stroke-linecap="round"/>
+          </g>
+          <rect x="1575" y="885" width="140" height="120" rx="16" fill="#FAFFFD" stroke="#0A2A3A" stroke-width="5" />
+          <rect x="1575" y="942" width="140" height="34" fill="#6DBBE8"/>
+          <ellipse cx="1645" cy="901" rx="57" ry="16" fill="#24343C"/>
+          <ellipse cx="1742" cy="945" rx="28" ry="38" fill="none" stroke="#0A2A3A" stroke-width="6"/>
+          <polyline points="1635,872 1625,850 1646,830" fill="none" stroke="#6DBBE8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="bomba-demo-icons" role="group" aria-label="Bomba Icons duotone demo icons" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: var(--spacing-md); color: #e0e0e0;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="search icon"> <circle cx="11" cy="11" r="6.8" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M15.9 15.9l4.7 4.7"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="home icon"> <path d="M4 11.5L12 4l8 7.5M6.5 9.5V20h11V9.5"/> <rect x="10" y="14" width="4" height="6" rx="1" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="bell icon"> <path d="M6.2 9.5a5.8 5.8 0 0 1 11.6 0c0 4.9 1.9 6.6 2.7 7.4H3.5c.8-.8 2.7-2.5 2.7-7.4z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M10 19.4a2.2 2.2 0 0 0 4 0"/> <path d="M8.7 10a3.4 3.4 0 0 1 6.6 0"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="calendar icon"> <rect x="4" y="5.5" width="16" height="15" rx="2.5" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="camera icon"> <rect x="3" y="8" width="18" height="12" rx="3" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <rect x="8.5" y="5" width="7" height="3.5" rx="1.5" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <circle cx="12" cy="14" r="3.2" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <circle cx="17.8" cy="11" r="0.9" fill="currentColor" stroke="none"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="mail icon"> <rect x="3" y="5.5" width="18" height="13" rx="2.8" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M3.8 7.5L12 13l8.2-5.5"/> <path d="M5.5 9.8L12 14.3l6.5-4.5"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="phone icon"> <rect x="6.5" y="2.5" width="11" height="19" rx="3" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M10.5 5.5h3M9.5 8.2h5M10.5 18.5h3"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="settings icon"> <polygon points="20.6,12.0 17.9,14.4 18.1,18.1 14.4,17.9 12.0,20.6 9.6,17.9 5.9,18.1 6.1,14.4 3.4,12.0 6.1,9.6 5.9,5.9 9.6,6.1 12.0,3.4 14.4,6.1 18.1,5.9 17.9,9.6" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <circle cx="12" cy="12" r="2.6" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="user icon"> <circle cx="12" cy="8.5" r="3.8" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M5 19.5a7.5 7.5 0 0 1 14 0"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="coffee icon"> <rect x="6" y="9" width="12" height="9" rx="2" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M18 11.5h1a3 3 0 0 1 0 6h-1"/> <path d="M9.5 6c0-1 .8-1 .8-2M13.5 6c0-1 .8-1 .8-2"/> <path d="M5 20.5h14"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="map pin icon"> <path d="M12 21s-6.5-5.7-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.3 12 21 12 21z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <circle cx="12" cy="10.5" r="2.3" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="trash icon"> <path d="M5 9h14M9.5 9V6.5a1.5 1.5 0 0 1 1.5-1.5h2a1.5 1.5 0 0 1 1.5 1.5V9" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M6.5 9l1 10a2 2 0 0 0 2 1.8h5a2 2 0 0 0 2-1.8l1-10" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M10 12.5v5M14 12.5v5" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="pencil icon"> <path d="M4 20l1-4.2L16.5 4.3a1.8 1.8 0 0 1 2.5 0l1 1a1.8 1.8 0 0 1 0 2.5L8.5 19.5z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M14.5 6.5l3 3"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="moon icon"> <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="image icon"> <rect x="3.5" y="4.5" width="17" height="15" rx="3" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <circle cx="8.6" cy="9.6" r="1.6" fill="currentColor" stroke="none"/> <path d="M5 17.5l4.2-4.2 3.2 3.2 2.6-2.6 4.2 4.2"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="laptop icon"> <path d="M4.5 15.5V7a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v8.5"/> <path d="M2.5 15.5h19l-1.4 3.1a1 1 0 0 1-.9.6H4.8a1 1 0 0 1-.9-.6l-1.4-3.1z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M6.5 13h11"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="book icon"> <rect x="6" y="4" width="12" height="16" rx="2" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M9.5 4v16M6 20h12"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="gift icon"> <rect x="5.5" y="10" width="13" height="10" rx="1.5" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M4 10h16M12 10v10"/> <path d="M12 10c-2.5 0-4.5-1.2-4.5-3S9.5 4 11 5c1 .7 1.5 2.5 1 5zM12 10c2.5 0 4.5-1.2 4.5-3S15 4 13.5 5c-1 .7-1.5 2.5-1 5z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="rocket icon"> <path d="M12 2.5c3 2.5 4.5 6.5 4.5 10.5l3 4-4.5-.5c-.5 1.5-1.5 2.5-3 3s-2.5-1.5-3-3L4.5 17l3-4c0-4 1.5-8 4.5-10.5z" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <circle cx="12" cy="10" r="2" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M10 20.8c.5 1 1 1.4 2 1.4s1.5-.4 2-1.4"/> </svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="anchor icon"> <circle cx="12" cy="6" r="2" fill="#6DBBE8" fill-opacity="0.18" data-duo=""/> <path d="M12 8v12M8.5 11h7M5 15a7.5 7.5 0 0 0 14 0M5 15l-1 3M5 15l3 0M19 15l1 3M19 15l-3 0"/> </svg>
+                </div>
       </div>
 
       <div class="project-gallery-cta">
