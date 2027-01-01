@@ -342,8 +342,8 @@ a:focus-visible {
 }
 
 .nav-item svg {
-  width: 16px;
-  height: 16px;
+  width: 45px;
+  height: 45px;
   stroke: currentColor;
 }
 
@@ -1466,8 +1466,8 @@ a:focus-visible {
 }
 
 .footer-social svg {
-  width: 24px;
-  height: 24px;
+  width: 45px;
+  height: 45px;
   display: block;
   transition: opacity 0.2s ease;
 }
