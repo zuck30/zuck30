@@ -44,6 +44,13 @@
   --accent: #b5a642;
   --accent-hover: #c9b84a;
   --accent-dim: rgba(181, 166, 66, 0.15);
+  --y-blue: #6dbbe8;
+  --y-purple: #8b79b1;
+  --y-mint: #aeead7;
+  --y-ink: #242159;
+  --y-white: #fafffd;
+  --nav-ink: #c8c8cc;
+  --font-btn: 'Poppins', 'Aptos', sans-serif;
   
   --gradient-start: #a855f7;
   --gradient-1: #d946ef;
@@ -302,13 +309,24 @@ a:focus-visible {
   white-space: nowrap;
   flex-shrink: 0;
   letter-spacing: -0.01em;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.logo-mark {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
 }
 
 .logo span {
-  background: linear-gradient(90deg, var(--gradient-start), var(--gradient-1), var(--gradient-2), var(--gradient-3), var(--gradient-4), var(--gradient-end));
+  background: linear-gradient(90deg, var(--y-purple), var(--y-blue), var(--y-mint));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  color: transparent;
 }
 
 .nav {
@@ -322,29 +340,53 @@ a:focus-visible {
 .nav-item {
   display: flex;
   align-items: center;
+  min-height: 56px;
+  height: auto;
   gap: var(--spacing-xs);
   padding: var(--spacing-xs) var(--spacing-md);
   font-family: var(--font-mono);
   font-size: 0.95rem;
   font-weight: 600;
-  color: var(--text-secondary);
+  color: var(--nav-ink);
+  background: transparent;
   border: 1px solid transparent;
   border-radius: var(--radius-md);
-  transition: all var(--transition);
+  transition: color var(--transition);
   white-space: nowrap;
+  line-height: 1.5;
 }
 
 .nav-item:hover {
-  color: var(--text-primary);
-  background: var(--bg-elevated);
-  border-color: var(--border);
+  color: var(--nav-ink);
+  background: transparent;
   text-decoration: none;
 }
 
-.nav-item svg {
+.nav-item.is-active {
+  color: var(--nav-ink);
+  background: transparent;
+  border-color: transparent;
+}
+
+.nav-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   width: 45px;
   height: 45px;
-  stroke: currentColor;
+  flex-shrink: 0;
+}
+
+.nav-ico svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 1250px) {
+  .nav-label {
+    display: none;
+  }
 }
 
 .nav-divider {
@@ -364,162 +406,91 @@ a:focus-visible {
 .search-btn {
   display: flex;
   align-items: center;
-  gap: var(--spacing-xs);
-  height: 40px;
-  padding: var(--spacing-xs) var(--spacing-md);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
+  gap: 8px;
+  height: 38px;
+  padding: 8px 14px;
+  font-family: var(--font-btn);
+  font-size: 0.72rem;
   font-weight: 600;
-  color: var(--text-secondary);
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  color: var(--y-ink);
+  background: var(--y-blue);
+  border: 0;
+  border-radius: 4px;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
   white-space: nowrap;
 }
 
 .search-btn:hover {
-  color: var(--text-primary);
-  border-color: var(--border-hover);
-  background: var(--bg-card);
+  color: var(--y-ink);
+  background: var(--y-mint);
 }
 
 .search-label {
-  font-size: 1rem;
+  font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   line-height: 1;
 }
 
-.theme-toggle {
-  display: flex;
+.search-ico {
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  cursor: pointer;
-  transition: all var(--transition);
+  width: 18px;
+  height: 18px;
 }
 
-.theme-toggle:hover {
-  border-color: var(--border-hover);
-  background: var(--bg-card);
+.search-ico svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
-.theme-toggle svg {
-  width: 20px;
-  height: 20px;
-  stroke: var(--text-secondary);
-  transition: stroke var(--transition);
-}
-
-.theme-toggle:hover svg {
-  stroke: var(--text-primary);
-}
-
+.theme-toggle,
 .github-link {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  transition: all var(--transition);
+  width: 38px;
+  height: 38px;
+  color: var(--y-purple);
+  background: transparent;
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: color 0.3s ease-in-out, border-color 0.3s ease-in-out;
 }
 
+.theme-toggle:hover,
 .github-link:hover {
-  border-color: var(--accent);
-  background: var(--bg-card);
+  color: var(--y-blue);
+  border-color: var(--y-blue);
+  background: transparent;
 }
 
-.github-link svg {
+.theme-toggle > span,
+.github-link > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 20px;
   height: 20px;
-  stroke: var(--text-secondary);
-  transition: stroke var(--transition);
 }
 
-.github-link:hover svg {
-  stroke: var(--accent);
+.theme-toggle svg,
+.github-link svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .social-x svg {
-  fill: var(--text-secondary);
+  fill: currentColor;
   stroke: none;
-  transition: fill var(--transition);
-}
-
-.social-x:hover svg {
-  fill: var(--accent);
-  stroke: none;
-}
-
-/* Liquid shimmer ring on the navbar action buttons */
-.search-btn,
-.theme-toggle,
-.github-link {
-  position: relative;
-  isolation: isolate;
-}
-
-.search-btn::after,
-.theme-toggle::after,
-.github-link::after,
-.card-btn::after {
-  content: "";
-  position: absolute;
-  inset: -2px;
-  z-index: -1;
-  border-radius: inherit;
-  padding: 2px;
-  pointer-events: none;
-  opacity: 0.75;
-  background-size: 220% 220%;
-  background-image: linear-gradient(
-    120deg,
-    rgba(255, 255, 255, 0.12) 0%,
-    rgba(255, 255, 255, 0.9) 25%,
-    rgba(181, 166, 66, 0.95) 45%,
-    rgba(255, 255, 255, 0.2) 65%,
-    rgba(181, 166, 66, 0.95) 85%,
-    rgba(255, 255, 255, 0.45) 100%
-  );
-  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
-  -webkit-mask-clip: content-box, border-box;
-  -webkit-mask-composite: xor;
-  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
-  mask-clip: content-box, border-box;
-  mask-composite: exclude;
-  animation: liquid-edge-flow 9s ease-in-out infinite;
-  transition: opacity 0.2s ease;
-}
-
-.search-btn:hover::after,
-.theme-toggle:hover::after,
-.github-link:hover::after,
-.card-btn:hover::after {
-  opacity: 1;
-}
-
-.search-btn:hover,
-.theme-toggle:hover,
-.github-link:hover {
-  box-shadow: 0 8px 26px rgba(181, 166, 66, 0.42);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .search-btn::after,
-  .theme-toggle::after,
-  .github-link::after,
-  .card-btn::after {
-    animation: none;
-  }
 }
 
 .main {
@@ -634,127 +605,71 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  min-height: 2.875rem;
-  padding: 0.7rem 1.5rem;
-  background: var(--accent);
-  color: #0f0f11;
-  font-family: var(--font-sans);
-  font-size: 0.85rem;
-  font-weight: 700;
+  gap: 10px;
+  padding: 12px 16px 10px;
+  color: var(--y-ink);
+  font-family: var(--font-btn);
+  font-size: 0.78rem;
+  font-weight: 600;
   line-height: 1;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
   text-decoration: none;
-  border: 1px solid transparent;
-  border-radius: 999px;
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
   box-shadow: none;
   cursor: pointer;
-  position: relative;
-  isolation: isolate;
   white-space: nowrap;
-  transition: background-color 0.2s ease, border-color 0.2s ease,
-    color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+  transition: all 0.3s ease-in-out;
 }
 
 .btn:hover,
 .btn:focus-visible {
-  transform: translateY(-1px);
   text-decoration: none;
 }
 
-.btn:active {
-  transform: translateY(0);
-}
-
 .btn:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
+  outline: 2px solid var(--y-blue);
+  outline-offset: 2px;
 }
 
-/* Liquid shimmer ring, ported from papo's buttons */
 @keyframes liquid-edge-flow {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
 }
 
-.btn-primary::after,
-.btn-outline::after {
-  content: "";
-  position: absolute;
-  inset: -3px;
-  z-index: -1;
-  border-radius: inherit;
-  padding: 3px;
-  pointer-events: none;
-  background-size: 220% 220%;
-  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
-  -webkit-mask-clip: content-box, border-box;
-  -webkit-mask-composite: xor;
-  mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
-  mask-clip: content-box, border-box;
-  mask-composite: exclude;
-  animation: liquid-edge-flow 9s ease-in-out infinite;
+.btn svg {
+  display: block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
 }
 
 .btn-primary {
-  color: #0f0f11;
-  background: var(--accent);
-  border-color: var(--accent);
-}
-
-.btn-primary::after {
-  background-image: linear-gradient(
-    120deg,
-    rgba(181, 166, 66, 0.75) 0%,
-    rgba(255, 255, 255, 1) 28%,
-    rgba(201, 184, 74, 0.7) 48%,
-    rgba(255, 255, 255, 0.25) 66%,
-    rgba(181, 166, 66, 0.95) 84%,
-    rgba(255, 255, 255, 0.55) 100%
-  );
+  color: var(--y-ink);
+  background: var(--y-blue);
+  border: 0;
 }
 
 .btn-primary:hover,
 .btn-primary:focus-visible {
-  color: #0f0f11;
-  background: var(--accent-hover);
-  border-color: var(--accent-hover);
-  box-shadow: 0 12px 32px rgba(181, 166, 66, 0.42);
+  color: var(--y-ink);
+  background: var(--y-mint);
 }
 
 .btn-outline {
-  color: var(--text-primary);
+  color: var(--y-purple);
   background: transparent;
-  border-color: var(--border-hover);
-}
-
-.btn-outline::after {
-  inset: -3px;
-  padding: 3px;
-  opacity: 0.75;
-  background-image: linear-gradient(
-    120deg,
-    rgba(255, 255, 255, 0.1) 0%,
-    rgba(255, 255, 255, 0.85) 25%,
-    rgba(181, 166, 66, 0.85) 45%,
-    rgba(255, 255, 255, 0.15) 65%,
-    rgba(181, 166, 66, 0.9) 85%,
-    rgba(255, 255, 255, 0.35) 100%
-  );
+  border: 2px solid var(--y-purple);
 }
 
 .btn-outline:hover,
 .btn-outline:focus-visible {
-  color: var(--text-primary);
-  background: var(--bg-card);
-  border-color: var(--accent);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .btn-primary::after,
-  .btn-outline::after {
-    animation: none;
-  }
+  color: var(--y-blue);
+  background: transparent;
+  border-color: var(--y-blue);
 }
 
 .btn .btn-arrow {
@@ -1358,31 +1273,29 @@ a:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.35rem;
+  gap: 10px;
   width: 100%;
-  padding: 0.45rem 1rem;
-  font-family: var(--font-mono);
+  padding: 12px 16px 10px;
+  font-family: var(--font-btn);
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--text-secondary);
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: 999px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--y-purple);
+  background: transparent;
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
   cursor: pointer;
-  transition: all var(--transition);
+  transition: all 0.3s ease-in-out;
   text-align: center;
   text-decoration: none;
-  position: relative;
-  isolation: isolate;
 }
 
 .card-btn:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-  background: var(--accent-dim);
+  color: var(--y-blue);
+  border-color: var(--y-blue);
+  background: transparent;
   text-decoration: none;
-  transform: translateY(-1px);
-  box-shadow: 0 8px 22px rgba(181, 166, 66, 0.18);
 }
 
 .footer {
@@ -1588,21 +1501,15 @@ a:focus-visible {
     display: none;
   }
 
-  .header-actions .search-btn svg {
+  .header-actions .search-ico {
     width: 17px;
     height: 17px;
   }
 
-  .header-actions .theme-toggle svg,
-  .header-actions .github-link svg {
+  .header-actions .theme-toggle > span,
+  .header-actions .github-link > span {
     width: 18px;
     height: 18px;
-    stroke: #d1d5db;
-  }
-
-  .header-actions .theme-toggle:hover svg,
-  .header-actions .github-link:hover svg {
-    stroke: #ffffff;
   }
 
   .header-actions .nav-toggle .hamburger,
@@ -1677,9 +1584,13 @@ a:focus-visible {
     color: var(--text-primary);
   }
 
-  .nav-item .flaticon {
-    width: 24px;
-    height: 24px;
+  .nav-ico {
+    width: 45px;
+    height: 45px;
+  }
+
+  .nav .nav-label {
+    display: inline;
   }
 
   .nav-item:hover {
@@ -1688,8 +1599,8 @@ a:focus-visible {
   }
 
   .nav-item.is-active {
-    color: var(--accent);
-    background: var(--accent-dim);
+    color: var(--text-primary);
+    background: var(--bg-elevated);
   }
 
   .nav-divider {
@@ -1928,22 +1839,19 @@ a:focus-visible {
   height: 64px;
   padding: 0;
   background: var(--bg-elevated);
-  border: 2px solid var(--accent);
-  border-radius: var(--radius-lg);
-  color: var(--accent);
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
+  color: var(--y-purple);
   cursor: pointer;
-  box-shadow: var(--shadow-lg);
-  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease,
-    transform 0.15s ease, box-shadow 0.15s ease;
+  transition: color 0.3s ease-in-out, border-color 0.3s ease-in-out,
+    background-color 0.3s ease-in-out;
 }
 
 .section-jump button:hover,
 .section-jump button:focus-visible {
-  color: var(--bg);
-  border-color: var(--accent-hover);
-  background: var(--accent);
-  transform: translateY(-2px);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+  color: var(--y-ink);
+  border-color: var(--y-blue);
+  background: var(--y-blue);
   outline: none;
 }
 
@@ -1984,9 +1892,13 @@ a:focus-visible {
 }
 
 .nav-item.is-active {
-  color: var(--accent);
-  background: var(--accent-dim);
-  border-color: var(--accent);
+  color: var(--nav-ink);
+  background: transparent;
+  border-color: transparent;
+}
+
+:root[data-theme='light'] {
+  --nav-ink: #242159;
 }
 
 :root[data-theme='light'] .header {
@@ -2337,9 +2249,6 @@ a:focus-visible {
 }
 
 .card,
-.card-btn,
-.search-btn,
-.btn,
 .blog-card,
 .command-palette {
   border-color: var(--ss-edge);
@@ -2352,19 +2261,13 @@ a:focus-visible {
   border-color: var(--ss-edge);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible,
-.btn-outline:hover,
-.btn-outline:focus-visible {
-  outline-color: var(--ss-edge-inner);
-}
-
-.card-btn:focus-visible,
+.btn:focus-visible,
 .search-btn:focus-visible,
-.btn:focus-visible {
-  outline: 2px solid var(--accent);
+.theme-toggle:focus-visible,
+.github-link:focus-visible,
+.card-btn:focus-visible {
+  outline: 2px solid var(--y-blue);
   outline-offset: 2px;
-  box-shadow: 0 0 0 5px var(--ss-edge-inner);
 }
 
 .github-stats a {
