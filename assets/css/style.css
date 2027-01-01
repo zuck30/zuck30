@@ -785,7 +785,8 @@ a:focus-visible {
 }
 
 #contact .btn,
-.project-gallery-cta .btn {
+.project-gallery-cta .btn,
+.hero-buttons .btn {
   border-radius: 4px;
 }
 
