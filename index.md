@@ -315,11 +315,6 @@ layout: default
               <td><a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai.co.tz</a></td>
             </tr>
             <tr>
-              <td><strong>Mjumbe</strong></td>
-              <td>The AI teammate for customer relationships.</td>
-              <td><a href="https://mjumbe.vercel.app" target="_blank" rel="noopener noreferrer">mjumbe.vercel.app</a></td>
-            </tr>
-            <tr>
               <td><strong>Poadrama</strong></td>
               <td>Free short-drama streaming site with short dramas and series in browsable shelves, free to watch with a free account, in the browser or as an installable web app.</td>
               <td><a href="https://poadrama.co.tz" target="_blank" rel="noopener noreferrer">poadrama.co.tz</a></td>
