@@ -19,11 +19,7 @@
     <a href="https://github.com/zuck30"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zuck30&layout=compact&theme=radical&card_width=500" alt="top languages used by zuck30" width="500" /></a>
 </p>
 
-## how i work.
-
-## i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.
-
-## professional experience.
+## how i work.<br>i work in four steps: discover, architect, build and refine. the last one has a simple test: the site is finished when there is nothing left to take away without changing what it is. i keep six principles. the first: interfaces are made of decisions, and the smallest ones decide whether the work feels considered or accidental.<br>professional experience.
 
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
   <tr>
@@ -152,9 +148,7 @@
 
 </div>
 
-## my learning framework.
-
-## i'm a self taught software engineer, i watch tons of youtube or pirated tutorials and practise, practise to build new skills.
+## my learning framework.<br>i'm a self taught software engineer, i watch tons of youtube or pirated tutorials and practise, practise to build new skills.
 
 <p align="center">
         <img src="/assets/laptop.webp" alt="laptop" width="800">
@@ -171,7 +165,7 @@
 </p>
 
 
-## i love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. this is how i love to approach software development. 
+## i love to craft, build, develop fast software and clean, with unique taste interfaces that actually work. this is how i love to approach software development.
 
 <p align="center">
         <img src="/assets/building-a-software.webp" alt="building a software" width="800">
@@ -192,7 +186,7 @@
 
 
 
-## this is my rubber duck for rubber duck debugging. 
+## this is my rubber duck for rubber duck debugging.
 
 <p align="center">
         <img src="/assets/duck-photorom.webp" alt="rubber duck" width="800">
@@ -225,11 +219,7 @@
 <td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>rubber duck</b><br/>debugging</sub></td>
 </tr></table>
 
-## currently looking for.
-
-## open for freelance contracts in ai/ml and web development, open-source ai collaborations, remote software engineering roles.
-
-## my recently playing music.
+## currently looking for.<br>open for freelance contracts in ai/ml and web development, open-source ai collaborations, remote software engineering roles.<br>my recently playing music.
 
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
@@ -375,9 +365,7 @@
     </td>
   </tr></table>
 
-## what is Shadrack building right now?
-
-## toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist. it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
+## what is Shadrack building right now?<br>toppa ai is the ai career workspace for tanzanian professionals, built to take a cv from a blank page to the shortlist. it pairs a guided cv builder and 250+ professional latex templates with ai writing help, cover letter generation, skill-gap analysis and fitcheck job recommendations. every cv and cover letter comes out as a real, properly typeset pdf, so the typography is clean and consistent with the design you chose; it is live at [www.toppai.co.tz](https://www.toppai.co.tz), and kenja, its bilingual career assistant, keeps the context across sessions, mobile first and low bandwidth.
 
 <p align="center">
     <a href="https://www.toppai.co.tz/">
@@ -390,9 +378,7 @@
 </p>
 
 
-## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor. terminal and file tree for agents. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).
-
-## why i built neema: the goal was simple: a minimal workspace to see my file trees, edit code and run my cli agents, with files, editor and terminal as the whole interface.
+## neema. it is a minimal rust workbench for files, code and cli agents, with a multi-tab editor. terminal and file tree for agents. built with tauri 2, leptos 0.8 and xterm.js. see [github.com/zuck30/neema](https://github.com/zuck30/neema) and [zuck30.github.io/neema](https://zuck30.github.io/neema/).<br>why i built neema: the goal was simple: a minimal workspace to see my file trees, edit code and run my cli agents, with files, editor and terminal as the whole interface.
 
 <p align="center">
     <img src="/assets/background-wallpaper.webp" alt="Neema workbench" width="800">
@@ -443,23 +429,13 @@
 
 
 
-## more about my personality, culture and creative workflow.
-
-## i'm Shadrack,i am calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.
-
-## my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.
-
-## my editors: neovim, dressed up with NvChad, and neema right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. neema i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
+## more about my personality, culture and creative workflow.<br>i'm Shadrack,i am calm, deliberate, and quietly obsessive. i think in systems, i work in silence, and i let the work speak. i resonate very deeply with chinese culture in that: the discipline, the patience, the 书香 tradition of mastering your craft before announcing it, and the idea of 匠心 (jiàngxīn), an artisan's heart, building things with full attention and no shortcuts.<br>my creative workflow follows that spirit. i go wide to understand a system, then go deep to make it reliable. i observe first, prototype fast, iterate relentlessly, and polish until it feels right. i keep a small desk, a rubber duck, a chessboard for strategic breaks, and long late-night sessions where ideas compound quietly. 巧者劳而智者忧. deep work over noise. finish over talk.<br>my editors: neovim, dressed up with NvChad, and neema right next to it. i use both. NvChad gives me catppuccin colors on a glassy transparent background, rounded floating windows, telescope fuzzy finding, nvim-tree, treesitter highlighting, LSP and a dashboard that greets me every launch. neema i keep for debuggers, notebooks, jupyter and the extension-heavy work. i live in both all day, so they have to be pretty and they have to be fast.
 
 <p align="center">
     <img src="/assets/nvchad.webp" alt="my NvChad setup editing papo" width="800">
 </p>
 
-## yes, i'm genuinely obsessed with chinese ai, models, tools and open source. not a phase, a conviction:
-
-## my stack is all chinese open source: deepseek is my main api, running swahili-lm and malaika; qwen is the most complete family, with qwencode as my daily coding agent; xiaomi mimo, zhipu glm, minimax, yi, bge, chatglm, hugging face chinese orgs, opencode and linux fill the rest, because they ship weights, reports and prices closed labs can't match, so 智者顺时而谋, 「工欲善其事，必先利其器」.
-
-## hire Shadrack today.
+## yes, i'm genuinely obsessed with chinese ai, models, tools and open source. not a phase, a conviction:<br>my stack is all chinese open source: deepseek is my main api, running swahili-lm and malaika; qwen is the most complete family, with qwencode as my daily coding agent; xiaomi mimo, zhipu glm, minimax, yi, bge, chatglm, hugging face chinese orgs, opencode and linux fill the rest, because they ship weights, reports and prices closed labs can't match, so 智者顺时而谋, 「工欲善其事，必先利其器」.<br>hire Shadrack today.
 
 <p align="center">
     <a href="https://zuck30.github.io/zuck30/profile/profile-7/shadrack-profile-sourcesanspro.pdf" download title="download cv (pdf)">
@@ -480,9 +456,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com
-
-## philosophy, stoicism and life. a few reels worth watching.
+## <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com<br>philosophy, stoicism and life. a few reels worth watching.
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
@@ -543,9 +517,7 @@
   </tr></table>
 </div>
 
-## reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)
-
-## scan to visit.
+## reels by [@artiststoiccodex](https://www.instagram.com/artiststoiccodex/)<br>scan to visit.
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">

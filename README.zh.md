@@ -1,6 +1,4 @@
-## 创始人：<a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。<br>创造者：<a href="https://zuck30.github.io/bomba-icons/" target="_blank" rel="noopener noreferrer">bomba icons</a>、<a href="https://poadrama.co.tz/" target="_blank" rel="noopener noreferrer">poadrama</a>。
-
-## 扫码访问。
+## 创始人：<a href="https://toppai.co.tz" target="_blank" rel="noopener noreferrer">toppai</a>、<a href="https://www.robloxignition.com/" target="_blank" rel="noopener noreferrer">robloxignition</a>。<br>创造者：<a href="https://zuck30.github.io/bomba-icons/" target="_blank" rel="noopener noreferrer">bomba icons</a>、<a href="https://poadrama.co.tz/" target="_blank" rel="noopener noreferrer">poadrama</a>。<br>扫码访问。
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
@@ -172,9 +170,7 @@
   </tr></table>
 </div>
 
-## 我的学习框架。
-
-## 我是一名自学成才的软件工程师，我看大量的 YouTube 或盗版教程并不断练习、练习，以掌握新技能。
+## 我的学习框架。<br>我是一名自学成才的软件工程师，我看大量的 YouTube 或盗版教程并不断练习、练习，以掌握新技能。
 
 <p align="center">
         <img src="/assets/laptop.webp" alt="laptop" width="800">
@@ -239,11 +235,7 @@
 <td align="center" width="14%" style="border: 1px solid #8b949e; padding: 8px;"><img width="70" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwj2Sfss75O_Zs1valWdqkI3LNwp1MC-O02w&s"/><br/><sub><b>小黄鸭</b><br/>调试</sub></td>
 </tr></table>
 
-## 目前正在寻找。
-
-## 开放 AI/ML 与 Web 开发的自由职业合同、开源 AI 合作，以及远程软件工程职位。
-
-## 我最近在听的音乐。
+## 目前正在寻找。<br>开放 AI/ML 与 Web 开发的自由职业合同、开源 AI 合作，以及远程软件工程职位。<br>我最近在听的音乐。
 
 <div align="center">
   <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31mpawo7brnhlosrwln3rrpaocqy&radius=0&width=900" alt="Spotify recently played" />
@@ -389,9 +381,7 @@
     </td>
   </tr></table>
 
-## Shadrack 现在正在构建什么？
-
-## toppa ai 是面向坦桑尼亚职场人士的 AI 职业工作台，帮助你把一张空白简历变成面试名单上的名字。它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
+## Shadrack 现在正在构建什么？<br>toppa ai 是面向坦桑尼亚职场人士的 AI 职业工作台，帮助你把一张空白简历变成面试名单上的名字。它把引导式简历构建器和 250+ 套专业 LaTeX 模板，与 AI 写作辅助、求职信生成、技能差距分析和 FitCheck 职位推荐结合在一起。每份简历和求职信都会输出为排版精美的真实 PDF，版式干净统一；现已上线：[www.toppai.co.tz](https://www.toppai.co.tz)，其双语职业助手 kenja 会跨会话记住上下文，移动优先、适配低带宽。
 
 <p align="center">
     <a href="https://www.toppai.co.tz/">
@@ -404,9 +394,7 @@
 </p>
 
 
-## neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器。为智能体准备的终端和文件树。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。
-
-## 为什么我构建 neema：目标很简单：一个最小的工作区，让我查看文件树、编辑代码并运行 CLI 智能体，文件、编辑器和终端就是整个界面。
+## neema。它是一个极简的 Rust 工作台，用于文件、代码和 CLI 智能体，带多标签编辑器。为智能体准备的终端和文件树。使用 Tauri 2、Leptos 0.8 和 xterm.js 构建。见 [github.com/zuck30/neema](https://github.com/zuck30/neema) 和 [zuck30.github.io/neema](https://zuck30.github.io/neema/)。<br>为什么我构建 neema：目标很简单：一个最小的工作区，让我查看文件树、编辑代码并运行 CLI 智能体，文件、编辑器和终端就是整个界面。
 
 <p align="center">
     <img src="/assets/background-wallpaper.webp" alt="Neema 工作台" width="800">
@@ -457,17 +445,7 @@
 
 
 
-## 更多关于我的个性、文化与创作流程。
-
-## 我是 Shadrack，冷静、从容、安静而执着。我以系统思考，在沉默中工作，让作品说话。我与中华文化有着极深的共鸣：那份自律、耐心、书香传统中先精通技艺再对外宣告的理念，以及 匠心（jiàngxīn） - 匠人之心，全神贯注地打造，绝不走捷径。
-
-## 我的创作流程遵循这种精神。我先观察，快速原型，无情迭代，打磨到感觉对了为止。我保持一张小书桌、一只小黄鸭、一副用于策略性休息的棋盘，以及漫长的深夜时光，让想法在安静中复利。巧者劳而智者忧。深度工作胜过喧嚣。完成胜过空谈。
-
-## 没错，我痴迷于中国 AI、模型、工具和开源。这不是一时兴起，而是信念：
-
-## 我的技术栈全是中国开源：deepseek 是我的主力 api，跑着 swahili-lm 和 malaika；qwen 是最完整的家族，qwencode 是我每天的编码智能体；xiaomi mimo、zhipu glm、minimax、yi、bge、chatglm、hugging face 中国组织、opencode 和 linux 补全其余，因为他们真的交付权重、报告，以及闭源实验室无法匹配的价格，所以智者顺时而谋，「工欲善其事，必先利其器」。
-
-## 今天就雇佣 Shadrack。
+## 更多关于我的个性、文化与创作流程。<br>我是 Shadrack，冷静、从容、安静而执着。我以系统思考，在沉默中工作，让作品说话。我与中华文化有着极深的共鸣：那份自律、耐心、书香传统中先精通技艺再对外宣告的理念，以及 匠心（jiàngxīn） - 匠人之心，全神贯注地打造，绝不走捷径。<br>我的创作流程遵循这种精神。我先观察，快速原型，无情迭代，打磨到感觉对了为止。我保持一张小书桌、一只小黄鸭、一副用于策略性休息的棋盘，以及漫长的深夜时光，让想法在安静中复利。巧者劳而智者忧。深度工作胜过喧嚣。完成胜过空谈。<br>没错，我痴迷于中国 AI、模型、工具和开源。这不是一时兴起，而是信念：<br>我的技术栈全是中国开源：deepseek 是我的主力 api，跑着 swahili-lm 和 malaika；qwen 是最完整的家族，qwencode 是我每天的编码智能体；xiaomi mimo、zhipu glm、minimax、yi、bge、chatglm、hugging face 中国组织、opencode 和 linux 补全其余，因为他们真的交付权重、报告，以及闭源实验室无法匹配的价格，所以智者顺时而谋，「工欲善其事，必先利其器」。<br>今天就雇佣 Shadrack。
 
 <p align="center">
     <a href="https://github.com/zuck30">
@@ -475,9 +453,7 @@
     </a>
 </p>
 
-## <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com
-
-## 哲学、斯多葛与生活。几条值得一看的短片。
+## <img src="/assets/icons/emoji/mail.webp" alt="" width="30" height="30" align="absmiddle"> mwalyangashadrack@gmail.com or sheldoncodesdaily@gmail.com<br>哲学、斯多葛与生活。几条值得一看的短片。
 
 <div align="center">
 <table border="1" cellspacing="1" cellpadding="8" align="center" style="border-collapse: separate; border-spacing: 1px; margin-left: auto; margin-right: auto; font-size: 14px;">
